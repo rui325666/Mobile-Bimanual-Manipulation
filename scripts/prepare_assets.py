@@ -231,6 +231,9 @@ def main():
                          "scripts/check_assets.py", "scripts/prepare_assets.py"):
                 (stage / name).parent.mkdir(exist_ok=True)
                 shutil.copy2(repo / name, stage / name)
+            if (repo / "scripts/pack_runtime.py").is_file():
+                from pack_runtime import copy_runtime
+                copy_runtime(repo, stage)
             guide = repo / "docs/05_assets.md"
             shutil.copyfile(guide if guide.is_file() else repo / "README.md", stage / "README.md")
         stage.rename(dst)

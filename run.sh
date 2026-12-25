@@ -10,6 +10,16 @@ fi
 assets="${FR3_ASSETS_DIR:-$default_assets}"
 python="${FR3_PYTHON:-python}"
 case "${1:-help}" in
+    demo)
+        shift
+        case "${1:-}" in
+            door|warehouse|kitchen) task="$1" ;;
+            *) echo "Usage: bash run.sh demo {door|warehouse|kitchen} [--help]" >&2; exit 2 ;;
+        esac
+        shift
+        export PYTHONPATH="$root${PYTHONPATH:+:$PYTHONPATH}"
+        exec "$python" -B -u -m "isaaclab_fr3_duo.demos.$task" --assets "$assets" "$@"
+        ;;
     check)
         shift
         exec "$python" -B "$root/scripts/check_assets.py" --assets "$assets" "$@"
@@ -21,6 +31,7 @@ case "${1:-help}" in
         ;;
     *)
         echo "Usage: bash run.sh {check|robot|door|warehouse|kitchen|kitchen_vr|kitchen_plate_vr_ready|all} [options]"
+        echo "Demos: bash run.sh demo {door|warehouse|kitchen} [--help]"
         echo "Example: bash run.sh all --headless --steps 120"
         [[ "${1:-help}" == help || "${1:-}" == --help ]] || exit 2
         ;;

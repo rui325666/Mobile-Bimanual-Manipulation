@@ -18,7 +18,7 @@ At 60 physics steps per second, the recorder sampled every second step. Each 30 
 | [Bin](../replay/media/warehouse-sensors.mp4) | 758 | Compare both grippers as they close. Track the rim against the shelf during extraction. |
 | [Dishwasher](../replay/media/kitchen-sensors.mp4) | 1,260 | Watch the left fingertips and the rack together. Does the rack move with the hand? |
 
-These frame numbers apply to the sensor videos. The [multi-view recordings](recordings.md) have separate timelines. The browser shows recorded outputs. Running live control requires the original simulation and controller stack, which this release omits.
+These frame numbers apply to the sensor videos. The [multi-view recordings](recordings.md) have separate timelines. The browser shows recorded outputs. The [live demonstration branch](06_interactive_scene.md) uses the local USD pack and accepts [VR targets](09_vr.md).
 
 ## 中文
 
@@ -28,6 +28,6 @@ These frame numbers apply to the sensor videos. The [multi-view recordings](reco
 
 在[离线回放](04_environment_setup.md#中文)里，开门看第 242 帧右手压把手，再看左手如何接替推门。搬箱从第 758 帧观察两手夹住箱沿，再看箱体何时离架。取盘从第 1260 帧对照左手指垫和上篮的移动。编号只对应传感器回放。
 
-这里介绍的是当时的采集流程。下载包能查看采集结果，没有附带实时仿真与遥操作程序。
+这里介绍的是当时的采集流程。已有本地资产时，从[场景与程序导读](06_interactive_scene.md)进入实时仿真，再按[手柄接入说明](09_vr.md)连接输入。
 
 [下一篇 · 数据处理](02_data_pipeline.md#中文)

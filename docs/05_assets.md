@@ -1,6 +1,6 @@
 # Mobile FR3 Duo · 便携 USD 资产包
 
-**2.1 版用于加载模型、检查关节和推进物理仿真。** 它保留了四个 GelSight Mini 的外壳、指垫、固定连接和内部相机。光学触觉算法、VR、自动示教和 RMPflow 属于后续运行程序。
+**2.1 版用于加载模型、检查关节和推进物理仿真。** 它保留了四个 GelSight Mini 的外壳、指垫、固定连接和内部相机。安装资产后的下一步见[三个 InteractiveScene Demo](06_interactive_scene.md)。光学触觉、VR、RMPflow 和录制均有独立选项。
 
 ## 在 Isaac Lab 中打开
 

@@ -1,7 +1,7 @@
 <h1 align="center">Force and Tactile Feedback<br>in Mobile Bimanual Manipulation</h1>
 <p align="center"><strong>Rui Xue</strong> &nbsp; · &nbsp; Mobile FR3 Duo &nbsp; · &nbsp; Isaac Sim &amp; Isaac Lab</p>
 <p align="center">
-  <a href="README.md">English</a> &nbsp; · &nbsp; <a href="README.zh-CN.md">中文</a> &nbsp; · &nbsp; <a href="code_structure.md">File index</a> &nbsp; · &nbsp; <a href="https://github.com/rui325666/Mobile-Bimanual-Manipulation/archive/refs/heads/main.zip">Download ZIP</a><br><br>
+  <a href="README.md">English</a> &nbsp; · &nbsp; <a href="README.zh-CN.md">中文</a> &nbsp; · &nbsp; <a href="code_structure.md">File index</a> &nbsp; · &nbsp; <a href="https://github.com/rui325666/Mobile-Bimanual-Manipulation/archive/refs/heads/main.zip">Showcase ZIP</a><br><br>
   <a href="docs/04_environment_setup.md"><img src="img/readme/replay.svg" height="33" alt="Offline sensor replay"></a>
   <a href="#results"><img src="img/readme/results.svg" height="33" alt="Results"></a>
   <a href="docs/recordings.md"><img src="img/readme/videos.svg" height="33" alt="Recordings"></a>
@@ -20,7 +20,7 @@ The wrist cameras show the rim between the fingers. The four tactile images show
 
 We studied these transitions in three simulated tasks. At the doorway, one hand takes over the push from the other. At the shelf, both hands take the weight of the bin. At the dishwasher, one hand holds a plate while the other closes the door.
 
-[Explore the data](#sensor-replay) · [System](#system) · [Results](#results) · [Watch the policies](#policy-recordings)
+[Run in Isaac Lab](docs/06_interactive_scene.md#english-quick-start) · [Explore the data](#sensor-replay) · [System](#system) · [Results](#results) · [Watch the policies](#policy-recordings)
 
 ## Sensor replay
 
@@ -90,8 +90,19 @@ Follow a link to view or download the corresponding MP4. The checkpoints and sta
 
 `docs/` holds the guides and recording index. `img/` contains the animations and task diagrams. `replay/` contains the offline website, 20 videos, three synchronized demonstrations and the CSV tables. See the [file index](code_structure.md) for the code behind each view.
 
-**This release supports playback of recorded experiments.** The count of 320 covers the full demonstration collection. The download includes one synchronized example per task. The USD scenes and robot, GelSight simulation, VR and RMPflow runtime, full training set and model weights are outside this release.
+The collection contains 320 demonstrations. The offline player includes one synchronized example per task. The full training set and policy weights are separate.
 
-### Isaac Lab asset preview
+## Isaac Lab runtime
 
-For a local asset pack, follow the [USD setup and verification guide](docs/05_assets.md). The [viewer](isaaclab_fr3_duo/view_stage.py) can open the robot or a task and step physics. The original models and textures are kept outside Git. The ZIP linked at the top of this page is the public offline showcase.
+This branch includes three InteractiveScene demos, optional four-pad optical sensing, dual-arm RMPflow, Quest and ROS 2 inputs, and 30 Hz HDF5 recording. **The original USD assets and third-party calibration files are separate.** Use a compatible local asset pack before running the commands below. The demos exercise joints and sensors. Reproducing entire manipulation tasks requires task-specific trajectories or policies.
+
+[Runtime ZIP](https://github.com/rui325666/Mobile-Bimanual-Manipulation/archive/refs/heads/codex/isaaclab-runtime.zip) · [Assets](docs/05_assets.md) · [Demos](docs/06_interactive_scene.md) · [GelSight](docs/07_gelsight.md) · [RMPflow](docs/08_rmpflow.md) · [VR](docs/09_vr.md) · [Recording](docs/10_recording.md) · [Validation](docs/11_validation.md)
+
+```bash
+# Use Isaac Lab 2.3 / Isaac Sim 5.1. Install the extracted local pack once.
+python scripts/prepare_assets.py --source /path/to/FR3-Duo-Assets-v1.0
+bash run.sh check
+bash run.sh demo door
+bash run.sh demo warehouse
+bash run.sh demo kitchen
+```

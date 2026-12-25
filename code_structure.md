@@ -62,3 +62,12 @@ The [asset guide](docs/05_assets.md) covers a supplied local pack and rebuilding
 | 4 | [Launcher](run.sh) · [Isaac Lab viewer](isaaclab_fr3_duo/view_stage.py) | Open the stage in Isaac Lab and step physics at 60 Hz · 打开场景并推进物理仿真 |
 
 The raw overlays are assembly inputs. Open the resulting root layers in the installed pack. 初次装配前，请勿直接打开 `asset_sources/overlays/` 中的草稿层。安装目录是 `isaaclab_fr3_duo/assets/`。
+
+## Live runtime · 实时仿真
+
+| Source | What to look for · 阅读重点 |
+|---|---|
+| [Entry](isaaclab_fr3_duo/launch.py) · [Walkthrough](docs/06_interactive_scene.md) | AppLauncher, CLI and scene selection · 启动与参数 |
+| [Scenes](isaaclab_fr3_duo/scenes) · [Demos](isaaclab_fr3_duo/demos) · [Loop](isaaclab_fr3_duo/runtime.py) | InteractiveSceneCfg, motion profiles and physics · 关节动作与仿真步进 |
+| [Optics](docs/07_gelsight.md) · [Arms](docs/08_rmpflow.md) · [Commands](docs/09_vr.md) | Four pads, two arms and a mobile base · 触觉、手柄与底盘 |
+| [Data](docs/10_recording.md) · [Validation](docs/11_validation.md) | 30 Hz HDF5 and test suite · 录制与复现 |

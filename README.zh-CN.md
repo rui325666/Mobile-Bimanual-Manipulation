@@ -1,7 +1,7 @@
 <h1 align="center">移动双臂操作中的力觉与触觉反馈</h1>
 <p align="center"><strong>Rui Xue</strong> &nbsp; · &nbsp; Mobile FR3 Duo &nbsp; · &nbsp; Isaac Sim &amp; Isaac Lab</p>
 <p align="center">
-  <a href="README.md">English</a> &nbsp; · &nbsp; <a href="README.zh-CN.md">中文</a> &nbsp; · &nbsp; <a href="code_structure.md">文件索引</a> &nbsp; · &nbsp; <a href="https://github.com/rui325666/Mobile-Bimanual-Manipulation/archive/refs/heads/main.zip">下载 ZIP</a><br><br>
+  <a href="README.md">English</a> &nbsp; · &nbsp; <a href="README.zh-CN.md">中文</a> &nbsp; · &nbsp; <a href="code_structure.md">文件索引</a> &nbsp; · &nbsp; <a href="https://github.com/rui325666/Mobile-Bimanual-Manipulation/archive/refs/heads/main.zip">展示版 ZIP</a><br><br>
   <a href="docs/04_environment_setup.md#中文"><img src="img/readme/replay-zh.svg" height="33" alt="同步回放"></a>
   <a href="#实验结果"><img src="img/readme/results-zh.svg" height="33" alt="实验结果"></a>
   <a href="docs/recordings.md"><img src="img/readme/videos-zh.svg" height="33" alt="录像索引"></a>
@@ -20,7 +20,7 @@
 
 我们在仿真中研究了三种双手配合方式。过门时，左手接替右手支撑门板。搬箱时，两只手一起接住箱子的重量。取盘时，右手要一直握住盘子，让左手腾出来关上洗碗机门。
 
-[同步回放](#同步回放) · [系统架构](#系统架构) · [实验结果](#实验结果) · [自主策略录像](#自主策略录像)
+[运行 Isaac Lab](docs/06_interactive_scene.md) · [同步回放](#同步回放) · [系统架构](#系统架构) · [实验结果](#实验结果) · [自主策略录像](#自主策略录像)
 
 ## 同步回放
 
@@ -92,8 +92,19 @@
 
 `docs/` 收录指南与录像索引，`img/` 存放动图和任务图，`replay/` 包含完整的离线网页、20 段录像、3 条同步示教和汇总表。[文件索引](code_structure.md)列出了各模块的入口。
 
-**本版可回放已记录的实验。** 320 条是完整示教集的统计数，下载包每个场景提供一条同步样例。本版未附场景和机器人的 USD 资产、GelSight 仿真组件、VR 遥操作与 RMPflow 运行程序、完整训练集或模型权重。
+完整示教集共 320 条。离线回放每个任务提供一条同步样例，完整训练数据与模型权重另行保存。
 
-### Isaac Lab 资产预览
+## Isaac Lab 仿真
 
-已有本地资产包时，请按[资产安装与校验指南](docs/05_assets.md)打开机器人或任一任务场景。[查看器](isaaclab_fr3_duo/view_stage.py)支持物理步进。原始模型与贴图单独管理，页首下载链接仍指向公开的离线展示版。
+此分支包括三个 InteractiveScene 关节 Demo、四指垫光学触觉、双臂 RMPflow、Quest 与 ROS 2 输入，以及 30 Hz HDF5 采集。**原始 USD 资产和第三方标定文件单独提供。** 需要先准备相应的本地资产。关节 Demo 用于检查动作和反馈。完整任务应另接示教轨迹或策略。
+
+[运行代码 ZIP](https://github.com/rui325666/Mobile-Bimanual-Manipulation/archive/refs/heads/codex/isaaclab-runtime.zip) · [安装资产](docs/05_assets.md) · [逐步导读](docs/06_interactive_scene.md) · [触觉](docs/07_gelsight.md) · [RMPflow](docs/08_rmpflow.md) · [VR](docs/09_vr.md) · [采集](docs/10_recording.md) · [复测](docs/11_validation.md)
+
+```bash
+# 使用 Isaac Lab 2.3 和 Isaac Sim 5.1 环境，首次安装时指定已解压的资产目录
+python scripts/prepare_assets.py --source /path/to/FR3-Duo-Assets-v1.0
+bash run.sh check
+bash run.sh demo door
+bash run.sh demo warehouse
+bash run.sh demo kitchen
+```

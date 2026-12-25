@@ -13,3 +13,6 @@ Thumbs.db
 /isaaclab_fr3_duo/assets/
 /sources.local.json
 /outputs/
+/optional/TacEx/
+*.h5
+*.hdf5

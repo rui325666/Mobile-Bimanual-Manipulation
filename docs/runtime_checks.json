@@ -1,0 +1,434 @@
+{
+  "environment": {
+    "python": "3.11",
+    "os": "Ubuntu 24.04",
+    "isaac_sim": "5.1",
+    "isaac_lab": "2.3.0",
+    "gpu": "RTX 5060 Laptop",
+    "physics": "CPU PhysX 60 Hz",
+    "vr": "synthetic, loopback only"
+  },
+  "date": "2026-12-25",
+  "run_count": 15,
+  "physics_steps": 1452,
+  "recorded_frames": 426,
+  "unittest_count": 14,
+  "checks": {
+    "door": {
+      "ok": true,
+      "scene": "door",
+      "control": "demo",
+      "steps": 120,
+      "dofs": 36,
+      "peak_displacement": {
+        "right_fr3v2_joint7": 0.23399902880191803,
+        "right_right_finger_joint": 0.2618710994720459
+      }
+    },
+    "warehouse": {
+      "ok": true,
+      "scene": "warehouse",
+      "control": "demo",
+      "steps": 120,
+      "dofs": 36,
+      "peak_displacement": {
+        "left_right_finger_joint": 0.2096657156944275,
+        "right_right_finger_joint": 0.2094130516052246,
+        "franka_spine_vertical_joint": 0.03978446125984192
+      }
+    },
+    "kitchen": {
+      "ok": true,
+      "scene": "kitchen",
+      "control": "demo",
+      "steps": 120,
+      "dofs": 36,
+      "peak_displacement": {
+        "left_fr3v2_joint7": 0.19663365185260773,
+        "left_right_finger_joint": 0.1749834567308426
+      }
+    },
+    "kitchen_manual": {
+      "ok": true,
+      "scene": "kitchen_vr",
+      "control": "demo",
+      "steps": 120,
+      "dofs": 36,
+      "peak_displacement": {
+        "left_fr3v2_joint7": 0.19663120806217194,
+        "left_right_finger_joint": 0.1749946027994156
+      }
+    },
+    "kitchen_ready": {
+      "ok": true,
+      "scene": "kitchen_plate_vr_ready",
+      "control": "demo",
+      "steps": 120,
+      "dofs": 36,
+      "peak_displacement": {
+        "left_fr3v2_joint7": 0.19428253173828125,
+        "left_right_finger_joint": 0.1743226796388626
+      }
+    },
+    "door_rmp": {
+      "ok": true,
+      "recorded_frames": 120,
+      "scene": "door",
+      "control": "rmpflow",
+      "steps": 240,
+      "dofs": 36,
+      "tracking": {
+        "mean_error_mm": [
+          5.495662212371826,
+          5.895308017730713
+        ],
+        "peak_error_mm": [
+          8.689559936523438,
+          9.496678352355957
+        ],
+        "actual_rise_at_step_120_mm": [
+          25.07305145263672,
+          24.65224266052246
+        ]
+      },
+      "solves": 480,
+      "hdf5": {
+        "ok": true,
+        "scene": "door",
+        "control": "rmpflow",
+        "frames": 120,
+        "duration_s": 4.0,
+        "image_keys": []
+      }
+    },
+    "warehouse_rmp": {
+      "ok": true,
+      "recorded_frames": 120,
+      "scene": "warehouse",
+      "control": "rmpflow",
+      "steps": 240,
+      "dofs": 36,
+      "tracking": {
+        "mean_error_mm": [
+          5.457760810852051,
+          5.8951568603515625
+        ],
+        "peak_error_mm": [
+          9.389276504516602,
+          9.15786361694336
+        ],
+        "actual_rise_at_step_120_mm": [
+          26.58843994140625,
+          25.267959594726562
+        ]
+      },
+      "solves": 480,
+      "hdf5": {
+        "ok": true,
+        "scene": "warehouse",
+        "control": "rmpflow",
+        "frames": 120,
+        "duration_s": 4.0,
+        "image_keys": []
+      }
+    },
+    "kitchen_rmp": {
+      "ok": true,
+      "recorded_frames": 120,
+      "scene": "kitchen",
+      "control": "rmpflow",
+      "steps": 240,
+      "dofs": 36,
+      "tracking": {
+        "mean_error_mm": [
+          5.136195182800293,
+          5.932406902313232
+        ],
+        "peak_error_mm": [
+          8.606977462768555,
+          9.13090705871582
+        ],
+        "actual_rise_at_step_120_mm": [
+          26.20923614501953,
+          25.138736724853516
+        ]
+      },
+      "solves": 480,
+      "hdf5": {
+        "ok": true,
+        "scene": "kitchen",
+        "control": "rmpflow",
+        "frames": 120,
+        "duration_s": 4.0,
+        "image_keys": []
+      }
+    },
+    "vr_synthetic": {
+      "ok": true,
+      "recorded_frames": 30,
+      "scene": "warehouse",
+      "control": "vr",
+      "steps": 60,
+      "dofs": 36,
+      "solves": 120,
+      "vr": {
+        "received": 314,
+        "accepted": 304,
+        "rejected": 10,
+        "stops": 0,
+        "timeouts": 2,
+        "active": true
+      },
+      "hdf5": {
+        "ok": true,
+        "scene": "warehouse",
+        "control": "vr",
+        "frames": 30,
+        "duration_s": 1.0,
+        "image_keys": [
+          "rgb/head",
+          "rgb/left",
+          "rgb/right",
+          "tactile/left_left",
+          "tactile/left_right",
+          "tactile/right_left",
+          "tactile/right_right"
+        ]
+      }
+    },
+    "door_probe": {
+      "ok": true,
+      "recorded_frames": 6,
+      "probe": {
+        "pad": "right_left",
+        "peak_mm": 0.8022575378417969,
+        "peak_force_n": 72.8305435180664,
+        "changed_pixels": 17876,
+        "samples": 12,
+        "contact_frames": 3,
+        "contact_at_step_4": true
+      },
+      "scene": "door",
+      "control": "hold",
+      "steps": 12,
+      "dofs": 36,
+      "hdf5": {
+        "ok": true,
+        "scene": "door",
+        "control": "hold",
+        "frames": 6,
+        "duration_s": 0.2,
+        "image_keys": [
+          "rgb/head",
+          "rgb/left",
+          "rgb/right",
+          "tactile/left_left",
+          "tactile/left_right",
+          "tactile/right_left",
+          "tactile/right_right"
+        ],
+        "probe": {
+          "pad": "right_left",
+          "step": 4,
+          "force_n": 65.13981628417969,
+          "changed_pixels": 17690
+        }
+      }
+    },
+    "warehouse_probe": {
+      "ok": true,
+      "recorded_frames": 6,
+      "probe": {
+        "pad": "right_left",
+        "peak_mm": 0.8488082885742188,
+        "peak_force_n": 61.21600341796875,
+        "changed_pixels": 17667,
+        "samples": 12,
+        "contact_frames": 3,
+        "contact_at_step_4": true
+      },
+      "scene": "warehouse",
+      "control": "hold",
+      "steps": 12,
+      "dofs": 36,
+      "hdf5": {
+        "ok": true,
+        "scene": "warehouse",
+        "control": "hold",
+        "frames": 6,
+        "duration_s": 0.2,
+        "image_keys": [
+          "rgb/head",
+          "rgb/left",
+          "rgb/right",
+          "tactile/left_left",
+          "tactile/left_right",
+          "tactile/right_left",
+          "tactile/right_right"
+        ],
+        "probe": {
+          "pad": "right_left",
+          "step": 4,
+          "force_n": 57.00486373901367,
+          "changed_pixels": 17667
+        }
+      }
+    },
+    "kitchen_probe": {
+      "ok": true,
+      "recorded_frames": 6,
+      "probe": {
+        "pad": "right_left",
+        "peak_mm": 0.7979965209960938,
+        "peak_force_n": 73.20184326171875,
+        "changed_pixels": 18003,
+        "samples": 12,
+        "contact_frames": 3,
+        "contact_at_step_4": true
+      },
+      "scene": "kitchen",
+      "control": "hold",
+      "steps": 12,
+      "dofs": 36,
+      "hdf5": {
+        "ok": true,
+        "scene": "kitchen",
+        "control": "hold",
+        "frames": 6,
+        "duration_s": 0.2,
+        "image_keys": [
+          "rgb/head",
+          "rgb/left",
+          "rgb/right",
+          "tactile/left_left",
+          "tactile/left_right",
+          "tactile/right_left",
+          "tactile/right_right"
+        ],
+        "probe": {
+          "pad": "right_left",
+          "step": 4,
+          "force_n": 65.60914611816406,
+          "changed_pixels": 17755
+        }
+      }
+    },
+    "door_left_left": {
+      "ok": true,
+      "recorded_frames": 6,
+      "probe": {
+        "pad": "left_left",
+        "peak_mm": 0.7752265930175781,
+        "peak_force_n": 23.94207191467285,
+        "changed_pixels": 17889,
+        "samples": 12,
+        "contact_frames": 2,
+        "contact_at_step_4": true
+      },
+      "scene": "door",
+      "control": "hold",
+      "steps": 12,
+      "dofs": 36,
+      "hdf5": {
+        "ok": true,
+        "scene": "door",
+        "control": "hold",
+        "frames": 6,
+        "duration_s": 0.2,
+        "image_keys": [
+          "rgb/head",
+          "rgb/left",
+          "rgb/right",
+          "tactile/left_left",
+          "tactile/left_right",
+          "tactile/right_left",
+          "tactile/right_right"
+        ],
+        "probe": {
+          "pad": "left_left",
+          "step": 4,
+          "force_n": 23.94207191467285,
+          "changed_pixels": 17889
+        }
+      }
+    },
+    "door_left_right": {
+      "ok": true,
+      "recorded_frames": 6,
+      "probe": {
+        "pad": "left_right",
+        "peak_mm": 0.9555397033691406,
+        "peak_force_n": 59.65461730957031,
+        "changed_pixels": 18006,
+        "samples": 12,
+        "contact_frames": 3,
+        "contact_at_step_4": true
+      },
+      "scene": "door",
+      "control": "hold",
+      "steps": 12,
+      "dofs": 36,
+      "hdf5": {
+        "ok": true,
+        "scene": "door",
+        "control": "hold",
+        "frames": 6,
+        "duration_s": 0.2,
+        "image_keys": [
+          "rgb/head",
+          "rgb/left",
+          "rgb/right",
+          "tactile/left_left",
+          "tactile/left_right",
+          "tactile/right_left",
+          "tactile/right_right"
+        ],
+        "probe": {
+          "pad": "left_right",
+          "step": 4,
+          "force_n": 46.9041633605957,
+          "changed_pixels": 17877
+        }
+      }
+    },
+    "door_right_right": {
+      "ok": true,
+      "recorded_frames": 6,
+      "probe": {
+        "pad": "right_right",
+        "peak_mm": 0.7070693969726562,
+        "peak_force_n": 20.593320846557617,
+        "changed_pixels": 17836,
+        "samples": 12,
+        "contact_frames": 2,
+        "contact_at_step_4": true
+      },
+      "scene": "door",
+      "control": "hold",
+      "steps": 12,
+      "dofs": 36,
+      "hdf5": {
+        "ok": true,
+        "scene": "door",
+        "control": "hold",
+        "frames": 6,
+        "duration_s": 0.2,
+        "image_keys": [
+          "rgb/head",
+          "rgb/left",
+          "rgb/right",
+          "tactile/left_left",
+          "tactile/left_right",
+          "tactile/right_left",
+          "tactile/right_right"
+        ],
+        "probe": {
+          "pad": "right_right",
+          "step": 4,
+          "force_n": 20.593320846557617,
+          "changed_pixels": 17836
+        }
+      }
+    }
+  }
+}
