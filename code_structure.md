@@ -52,7 +52,7 @@ The guide numbering, separate image directory and root file index follow the org
 
 ## Isaac Lab assets · 场景资产
 
-The [asset guide](docs/05_assets.md) covers a supplied local pack and rebuilding from matching originals. The showcase ZIP on the main branch contains recordings only.
+The [asset guide](docs/05_assets.md) covers a supplied local pack and rebuilding from matching originals. Get the USD assets in the [complete runtime](https://github.com/rui325666/Mobile-Bimanual-Manipulation/releases/tag/v2.1.0). 源码 ZIP 包含回放和代码，运行仿真请下载完整运行包。
 
 | Step | Source | Purpose · 用途 |
 | --- | --- | --- |

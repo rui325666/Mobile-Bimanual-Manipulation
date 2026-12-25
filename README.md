@@ -1,7 +1,7 @@
 <h1 align="center">Force and Tactile Feedback<br>in Mobile Bimanual Manipulation</h1>
 <p align="center"><strong>Rui Xue</strong> &nbsp; · &nbsp; Mobile FR3 Duo &nbsp; · &nbsp; Isaac Sim &amp; Isaac Lab</p>
 <p align="center">
-  <a href="README.md">English</a> &nbsp; · &nbsp; <a href="README.zh-CN.md">中文</a> &nbsp; · &nbsp; <a href="code_structure.md">File index</a> &nbsp; · &nbsp; <a href="https://github.com/rui325666/Mobile-Bimanual-Manipulation/archive/refs/heads/main.zip">Showcase ZIP</a><br><br>
+  <a href="README.md">English</a> &nbsp; · &nbsp; <a href="README.zh-CN.md">中文</a> &nbsp; · &nbsp; <a href="code_structure.md">File index</a> &nbsp; · &nbsp; <a href="https://github.com/rui325666/Mobile-Bimanual-Manipulation/archive/refs/heads/main.zip">Source + replay ZIP</a> &nbsp; · &nbsp; <a href="https://github.com/rui325666/Mobile-Bimanual-Manipulation/releases/download/v2.1.0/FR3-Duo-Runtime-v2.1.zip"><strong>Full runtime v2.1</strong></a><br><br>
   <a href="docs/04_environment_setup.md"><img src="img/readme/replay.svg" height="33" alt="Offline sensor replay"></a>
   <a href="#results"><img src="img/readme/results.svg" height="33" alt="Results"></a>
   <a href="docs/recordings.md"><img src="img/readme/videos.svg" height="33" alt="Recordings"></a>
@@ -20,11 +20,46 @@ The wrist cameras show the rim between the fingers. The four tactile images show
 
 We studied these transitions in three simulated tasks. At the doorway, one hand takes over the push from the other. At the shelf, both hands take the weight of the bin. At the dishwasher, one hand holds a plate while the other closes the door.
 
-[Run in Isaac Lab](docs/06_interactive_scene.md#english-quick-start) · [Explore the data](#sensor-replay) · [System](#system) · [Results](#results) · [Watch the policies](#policy-recordings)
+[Run in Isaac Lab](#isaac-lab-runtime) · [Explore the data](#sensor-replay) · [System](#system) · [Results](#results) · [Watch the policies](#policy-recordings)
+
+## Isaac Lab runtime
+
+**[Download the full runtime · v2.1 · 842 MiB](https://github.com/rui325666/Mobile-Bimanual-Manipulation/releases/download/v2.1.0/FR3-Duo-Runtime-v2.1.zip)** · [SHA-256](https://github.com/rui325666/Mobile-Bimanual-Manipulation/releases/download/v2.1.0/FR3-Duo-Runtime-v2.1.zip.sha256) · [Release notes](https://github.com/rui325666/Mobile-Bimanual-Manipulation/releases/tag/v2.1.0) · [Third-party notices](THIRD_PARTY_NOTICES.txt)
+
+Choose `FR3-Duo-Runtime-v2.1.zip` to run the robot. It includes the Mobile FR3 Duo, three USD scenes, task controllers and optional TacEx code and GelSight calibration. GitHub’s **Source code** archives and **Code → Download ZIP** omit the scene assets and calibration. For browser playback, use [sensor replay](#sensor-replay).
+
+**1. Check the installation.** We tested Ubuntu 24.04 with an NVIDIA driver, Python 3.11, Isaac Sim 5.1 and Isaac Lab 2.3. Install these separately. Activate the Isaac Lab environment with NumPy, SciPy and PyYAML. Save the ZIP and its [checksum](https://github.com/rui325666/Mobile-Bimanual-Manipulation/releases/download/v2.1.0/FR3-Duo-Runtime-v2.1.zip.sha256) in the same folder, then run the following commands there.
+
+```bash
+sha256sum -c FR3-Duo-Runtime-v2.1.zip.sha256
+unzip -q FR3-Duo-Runtime-v2.1.zip
+cd FR3-Duo-Runtime-v2.1
+bash run.sh check
+```
+
+**2. Pick one experiment.** Each command starts a fresh simulation and exits when the controller finishes. The four pads participate in collisions. These runs require no headset, ROS 2, optical rendering or policy weights.
+
+| Experiment | Command | What to watch |
+| --- | --- | --- |
+| Door traversal | `bash run.sh auto door` | One hand takes over from the other as the base clears the frame. |
+| Bin transfer | `bash run.sh auto warehouse` | Both arms lift the bin, carry it to the opposite shelf and release it on the second level. |
+| Dishwasher unloading | `bash run.sh auto kitchen` | The robot opens the door, pulls out the upper rack, takes a plate, closes the dishwasher and places the plate on the counter. |
+
+Append `--headless` to run without a window. A short step limit will interrupt the experiment. For a brief joint exercise, use `bash run.sh demo door`.
+
+**3. Verify all three runs (optional).** Install `h5py` and choose a new output directory. The [validator](scripts/validate_automatic.py) runs each task headlessly and saves logs, JSON reports and 30 Hz HDF5 trajectories.
+
+```bash
+python scripts/validate_automatic.py --output outputs/three_tasks
+```
+
+Add `--strict` to compare phase timing and measured trajectories against the original runs. Results can vary across hardware and solver versions. [Reference checks](docs/automatic_checks.json) · [Experiment guide](docs/12_automatic.md#english-quick-start) · [Use a source checkout](docs/05_assets.md#source-checkout)
+
+[Scenes](docs/06_interactive_scene.md) · [GelSight](docs/07_gelsight.md) · [RMPflow](docs/08_rmpflow.md) · [VR](docs/09_vr.md) · [Recording](docs/10_recording.md) · [Validation](docs/11_validation.md)
 
 ## Sensor replay
 
-**[Download the ZIP](https://github.com/rui325666/Mobile-Bimanual-Manipulation/archive/refs/heads/main.zip), extract it and open `replay/index.html` in a browser.** The player runs offline with JavaScript and H.264 video support. It reads the bundled recordings and traces directly. You can leave Isaac Sim, ROS 2 and the headset switched off.
+**[Download the source and replay ZIP](https://github.com/rui325666/Mobile-Bimanual-Manipulation/archive/refs/heads/main.zip), extract it and open `replay/index.html` in a browser.** The player runs offline with JavaScript and H.264 video support. It reads the bundled recordings and traces directly. You can leave Isaac Sim, ROS 2 and the headset switched off.
 
 1. Select **Bin transfer** and jump to **Rim contact**. Compare the left and right fingertip images.
 2. Choose **Gripper angle**. Scrub from 24 to 30 seconds, then switch to **Wrist force** at the same frame.
@@ -91,20 +126,3 @@ Follow a link to view or download the corresponding MP4. The checkpoints and sta
 `docs/` holds the guides and recording index. `img/` contains the animations and task diagrams. `replay/` contains the offline website, 20 videos, three synchronized demonstrations and the CSV tables. See the [file index](code_structure.md) for the code behind each view.
 
 The collection contains 320 demonstrations. The offline player includes one synchronized example per task. The full training set and policy weights are separate.
-
-## Isaac Lab runtime
-
-This branch includes three InteractiveScene demos, optional four-pad optical sensing, dual-arm RMPflow, Quest and ROS 2 inputs, and 30 Hz HDF5 recording. **The original USD assets and third-party calibration files are separate.** Use a compatible local asset pack before running the commands below. Run [the three automatic experiments](docs/12_automatic.md) with the original task controllers.
-
-[Runtime ZIP](https://github.com/rui325666/Mobile-Bimanual-Manipulation/archive/refs/heads/codex/isaaclab-runtime.zip) · [Assets](docs/05_assets.md) · [Demos](docs/06_interactive_scene.md) · [GelSight](docs/07_gelsight.md) · [RMPflow](docs/08_rmpflow.md) · [VR](docs/09_vr.md) · [Recording](docs/10_recording.md) · [Validation](docs/11_validation.md)
-
-```bash
-# Use Isaac Lab 2.3 / Isaac Sim 5.1. Install the extracted local pack once.
-python scripts/prepare_assets.py --source /path/to/FR3-Duo-Assets-v1.0
-bash run.sh check
-bash run.sh auto door
-bash run.sh auto warehouse
-bash run.sh auto kitchen
-# Short joint exercise
-bash run.sh demo door
-```

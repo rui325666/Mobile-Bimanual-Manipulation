@@ -1,7 +1,7 @@
 <h1 align="center">移动双臂操作中的力觉与触觉反馈</h1>
 <p align="center"><strong>Rui Xue</strong> &nbsp; · &nbsp; Mobile FR3 Duo &nbsp; · &nbsp; Isaac Sim &amp; Isaac Lab</p>
 <p align="center">
-  <a href="README.md">English</a> &nbsp; · &nbsp; <a href="README.zh-CN.md">中文</a> &nbsp; · &nbsp; <a href="code_structure.md">文件索引</a> &nbsp; · &nbsp; <a href="https://github.com/rui325666/Mobile-Bimanual-Manipulation/archive/refs/heads/main.zip">展示版 ZIP</a><br><br>
+  <a href="README.md">English</a> &nbsp; · &nbsp; <a href="README.zh-CN.md">中文</a> &nbsp; · &nbsp; <a href="code_structure.md">文件索引</a> &nbsp; · &nbsp; <a href="https://github.com/rui325666/Mobile-Bimanual-Manipulation/archive/refs/heads/main.zip">源码与回放 ZIP</a> &nbsp; · &nbsp; <a href="https://github.com/rui325666/Mobile-Bimanual-Manipulation/releases/download/v2.1.0/FR3-Duo-Runtime-v2.1.zip"><strong>完整运行包 v2.1</strong></a><br><br>
   <a href="docs/04_environment_setup.md#中文"><img src="img/readme/replay-zh.svg" height="33" alt="同步回放"></a>
   <a href="#实验结果"><img src="img/readme/results-zh.svg" height="33" alt="实验结果"></a>
   <a href="docs/recordings.md"><img src="img/readme/videos-zh.svg" height="33" alt="录像索引"></a>
@@ -20,11 +20,46 @@
 
 我们在仿真中研究了三种双手配合方式。过门时，左手接替右手支撑门板。搬箱时，两只手一起接住箱子的重量。取盘时，右手要一直握住盘子，让左手腾出来关上洗碗机门。
 
-[运行 Isaac Lab](docs/06_interactive_scene.md) · [同步回放](#同步回放) · [系统架构](#系统架构) · [实验结果](#实验结果) · [自主策略录像](#自主策略录像)
+[运行 Isaac Lab](#isaac-lab-仿真) · [同步回放](#同步回放) · [系统架构](#系统架构) · [实验结果](#实验结果) · [自主策略录像](#自主策略录像)
+
+## Isaac Lab 仿真
+
+**[下载完整运行包 · v2.1 · 842 MiB](https://github.com/rui325666/Mobile-Bimanual-Manipulation/releases/download/v2.1.0/FR3-Duo-Runtime-v2.1.zip)** · [SHA-256 校验文件](https://github.com/rui325666/Mobile-Bimanual-Manipulation/releases/download/v2.1.0/FR3-Duo-Runtime-v2.1.zip.sha256) · [发布说明](https://github.com/rui325666/Mobile-Bimanual-Manipulation/releases/tag/v2.1.0) · [第三方组件说明](THIRD_PARTY_NOTICES.txt)
+
+要在仿真里跑机器人，请选 `FR3-Duo-Runtime-v2.1.zip`。包内含 Mobile FR3 Duo、三个 USD 场景、任务控制器，以及可选的 TacEx 代码和 GelSight 标定文件。GitHub 自动生成的 **Source code** 和 **Code → Download ZIP** 不含场景资产及标定。只想看录像和传感器曲线，可以直接用[同步回放](#同步回放)。
+
+**1. 准备环境并检查资产。** 验证环境为 Ubuntu 24.04、NVIDIA 驱动、Python 3.11、Isaac Sim 5.1 和 Isaac Lab 2.3。仿真环境需自行安装。激活装有 NumPy、SciPy、PyYAML 的 Isaac Lab 环境，把 ZIP 和[校验文件](https://github.com/rui325666/Mobile-Bimanual-Manipulation/releases/download/v2.1.0/FR3-Duo-Runtime-v2.1.zip.sha256)保存在同一目录，然后在该目录执行以下命令。
+
+```bash
+sha256sum -c FR3-Duo-Runtime-v2.1.zip.sha256
+unzip -q FR3-Duo-Runtime-v2.1.zip
+cd FR3-Duo-Runtime-v2.1
+bash run.sh check
+```
+
+**2. 选择一个自动实验。** 每条命令都会从指定初态启动仿真，流程结束后自动退出。四个指垫参与物理碰撞，无需头显、ROS 2、光学触觉渲染或策略权重。
+
+| 自动实验 | 启动命令 | 观察重点 |
+| --- | --- | --- |
+| 开门通行 | `bash run.sh auto door` | 左手接替右手推门，底盘通过门框。 |
+| 搬箱上架 | `bash run.sh auto warehouse` | 双臂抬箱，搬到对面货架的第二层，箱子放稳后松爪。 |
+| 洗碗机取盘 | `bash run.sh auto kitchen` | 开门、拉出上篮、取盘、回篮关门，最后把盘子放到台面上。 |
+
+无窗口运行时在命令末尾加 `--headless`。设置过短的步数上限会提前中断实验。只看关节教学动作可用 `bash run.sh demo door`。
+
+**3. 依次复测三个实验（可选）。** 另需安装 `h5py`。每次请选择一个新目录。[验证脚本](scripts/validate_automatic.py)会依次在无窗口模式下运行，保存日志、JSON 报告和 30 Hz HDF5 轨迹。
+
+```bash
+python scripts/validate_automatic.py --output outputs/three_tasks
+```
+
+在命令末尾加 `--strict` 可进一步核对原始实验的阶段时序和实测轨迹。硬件或求解器版本差异可能影响严格比对结果。[验收记录](docs/automatic_checks.json) · [三个实验的控制流程](docs/12_automatic.md) · [在源码仓库中使用运行包](docs/05_assets.md#source-checkout)
+
+[场景导读](docs/06_interactive_scene.md) · [GelSight](docs/07_gelsight.md) · [RMPflow](docs/08_rmpflow.md) · [VR](docs/09_vr.md) · [采集](docs/10_recording.md) · [复测](docs/11_validation.md)
 
 ## 同步回放
 
-**[下载 ZIP](https://github.com/rui325666/Mobile-Bimanual-Manipulation/archive/refs/heads/main.zip)，完整解压后用浏览器打开 `replay/zh.html`。** 页面直接读取随包提供的录像和信号，只需要浏览器支持 JavaScript 和 H.264 视频。离线查看无需安装 Isaac Sim、ROS 2，也无需连接头显。
+**[下载源码与回放 ZIP](https://github.com/rui325666/Mobile-Bimanual-Manipulation/archive/refs/heads/main.zip)，完整解压后用浏览器打开 `replay/zh.html`。** 页面直接读取随包提供的录像和信号，只需要浏览器支持 JavaScript 和 H.264 视频。离线查看无需安装 Isaac Sim、ROS 2，也无需连接头显。
 
 建议先看一次搬箱。
 
@@ -93,20 +128,3 @@
 `docs/` 收录指南与录像索引，`img/` 存放动图和任务图，`replay/` 包含完整的离线网页、20 段录像、3 条同步示教和汇总表。[文件索引](code_structure.md)列出了各模块的入口。
 
 完整示教集共 320 条。离线回放每个任务提供一条同步样例，完整训练数据与模型权重另行保存。
-
-## Isaac Lab 仿真
-
-此分支包括三个 InteractiveScene 关节 Demo、四指垫光学触觉、双臂 RMPflow、Quest 与 ROS 2 输入，以及 30 Hz HDF5 采集。**原始 USD 资产和第三方标定文件单独提供。** 需要先准备相应的本地资产。[三个完整自动实验](docs/12_automatic.md)沿用同一套场景和各自的原控制器。
-
-[运行代码 ZIP](https://github.com/rui325666/Mobile-Bimanual-Manipulation/archive/refs/heads/codex/isaaclab-runtime.zip) · [安装资产](docs/05_assets.md) · [逐步导读](docs/06_interactive_scene.md) · [触觉](docs/07_gelsight.md) · [RMPflow](docs/08_rmpflow.md) · [VR](docs/09_vr.md) · [采集](docs/10_recording.md) · [复测](docs/11_validation.md)
-
-```bash
-# 使用 Isaac Lab 2.3 和 Isaac Sim 5.1 环境，首次安装时指定已解压的资产目录
-python scripts/prepare_assets.py --source /path/to/FR3-Duo-Assets-v1.0
-bash run.sh check
-bash run.sh auto door
-bash run.sh auto warehouse
-bash run.sh auto kitchen
-# Short joint exercise
-bash run.sh demo door
-```
