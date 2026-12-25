@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Study three simulated Mobile FR3 Duo tasks through synchronized camera, tactile and wrist measurements and compare three vision-language-action policies.">
+<title>Force and Tactile Feedback in Mobile Bimanual Manipulation</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,">
+<script>window.replays = {};</script>
+<script defer src="data/door.js"></script>
+<script defer src="data/warehouse.js"></script>
+<script defer src="data/kitchen.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#replay" data-zh="跳至多模态回放">Skip to sensor replay</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="Mobile FR3 Duo">
+      <svg width="34" height="30" viewBox="0 0 34 30" fill="none" aria-hidden="true">
+        <path d="M1 6H8V23H15M33 24H26V7H19" stroke="currentColor" stroke-width="4"/>
+        <rect x="13" y="11" width="8" height="8" fill="currentColor"/>
+      </svg>
+      Mobile FR3 Duo
+    </a>
+    <nav aria-label="Sections">
+      <a href="#system" data-zh="系统">System</a>
+      <a href="#replay" data-zh="数据回放">Sensor replay</a>
+      <a href="#results" data-zh="评测">Results</a>
+      <a href="#cases" data-zh="案例">Case studies</a>
+    </nav>
+    <button class="lang" id="language" data-zh="English" type="button">中文</button>
+  </div>
+</header>
+<main id="home">
+  <noscript>This local player requires JavaScript. Enable it or open the individual MP4 files in the media folder.</noscript>
+  <div class="wrap">
+    <section class="hero">
+      <div class="intro">
+        <div class="overline" data-zh="机器人研究　 /　仿真实验">Robotics research &nbsp; / &nbsp; Simulation</div>
+        <h1 data-zh="移动双臂操作中的力觉与触觉反馈">Force and tactile feedback in mobile bimanual manipulation</h1>
+        <p id="question" aria-live="polite">Both grippers have closed around a bin. The shelf may still support its weight. When do the hands really take the load?</p>
+        <div class="actions">
+          <a class="primary" href="#replay"><span data-zh="查看同步回放">Explore sensor data</span> <span aria-hidden="true">↓</span></a>
+          <a href="#results"><span data-zh="比较策略">Compare policies</span> <span aria-hidden="true">↘</span></a>
+        </div>
+      </div>
+      <div class="hero-player">
+        <div class="preview">
+          <video id="overview" muted playsinline loop preload="auto" aria-label="Mobile FR3 Duo demonstration"></video>
+          <div class="stamp" data-zh="示教　 /　3 倍速">DEMONSTRATION &nbsp; / &nbsp; 3×</div>
+          <button id="motion" type="button" aria-label="Pause preview">Ⅱ</button>
+        </div>
+        <div class="tabs" id="overview-tabs" role="group" aria-label="Preview"></div>
+        <div class="preview-caption">
+          <span id="overview-count"></span>
+          <a href="media/warehouse.mp4" id="full-demo" target="_blank" rel="noopener" data-zh="多视角录像 ↗">Multi-view recording ↗</a>
+        </div>
+      </div>
+    </section>
+    <dl class="counts">
+      <div><dt data-zh="仿真任务">Simulated tasks</dt><dd>3</dd></div>
+      <div><dt data-zh="验收示教">Accepted demonstrations</dt><dd>320</dd></div>
+      <div><dt data-zh="30 Hz 记录帧数">Recorded frames at 30 Hz</dt><dd>873,391</dd></div>
+      <div><dt data-zh="视觉语言动作策略">VLA policies</dt><dd>3</dd></div>
+    </dl>
+    <section id="system" class="section">
+      <span class="overline" data-zh="01　 /　系统">01 &nbsp; / &nbsp; System</span>
+      <h2 data-zh="从遥操作到自主执行">From teleoperation to autonomous trials</h2>
+      <div class="process">
+        <article><h3 data-zh="双臂与移动底盘">Moving both arms</h3>
+          <p data-zh="操作员用 VR 示范关键动作。ROS 2 将左右手的目标传给两套 RMPflow 控制器，另行控制夹爪、升降柱和移动底盘。">An operator demonstrated key motions in VR. ROS 2 relayed the hand targets to two RMPflow controllers. Separate commands drove the grippers, lift and mobile base.</p>
+        </article>
+        <article><h3 data-zh="记录接触过程">Recording contact</h3>
+          <p data-zh="研究人员在编程智能体协助下编写并审核任务程序，在不同初始条件下运行。仿真频率为 60 Hz，每两步记录一次三路视觉、四路指尖触觉和双腕六轴读数。">Researchers reviewed agent-assisted task programs and varied the starting conditions. At 30 Hz, they recorded three camera views, four fingertip images and six-axis readings at both wrists.</p>
+        </article>
+        <article><h3 data-zh="测试完整策略">Testing policies</h3>
+          <p data-zh="每项任务分别微调三种视觉语言动作策略。控制系统将策略输出转换成统一的 20 维全身指令。评测时记录物体响应和任务进度。">Three vision-language-action policies were fine-tuned for each task. The controller decoded predictions into 20 whole-body command values. Evaluation tracked how the objects moved and which stages the robot completed.</p>
+        </article>
+      </div>
+      <figure class="pipeline">
+        <a href="media/system.png" target="_blank" rel="noopener">
+          <img src="media/system.png" alt="Mobile FR3 Duo workflow, from teleoperation to training data and policy evaluation" width="2400" height="1465" loading="lazy">
+          <span data-zh="放大系统图 ↗">Open full diagram ↗</span>
+        </a>
+      </figure>
+    </section>
+  </div>
+  <section id="replay" class="dark section">
+    <div class="wrap">
+      <span class="overline" data-zh="02　 /　示教数据">02 &nbsp; / &nbsp; Demonstration data</span>
+      <h2 data-zh="同步查看七路图像和接触信号">Seven views on one timeline</h2>
+      <p class="deck" data-zh="选择一条示教，拖动时间轴或点击曲线，逐帧查看手指、腕部与物体的变化。这里的示教样例与上方多视角录像来自单独导出，时间轴可能不同。">Select a demonstration, then scrub the timeline or click a trace to inspect a frame. These sample exports and the multi-view recordings above can have different timelines.</p>
+      <div class="tabs" id="replay-tabs" role="group" aria-label="Recorded task"></div>
+      <div class="viewer">
+        <div class="screen">
+          <div class="labels"><span data-zh="头部">Head</span><span data-zh="左腕">Left wrist</span><span data-zh="右腕">Right wrist</span></div>
+          <div id="feed">
+            <video id="sensor-video" playsinline muted preload="auto" aria-label="Head, two wrists and four simulated GelSight views"></video>
+            <div class="guides" aria-hidden="true"></div>
+          </div>
+          <div class="labels pads"><span data-zh="左手 · 左指">Left · L</span><span data-zh="左手 · 右指">Left · R</span><span data-zh="右手 · 左指">Right · L</span><span data-zh="右手 · 右指">Right · R</span></div>
+        </div>
+        <div class="trace">
+          <div class="metric-row">
+            <select id="metric" aria-label="Signal">
+              <option value="force" data-zh="腕部合力 · N">Wrist force · N</option>
+              <option value="torque" data-zh="腕部合力矩 · N·m">Wrist torque · N·m</option>
+              <option value="grip" data-zh="夹爪关节角 · rad">Gripper angle · rad</option>
+              <option value="arm" data-zh="机械臂关节角 · rad">Arm angle · rad</option>
+            </select>
+            <select id="joint" aria-label="Joint" hidden><option>J1</option><option>J2</option><option>J3</option><option>J4</option><option>J5</option><option>J6</option><option>J7</option></select>
+          </div>
+          <div class="readings">
+            <div><span class="key left" data-zh="左">Left</span><b id="lv"></b></div>
+            <div><span class="key right" data-zh="右">Right</span><b id="rv"></b></div>
+          </div>
+          <div class="plot"><canvas id="chart" aria-label="Sample timeline"></canvas></div>
+          <div class="sensor-footer"><span data-zh="指垫接触力 · N">Pad contact forces · N</span>
+            <b id="finger-data"></b>
+            <span data-zh="升降柱 · m">Lift · m</span><b id="lift"></b>
+          </div>
+        </div>
+      </div>
+      <div class="transport">
+        <button id="play" aria-label="Play" type="button">▶</button>
+        <input type="range" min="0" max="1" step="1" value="0" id="scrub" aria-label="Frame">
+        <span id="time"></span>
+        <div class="step">
+          <button id="prev" type="button" aria-label="Previous frame">−1</button>
+          <button id="next" type="button" aria-label="Next frame">+1</button>
+        </div>
+        <span id="frame"></span>
+        <select id="speed" aria-label="Playback speed">
+          <option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option>
+        </select>
+      </div>
+      <div id="moments"></div>
+      <p class="footnote" data-zh="三条样例各含一条 30 Hz 记录。触觉图像由 GelSight 模拟生成。曲线显示两腕关节反力或力矩的向量模长，包含重力和惯性效应。四个指垫接触力单独从 PhysX 读取，按画面从左到右排列。">Each sample contains one 30 Hz recording. GelSight images are simulated. Wrist curves show norms of joint reaction forces or torques, including gravity and inertia. Four separate PhysX pad forces follow the image order from left to right.</p>
+      <div class="exports"><a href="data/dataset.csv" download data-zh="下载示教统计表 ↓">Demonstration counts ↓</a><a href="media/warehouse-sensors.mp4" id="download-episode" download data-zh="下载当前七路拼接视频 ↓">Current seven-view video ↓</a></div>
+      <p id="media-error" role="alert" hidden data-zh="无法读取视频。请完整解压目录，并用支持 H.264 的浏览器打开此页。">Playback unavailable. Extract the complete directory and open this page in a browser with H.264 support.</p>
+    </div>
+  </section>
+  <div class="wrap">
+    <section id="results" class="section">
+      <span class="overline" data-zh="03　 /　闭环仿真">03 &nbsp; / &nbsp; Closed-loop simulation</span>
+      <h2 data-zh="任务完成率">Task completion</h2>
+      <p class="deck" data-zh="论文 v17 的统计表每种策略、每个任务各计 20 次试验。以下完成次数和阶段计数均转录自论文。示例录像来自单独的运行批次。">The v17 thesis tables report 20 starts per task and policy. The completion and stage counts below are transcribed from the thesis. Example clips come from separate runs.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th data-zh="策略">Policy</th><th data-zh="开门通行">Door traversal</th><th data-zh="货架搬箱">Bin transfer</th><th data-zh="洗碗机取盘">Dishwasher unloading</th></tr></thead>
+          <tbody id="scores"></tbody>
+        </table>
+      </div>
+      <div class="row"><span class="small" data-zh="一次成功对应 5 个百分点。">One additional completion changes a rate by five percentage points.</span><a href="data/trials.csv" download data-zh="下载统计表 ↓">Download counts ↓</a></div>
+      <p class="scope" data-zh="三个模型都接收双腕的力和力矩。LingBot-VLA + Touch 还接收指尖触觉历史。预训练和动作解码也有差异，无法将结果单独归因于触觉输入。">All three policies used force and torque at both wrists. LingBot-VLA + Touch also used fingertip history. Pretraining and action decoding differed, so the comparison cannot isolate the effect of touch.</p>
+      <div class="stage-grid">
+        <div><h3 data-zh="哪一步最难？">Where did progress stop?</h3>
+          <div id="stage-tabs" class="tabs" role="group" aria-label="Stage analysis"></div>
+          <p id="finding"></p>
+        </div>
+        <div><div id="stage"></div><div class="small" id="stage-note"></div><a class="small export-link" href="data/stages.csv" download data-zh="下载各阶段计数 ↓">Download stage counts ↓</a></div>
+      </div>
+    </section>
+    <section id="cases" class="section">
+      <span class="overline" data-zh="04　 /　自主策略录像">04 &nbsp; / &nbsp; Autonomous policy recordings</span>
+      <h2 data-zh="比较三种策略的动作">Compare the three policies</h2>
+      <p class="deck" data-zh="这些历史录像来自不同批次，初始条件和训练步数也有差异。它们展示了各自回合中发生的动作，不能用来重算上方的完成率。">These archived examples come from different batches, starting conditions and checkpoints. Use them to inspect individual actions. They cannot reconstruct the completion rates above.</p>
+      <div id="policies">
+        <div class="row">
+          <div id="policy-tabs" class="tabs" role="group" aria-label="Policy videos"></div>
+          <button id="together" type="button"></button>
+        </div>
+        <div class="triptych" id="policy-players"></div>
+        <p id="clip-note" class="small"></p>
+      </div>
+      <h2 data-zh="再次尝试后，物体动了吗？">Did the object move on the next attempt?</h2>
+      <div class="cases">
+        <article>
+          <video controls playsinline muted preload="metadata" src="media/retry.mp4" aria-label="ForceVLA and π0.5 bin grasp attempts"></video>
+          <h3 data-zh="空抓后再次闭合">A second grasp after a miss</h3>
+          <p data-zh="左边的 ForceVLA 在抓空后回撤、张开并再次闭合，箱子仍未离架。右边的 π₀.₅ 一直维持闭合指令。观察两次尝试中指垫与箱沿的相对高度。">ForceVLA (left) withdrew, reopened and closed again. The bin stayed on the shelf. π₀.₅ (right) kept commanding the grippers closed. Watch the fingertip height relative to the rim.</p>
+        </article>
+        <article>
+          <video controls playsinline muted preload="metadata" src="media/rack.mp4" aria-label="LingBot-VLA + Touch rack trials 15 and 13"></video>
+          <h3 data-zh="两次接触，同一个把手">Two encounters with the same handle</h3>
+          <p data-zh="LingBot-VLA + Touch 第 15 组（左）指垫接触一度恢复，上篮却最多移动 22 mm。第 13 组（右）抓稳把手，把上篮拉出超过 240 mm。">In LingBot-VLA + Touch trial 15 (left), fingertip contact briefly returned but the rack moved at most 22 mm. In trial 13 (right), the grasp held and the rack traveled over 240 mm.</p>
+        </article>
+      </div>
+      <p class="small" data-zh="原片带有中文标注，部分镜头变速。单个案例解释动作差异，不能用来估算策略的恢复率。">The clips retain Chinese annotations and edited playback speeds. Individual cases cannot establish a recovery rate.</p>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap row"><span>Rui Xue &nbsp; / &nbsp; <span data-zh="移动双臂操作研究">Mobile bimanual manipulation</span></span><a href="#home" data-zh="返回页首 ↑">Back to top ↑</a></div></footer>
+</body>
+</html>

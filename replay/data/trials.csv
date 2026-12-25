@@ -1,0 +1,10 @@
+task,policy,completed,trials,completion_percent
+door,pi05,4,20,20
+door,forcevla,8,20,40
+door,lingbot_vla_touch,12,20,60
+warehouse,pi05,3,20,15
+warehouse,forcevla,5,20,25
+warehouse,lingbot_vla_touch,6,20,30
+kitchen,pi05,1,20,5
+kitchen,forcevla,2,20,10
+kitchen,lingbot_vla_touch,2,20,10

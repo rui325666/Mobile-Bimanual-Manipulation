@@ -1,0 +1,13 @@
+task,stage,measure,pi05,forcevla,lingbot_vla_touch,reported_starts_per_policy
+door,open,successive_stage,14,18,20,20
+door,handoff,successive_stage,6,16,16,20
+door,passage,successive_stage,4,8,12,20
+warehouse,grasp,successive_stage,8,7,17,20
+warehouse,extract,successive_stage,6,6,9,20
+warehouse,carry,successive_stage,3,5,8,20
+warehouse,place,successive_stage,3,5,6,20
+kitchen,open_door,independent_event,20,20,20,20
+kitchen,pull_rack,independent_event,11,19,15,20
+kitchen,secure_lift,independent_event,5,2,4,20
+kitchen,close_door,independent_event,1,12,2,20
+kitchen,completion,whole_task,1,2,2,20

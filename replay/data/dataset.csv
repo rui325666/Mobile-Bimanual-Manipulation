@@ -1,0 +1,4 @@
+task,accepted_demonstrations,recorded_frames,fps,preview_frames,preview_file
+door,100,91936,30,663,door-sensors.mp4
+warehouse,120,458355,30,3665,warehouse-sensors.mp4
+kitchen,100,323100,30,3231,kitchen-sensors.mp4
