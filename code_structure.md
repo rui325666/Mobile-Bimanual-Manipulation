@@ -68,6 +68,7 @@ The raw overlays are assembly inputs. Open the resulting root layers in the inst
 | Source | What to look for · 阅读重点 |
 |---|---|
 | [Entry](isaaclab_fr3_duo/launch.py) · [Walkthrough](docs/06_interactive_scene.md) | AppLauncher, CLI and scene selection · 启动与参数 |
+| [Automatic](isaaclab_fr3_duo/automatic) · [Guide](docs/12_automatic.md) · [Validation](scripts/validate_automatic.py) | Full door, shelf and plate experiments · 三个自动实验与历史对照 |
 | [Scenes](isaaclab_fr3_duo/scenes) · [Demos](isaaclab_fr3_duo/demos) · [Loop](isaaclab_fr3_duo/runtime.py) | InteractiveSceneCfg, motion profiles and physics · 关节动作与仿真步进 |
 | [Optics](docs/07_gelsight.md) · [Arms](docs/08_rmpflow.md) · [Commands](docs/09_vr.md) | Four pads, two arms and a mobile base · 触觉、手柄与底盘 |
 | [Data](docs/10_recording.md) · [Validation](docs/11_validation.md) | 30 Hz HDF5 and test suite · 录制与复现 |

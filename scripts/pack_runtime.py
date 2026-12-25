@@ -23,10 +23,13 @@ def copy_file(source, dest):
 def copy_runtime(root, out):
     """Allowlist portable code. Never copy recordings, editable installs, git data or local input maps."""
     for pattern in ("run.sh", "scripts/*.py", "tests/test_*.py", PACKAGE + "/*.py",
-                    PACKAGE + "/*/*.py", "docs/0[5-9]_*.md", "docs/1[0-1]_*.md", "docs/runtime_checks.json"):
+                    PACKAGE + "/*/*.py", "docs/0[5-9]_*.md", "docs/1[0-2]_*.md", "docs/runtime_checks.json"):
         for f in root.glob(pattern):
             if "assets" not in f.relative_to(root).parts:
                 copy_file(f, out / f.relative_to(root))
+    for f in (root / PACKAGE / "automatic").rglob("*"):
+        if f.is_file() and f.suffix in {".py", ".npz", ".json", ".yaml", ".urdf", ".usda"}:
+            copy_file(f, out / f.relative_to(root))
     guide = root / "RUNTIME.md"
     if not guide.is_file():
         guide = root / "README.md"

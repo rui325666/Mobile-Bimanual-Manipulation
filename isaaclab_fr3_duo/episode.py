@@ -73,8 +73,9 @@ class Episode:
     def __exit__(self, error, *_):
         try:
             self.file.attrs["frames"] = self.frames
-            self.file.attrs["complete"] = error is None and self.frames > 0
+            self.file.attrs["complete"] = (error is None and self.frames > 0
+                                           and self.file.attrs.get("task_success", True))
         finally:
             self.file.close()
-        if error is None and not self.frames:
+        if error is None and not self.frames and self.meta["control"] != "auto":
             raise RuntimeError("No frames recorded")

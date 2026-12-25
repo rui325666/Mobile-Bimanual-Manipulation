@@ -10,7 +10,7 @@ bash run.sh demo warehouse
 bash run.sh demo kitchen
 ```
 
-在本地完整包或已装好 2.1 资产的仓库根目录执行，一次运行一个。环境为 Python 3.11、Isaac Sim 5.1、Isaac Lab 2.3。没有显示器时在命令末尾加 `--headless --steps 120`。原来的 `bash run.sh door` 仍然只检查 USD 加载与物理步进。加上 `demo` 后才进入本页的 InteractiveScene 和动作循环。
+在本地完整包或已装好 2.1 资产的仓库根目录执行，一次运行一个。环境为 Python 3.11、Isaac Sim 5.1、Isaac Lab 2.3。没有显示器时在命令末尾加 `--headless --steps 120`。原来的 `bash run.sh door` 仍然只检查 USD 加载与物理步进。加上 `demo` 运行教学动作。加上 [`auto`](12_automatic.md) 则进入同一套 InteractiveScene 中的完整实验。
 
 ## 1 · 场景里有什么
 
@@ -38,14 +38,14 @@ class WarehouseSceneCfg(InteractiveSceneCfg):
 | 步骤 | 源码入口 | 这一段设置了什么 |
 |---|---|---|
 | 1 | [run.sh](../run.sh#L12) → [开门入口](../isaaclab_fr3_duo/demos/door.py#L10) | 找到当前包或 `FR3_ASSETS_DIR`，以 Python 模块方式运行，传入任务名 `door`。 |
-| 2 | [launch.options](../isaaclab_fr3_duo/launch.py#L10) | 选择 USD、控制模式、GUI、物理步数、传感器和输出位置。 |
-| 3 | [launch.main](../isaaclab_fr3_duo/launch.py#L54) | 先创建 `AppLauncher`。需要图像时启用相机，需要末端控制时加载运动生成扩展。随后导入依赖 Kit 的模块。 |
+| 2 | [launch.options](../isaaclab_fr3_duo/launch.py#L11) | 选择 USD、控制模式、GUI、物理步数、传感器和输出位置。 |
+| 3 | [launch.main](../isaaclab_fr3_duo/launch.py#L61) | 先创建 `AppLauncher`。需要图像时启用相机，需要末端控制时加载运动生成扩展。随后导入依赖 Kit 的模块。 |
 | 4 | [runtime.build](../isaaclab_fr3_duo/runtime.py#L26) → [prepare_stage](../isaaclab_fr3_duo/view_stage.py#L32) | `open_stage` 打开组合 USD。在临时会话层停用旧 ROS 控制图、检查任务对象、恢复机器人外观。退出时不写回原文件。 |
-| 5 | [SimulationContext](../isaaclab_fr3_duo/runtime.py#L32) | 物理步长 1/60 s，CPU PhysX。仓储复用 `/World/PhysicsScene`，开门和厨房复用 `/physicsScene`。关闭 Fabric 的独立位姿同步，保证视觉与刚体一致。渲染仍需要 GPU。 |
-| 6 | [选择 SceneCfg](../isaaclab_fr3_duo/runtime.py#L38) → [配置关节初值](../isaaclab_fr3_duo/scenes/robot.py#L28) | 选场景类，创建一个环境。按 USD 读取升降、手臂和夹爪起点，再挂载可选传感器。 |
-| 7 | [实例化与复位](../isaaclab_fr3_duo/runtime.py#L50) | `scene = InteractiveScene(cfg)` 创建运行对象。`sim.reset()` 初始化物理句柄，`scene.reset()` 重置内部缓冲，再显式设置第一帧保持目标。 |
-| 8 | [运行入口](../isaaclab_fr3_duo/runtime.py#L96) → [控制循环](../isaaclab_fr3_duo/runtime.py#L129) | 用 `scene["robot"]` 取出机器人，计算动作、提交给仿真器、推进一个物理步、读取新状态。 |
-| 9 | [采样](../isaaclab_fr3_duo/runtime.py#L150) → [HDF5](../isaaclab_fr3_duo/episode.py#L47) | 按需读取三路 RGB、四路触觉和关节反馈。每两个物理步写入一次记录。 |
+| 5 | [SimulationContext](../isaaclab_fr3_duo/runtime.py#L46) | 物理步长 1/60 s，CPU PhysX。仓储复用 `/World/PhysicsScene`，开门和厨房复用 `/physicsScene`。关闭 Fabric 的独立位姿同步，保证视觉与刚体一致。渲染仍需要 GPU。 |
+| 6 | [选择 SceneCfg](../isaaclab_fr3_duo/runtime.py#L56) → [配置关节初值](../isaaclab_fr3_duo/scenes/robot.py#L28) | 选场景类，创建一个环境。按 USD 读取升降、手臂和夹爪起点，再挂载可选传感器。 |
+| 7 | [实例化与复位](../isaaclab_fr3_duo/runtime.py#L69) | `scene = InteractiveScene(cfg)` 创建运行对象。`sim.reset()` 初始化物理句柄，`scene.reset()` 重置内部缓冲，再显式设置第一帧保持目标。 |
+| 8 | [运行入口](../isaaclab_fr3_duo/runtime.py#L117) → [控制循环](../isaaclab_fr3_duo/runtime.py#L155) | 用 `scene["robot"]` 取出机器人，计算动作、提交给仿真器、推进一个物理步、读取新状态。 |
+| 9 | [采样](../isaaclab_fr3_duo/runtime.py#L188) → [HDF5](../isaaclab_fr3_duo/episode.py#L47) | 按需读取三路 RGB、四路触觉和关节反馈。每两个物理步写入一次记录。 |
 
 配置里 `num_envs=1`、`env_spacing=3.0`、`replicate_physics=False`。现有路径指向同一台完整机器人。要扩展到并行训练，需先重构 USD 的命名空间、引用和物理场景。单独把 1 改成 128 不会得到 128 台独立机器人。
 
@@ -67,10 +67,10 @@ class WarehouseSceneCfg(InteractiveSceneCfg):
 
 打开[开门 Demo](../isaaclab_fr3_duo/demos/door.py#L5)，找到 `right_right_finger_joint`。第一个 right 指右臂，第二个 right 是该夹爪的主指。第 60 步时，`phase` 达到 1，夹爪目标相对起点增加 15°，即约 0.262 rad。第 120 步回到起点。
 
-1. [JointDemo 初始化](../isaaclab_fr3_duo/runtime.py#L72)根据名字找关节索引，保存场景起点。
-2. [JointDemo.step](../isaaclab_fr3_duo/runtime.py#L83)按仿真时钟计算平滑往返曲线，将增量加到起点，再用 `set_joint_position_target` 写入目标缓冲。
-3. [物理步进](../isaaclab_fr3_duo/runtime.py#L141)按下面三行的次序执行。物理引擎在这一步处理电机、碰撞、重力和 Mimic 联动。
-4. [录制采样](../isaaclab_fr3_duo/recording.py#L92)分别读取实测关节位置和目标位置。回放时可比较同一帧的 `state[30]` 与 `action[15]`，两者都表示右夹爪角，单位 rad，索引从零开始。
+1. [JointDemo 初始化](../isaaclab_fr3_duo/runtime.py#L96)根据名字找关节索引，保存场景起点。
+2. [JointDemo.step](../isaaclab_fr3_duo/runtime.py#L104)按仿真时钟计算平滑往返曲线，将增量加到起点，再用 `set_joint_position_target` 写入目标缓冲。
+3. [物理步进](../isaaclab_fr3_duo/runtime.py#L176)按下面三行的次序执行。物理引擎在这一步处理电机、碰撞、重力和 Mimic 联动。
+4. [录制采样](../isaaclab_fr3_duo/recording.py#L95)分别读取实测关节位置和目标位置。回放时可比较同一帧的 `state[30]` 与 `action[15]`，两者都表示右夹爪角，单位 rad，索引从零开始。
 
 ```python
 scene.write_data_to_sim()                  # 把缓存中的动作交给物理引擎
@@ -98,8 +98,8 @@ bash run.sh demo kitchen --start ready --control hold
 
 从仓储例子开始。先给新任务准备一个组合 USD，在 Isaac Sim 的 Stage 树核对机器人、独立刚体、灯光和 PhysicsScene 路径。复制 [warehouse.py 场景定义](../isaaclab_fr3_duo/scenes/warehouse.py)，改对象名和 Prim 路径。新增物体可用 `spawn=UsdFileCfg(usd_path=...)` 加载，已有物体用 `spawn=None`。复制[仓储动作函数](../isaaclab_fr3_duo/demos/warehouse.py)，只更改需要移动的关节和增量。
 
-随后更新 [TASKS 映射](../isaaclab_fr3_duo/runtime.py#L19)、[命令分发](../run.sh#L12)、[视角和任务检查](../isaaclab_fr3_duo/view_stage.py#L19)及 [PhysicsScene 选择](../isaaclab_fr3_duo/runtime.py#L32)。若要纳入资产校验和分包，同步维护 [ROOTS](../scripts/check_assets.py) 与 [检查规则](../scripts/scene_contract.py)。先运行 `--control hold`，再试一个关节，最后接传感器和末端控制。三个 Demo 用来验证场景和控制链路，完整开门通行、搬运和取盘操作另需示教轨迹或任务策略。
+随后更新 [TASKS 映射](../isaaclab_fr3_duo/runtime.py#L19)、[命令分发](../run.sh#L12)、[视角和任务检查](../isaaclab_fr3_duo/view_stage.py#L19)及 [PhysicsScene 选择](../isaaclab_fr3_duo/runtime.py#L46)。若要纳入资产校验和分包，同步维护 [ROOTS](../scripts/check_assets.py) 与 [检查规则](../scripts/scene_contract.py)。先运行 `--control hold`，再试一个关节，最后接传感器和末端控制。三个 Demo 用来验证场景和控制链路。下一步见[完整自动实验](12_automatic.md)，其中沿用相同的场景配置。
 
 ## English quick start
 
-Follow [asset setup](05_assets.md). From the project root run `bash run.sh demo door`, replacing `door` with `warehouse` or `kitchen` as needed. Choose `--control hold` for the initial pose, `--control demo` for a two-second joint exercise, `--control rmpflow` for a dual-arm TCP exercise, or `--control vr` for live targets. Use `--headless --steps 120` for a finite run. For the three kitchen poses choose `--start closed|manual|ready`. These single-environment exercises verify the control path. Full task execution requires a policy or demonstrations.
+Follow [asset setup](05_assets.md). From the project root run `bash run.sh demo door`, replacing `door` with `warehouse` or `kitchen` as needed. Choose `--control hold` for the initial pose, `--control demo` for a two-second joint exercise, `--control rmpflow` for a dual-arm TCP exercise, or `--control vr` for live targets. Use `--headless --steps 120` for a finite run. For the three kitchen poses choose `--start closed|manual|ready`. These single-environment exercises verify the control path. Use [auto](12_automatic.md) for the full tasks.

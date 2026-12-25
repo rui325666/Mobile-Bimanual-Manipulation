@@ -2,6 +2,14 @@
 
 [Scene guide](06_interactive_scene.md) · [GelSight](07_gelsight.md) · [Controller](08_rmpflow.md) · [VR](09_vr.md) · [Recording](10_recording.md)
 
+## Three automatic experiments
+
+See [automatic experiments](12_automatic.md) for the separate physical checks and reference trajectories.
+
+```bash
+python scripts/validate_automatic.py --strict --output outputs/three_tasks
+```
+
 ## Local setup
 
 These are single-robot simulation checks. Use Python 3.11 with Isaac Lab 2.3.0 and Isaac Sim 5.1 on a machine with an NVIDIA RTX GPU. Start with the [local pack instructions](05_assets.md). The source checkout excludes the original USD, textures, calibration data and headset app. The live runtime needs access to those inputs for the corresponding features. Kit manages its own license prompt.

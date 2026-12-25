@@ -94,7 +94,7 @@ The collection contains 320 demonstrations. The offline player includes one sync
 
 ## Isaac Lab runtime
 
-This branch includes three InteractiveScene demos, optional four-pad optical sensing, dual-arm RMPflow, Quest and ROS 2 inputs, and 30 Hz HDF5 recording. **The original USD assets and third-party calibration files are separate.** Use a compatible local asset pack before running the commands below. The demos exercise joints and sensors. Reproducing entire manipulation tasks requires task-specific trajectories or policies.
+This branch includes three InteractiveScene demos, optional four-pad optical sensing, dual-arm RMPflow, Quest and ROS 2 inputs, and 30 Hz HDF5 recording. **The original USD assets and third-party calibration files are separate.** Use a compatible local asset pack before running the commands below. Run [the three automatic experiments](docs/12_automatic.md) with the original task controllers.
 
 [Runtime ZIP](https://github.com/rui325666/Mobile-Bimanual-Manipulation/archive/refs/heads/codex/isaaclab-runtime.zip) · [Assets](docs/05_assets.md) · [Demos](docs/06_interactive_scene.md) · [GelSight](docs/07_gelsight.md) · [RMPflow](docs/08_rmpflow.md) · [VR](docs/09_vr.md) · [Recording](docs/10_recording.md) · [Validation](docs/11_validation.md)
 
@@ -102,7 +102,9 @@ This branch includes three InteractiveScene demos, optional four-pad optical sen
 # Use Isaac Lab 2.3 / Isaac Sim 5.1. Install the extracted local pack once.
 python scripts/prepare_assets.py --source /path/to/FR3-Duo-Assets-v1.0
 bash run.sh check
+bash run.sh auto door
+bash run.sh auto warehouse
+bash run.sh auto kitchen
+# Short joint exercise
 bash run.sh demo door
-bash run.sh demo warehouse
-bash run.sh demo kitchen
 ```

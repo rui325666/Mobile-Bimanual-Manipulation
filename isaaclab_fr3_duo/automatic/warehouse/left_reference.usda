@@ -1,0 +1,311 @@
+#usda 1.0
+(
+    customLayerData = {
+        string scene_profile = "warehouse"
+        double tacex_legacy_ik_target_z_shift = -0.15
+    }
+    defaultPrim = "World"
+    doc = "Reference left FR3. Opposite arm reflected in base_link sagittal plane."
+    metersPerUnit = 1
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+over "mobile_fr3_duo_v0_2"
+{
+    over "right_Robotiq_2F_85"
+    {
+        over "right_Robotiq_2F_85"
+        {
+            over "Joints"
+            {
+                over "right_outer_knuckle_joint"
+                {
+                    float state:angular:physics:position = 0
+                }
+
+                over "right_right_inner_finger_joint"
+                {
+                    float drive:angular:physics:targetPosition = 0
+                    float state:angular:physics:position = 0
+                }
+
+                over "right_right_inner_finger_knuckle_joint"
+                {
+                    float drive:angular:physics:targetPosition = 0
+                    float state:angular:physics:position = 0
+                }
+
+                over "right_left_inner_finger_knuckle_joint"
+                {
+                    float state:angular:physics:position = 0
+                }
+
+                over "right_left_inner_finger_joint"
+                {
+                    float drive:angular:physics:targetPosition = 0
+                    float state:angular:physics:position = 0
+                }
+
+                over "right_right_finger_joint"
+                {
+                    float drive:angular:physics:targetPosition = 0
+                    float state:angular:physics:position = 0
+                }
+            }
+
+            over "base_link"
+            {
+                quatd xformOp:orient = (1, -1.2904109769905603e-16, -4.619681966588229e-17, -2.754263061202605e-20)
+                double3 xformOp:translate = (5.441600810451293e-17, -9.477236432788022e-16, -1.3245847895863859e-15)
+            }
+
+            over "right_outer_knuckle"
+            {
+                quatd xformOp:orient = (0.9170601756075925, 0.3987488361294257, -2.5915745756225424e-17, 8.359201733513677e-17)
+                double3 xformOp:translate = (4.0196331394969267e-16, 0.04970660805702066, -0.004997462965548707)
+            }
+
+            over "left_outer_knuckle"
+            {
+                quatd xformOp:orient = (0.9170601612439949, -0.39874886916345964, -4.103810457963361e-18, -4.7699747833492993e-17)
+                double3 xformOp:translate = (3.473629424653078e-16, -0.04970661550760416, -0.004997461568565093)
+            }
+
+            over "right_outer_finger"
+            {
+                quatd xformOp:orient = (0.9170601978713604, 0.3987487849262233, 3.970156817224856e-8, 1.4390306770681656e-8)
+                double3 xformOp:translate = (3.7248352525708962e-9, 0.049706604331731234, -0.004997476935388488)
+            }
+
+            over "left_outer_finger"
+            {
+                quatd xformOp:orient = (0.9170601037895888, -0.3987490012995974, -2.9197828691650553e-8, 3.854729578369544e-8)
+                double3 xformOp:translate = (7.45058060772155e-9, -0.049706611782313476, -0.0049974694848073375)
+            }
+
+            over "right_inner_finger"
+            {
+                quatd xformOp:orient = (0.9999999999999901, -1.3408691422215547e-7, 3.066522274930477e-8, 2.9022636868552184e-8)
+                double3 xformOp:translate = (1.0267452739265971e-8, -0.04357963055372331, 0.013366296887396288)
+            }
+
+            over "left_inner_finger"
+            {
+                quatd xformOp:orient = (0.999999999999996, -7.499565894781724e-8, -1.1480456941049654e-8, 4.730175509746803e-8)
+                double3 xformOp:translate = (-1.7352446410821699e-9, 0.04357962682843091, 0.013366274535654492)
+            }
+
+            over "right_inner_knuckle"
+            {
+                quatd xformOp:orient = (0.9170602488623059, 0.3987486676549576, 3.970156132304124e-8, 1.4390309474684307e-8)
+                double3 xformOp:translate = (4.7092918643485865e-9, 0.048775464296339874, 0.010163940489290965)
+            }
+
+            over "gelsight_mini_case_right_rightfinger"
+            {
+                quatf xformOp:orient = (0.7071069, 0.70710665, 4.2205688e-8, -1.1614836e-9)
+                double3 xformOp:translate = (1.593502393153467e-8, 0.0014204056497421394, 0.14836628481956826)
+            }
+
+            over "left_inner_knuckle"
+            {
+                quatd xformOp:orient = (0.917060175607591, -0.39874883612942635, -2.9197823967309658e-8, 3.8547297776671535e-8)
+                double3 xformOp:translate = (7.017855602045751e-9, -0.048775468021632705, 0.010163947939871786)
+            }
+
+            over "gelsight_mini_case_right_leftfinger"
+            {
+                quatf xformOp:orient = (-0.7071067, 0.7071068, 4.15653e-8, -2.5329484e-8)
+                double3 xformOp:translate = (-5.778108107250907e-10, -0.0014203529227410218, 0.14836628128526214)
+            }
+
+            over "gelsight_mini_gelpad_right_rightfinger"
+            {
+                quatf xformOp:orient = (0.7071069, 0.70710665, 4.2205688e-8, -1.1614836e-9)
+                double3 xformOp:translate = (1.7328110684304958e-8, -0.02257959435025678, 0.14836628998794976)
+            }
+
+            over "gelsight_mini_gelpad_right_leftfinger"
+            {
+                quatf xformOp:orient = (-0.7071067, 0.7071068, 4.15653e-8, -2.5329484e-8)
+                double3 xformOp:translate = (-2.848295245715564e-9, 0.022579647077258916, 0.14836627768547084)
+            }
+        }
+    }
+
+    over "joints"
+    {
+        over "right_fr3v2_joint1"
+        {
+            float drive:angular:physics:targetPosition = -0
+            float state:angular:physics:position = -0
+        }
+
+        over "right_fr3v2_joint2"
+        {
+            float drive:angular:physics:targetPosition = 0
+            float state:angular:physics:position = 0
+        }
+
+        over "right_fr3v2_joint3"
+        {
+            float drive:angular:physics:targetPosition = -0
+            float state:angular:physics:position = -0
+        }
+
+        over "right_fr3v2_joint4"
+        {
+            float drive:angular:physics:targetPosition = 0
+            float state:angular:physics:position = 0
+        }
+
+        over "right_fr3v2_joint5"
+        {
+            float drive:angular:physics:targetPosition = -0
+            float state:angular:physics:position = -0
+        }
+
+        over "right_fr3v2_joint6"
+        {
+            float drive:angular:physics:targetPosition = 0
+            float state:angular:physics:position = 0
+        }
+
+        over "right_fr3v2_joint7"
+        {
+            float drive:angular:physics:targetPosition = -0
+            float state:angular:physics:position = -0
+        }
+    }
+
+    over "right_fr3v2_link1"
+    {
+        quatd xformOp:orient = (0.8658065795898438, 0.4368784572257741, 0.022287928457173405, 0.2429391458700117)
+        double3 xformOp:translate = (0.5254375934600831, -0.2984897792339325, 0.70643949508667)
+    }
+
+    over "right_fr3v2_link2"
+    {
+        quatd xformOp:orient = (0.9211372733116149, -0.30329833556359176, -0.15602404843089138, 0.1875439673026911)
+        double3 xformOp:translate = (0.5254375934600831, -0.29848977923393294, 0.70643949508667)
+    }
+
+    over "right_fr3v2_link1_accelerometer_bottom"
+    {
+        quatd xformOp:orient = (0.5187269449234009, -0.3247904661883995, 0.10413773942635321, 0.7839571677781421)
+        double3 xformOp:translate = (0.5792246460914613, -0.3358531594276428, 0.6419564485549927)
+    }
+
+    over "right_fr3v2_link1_accelerometer_top"
+    {
+        quatd xformOp:orient = (0.15602691471576696, -0.18754517578712543, 0.9211373838369777, -0.3032957781130878)
+        double3 xformOp:translate = (0.5762469172477723, -0.33165979385375977, 0.6329717040061951)
+    }
+
+    over "right_fr3v2_link3"
+    {
+        quatd xformOp:orient = (0.8658065199851991, 0.4368785465040398, 0.02228793453222703, 0.24293919718712323)
+        double3 xformOp:translate = (0.6047105193138124, -0.5341229438781743, 0.9015002846717838)
+    }
+
+    over "right_fr3v2_link2_accelerometer_bottom"
+    {
+        quatd xformOp:orient = (0.44043183326721175, 0.3246798518155449, -0.2931588534839276, 0.7840029851307379)
+        double3 xformOp:translate = (0.573237180709839, -0.37912675738334656, 0.7819800376892094)
+    }
+
+    over "right_fr3v2_link2_accelerometer_top"
+    {
+        quatd xformOp:orient = (-0.022290632128715508, -0.2429407065560807, 0.8658073327608287, 0.4368759587742432)
+        double3 xformOp:translate = (0.5664985775947572, -0.3727574348449707, 0.7865808010101313)
+    }
+
+    over "right_fr3v2_link4"
+    {
+        quatd xformOp:orient = (0.3032980859279631, 0.9211374070338418, 0.18754381897298958, 0.15602392252610026)
+        double3 xformOp:translate = (0.6773903369903566, -0.49781051278114363, 0.9158285260200504)
+    }
+
+    over "right_fr3v2_link3_accelerometer_bottom"
+    {
+        quatd xformOp:orient = (0.3247886002063751, 0.5187281928883475, 0.7839567313589842, -0.10414062817032742)
+        double3 xformOp:translate = (0.6308057308197023, -0.4707555770874028, 0.9699539542198184)
+    }
+
+    over "right_fr3v2_link3_accelerometer_top"
+    {
+        quatd xformOp:orient = (0.921136736869812, -0.30329999132885777, -0.15602436905385716, 0.18754365761095534)
+        double3 xformOp:translate = (0.6290525197982789, -0.46090692281723067, 0.9673031568527224)
+    }
+
+    over "right_fr3v2_link5"
+    {
+        quatd xformOp:orient = (0.8658064603805542, 0.4368786281186303, 0.022287956637890936, 0.24293926081509937)
+        double3 xformOp:translate = (0.7010421752929688, -0.8204622268676767, 1.1385362148284925)
+    }
+
+    over "right_fr3v2_link4_accelerometer_bottom"
+    {
+        quatd xformOp:orient = (0.4404330253601075, 0.32467829777130086, -0.2931616808015362, 0.7840019018077007)
+        double3 xformOp:translate = (0.6351907253265382, -0.5633159279823312, 0.9344482421875012)
+    }
+
+    over "right_fr3v2_link4_accelerometer_top"
+    {
+        quatd xformOp:orient = (-0.022291496396064644, -0.24294061960335822, 0.8658057852874765, 0.4368790298216391)
+        double3 xformOp:translate = (0.6284598112106324, -0.5569418668746957, 0.9390498995780951)
+    }
+
+    over "right_fr3v2_link6"
+    {
+        quatd xformOp:orient = (0.3032980561256411, 0.9211374122966778, 0.18754383218002915, 0.15602393351347446)
+        double3 xformOp:translate = (0.7010421752929688, -0.8204622268676762, 1.1385362148284925)
+    }
+
+    over "right_fr3v2_link5_accelerometer_bottom"
+    {
+        quatd xformOp:orient = (0.32478857040405273, 0.518728210571155, 0.783956728954633, -0.10414065113725454)
+        double3 xformOp:translate = (0.6510074734687805, -0.789083540439607, 1.199141025543214)
+    }
+
+    over "right_fr3v2_link5_accelerometer_top"
+    {
+        quatd xformOp:orient = (0.9211366176605225, -0.3033002260550697, -0.15602445999995576, 0.18754378785125975)
+        double3 xformOp:translate = (0.6492995619773865, -0.7792202234268197, 1.1965057849884047)
+    }
+
+    over "right_fr3v2_link7"
+    {
+        quatd xformOp:orient = (-0.4368782043457031, 0.8658067202583187, 0.2429390980834699, -0.022287941708416414)
+        double3 xformOp:translate = (0.7785672545433044, -0.7817289829254155, 1.153819680213929)
+    }
+
+    over "right_fr3v2_link8"
+    {
+        quatd xformOp:orient = (-0.4368782043457031, 0.8658067202583187, 0.24293909808346986, -0.022287941708416414)
+        double3 xformOp:translate = (0.7517248392105104, -0.7019417881965642, 1.0877705812454235)
+    }
+
+    over "right_d405_camera_with_mount"
+    {
+        over "right_mount_base"
+        {
+            quatd xformOp:orient = (1, 2.6695054973066848e-17, -9.188231457327138e-17, -4.482388640205832e-17)
+            double3 xformOp:translate = (1.152287874960318e-15, 3.2757722886841596e-16, -9.934385921897886e-16)
+        }
+
+        over "right_wrist_cam_mount_link"
+        {
+            quatd xformOp:orient = (1, 5.0961729226858435e-18, -9.834687845219312e-17, -5.1105984050186284e-17)
+            double3 xformOp:translate = (1.2903158539214313e-15, 0.027000000700354874, 0.0362999998033037)
+        }
+
+        over "d405_camera_link"
+        {
+            quatd xformOp:orient = (0.9848077297210693, 0.17364830975749015, -1.331860333258058e-16, -1.2880600442645026e-17)
+            double3 xformOp:translate = (1.3454280570536223e-15, 0.06800000369548813, 0.04439999908208769)
+        }
+    }
+}
+

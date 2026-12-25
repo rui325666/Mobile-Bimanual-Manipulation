@@ -37,13 +37,16 @@ def read_rgb(scene):
     return frames
 
 
-def add_contacts(cfg, stage):
+def add_contacts(cfg, stage, *, prepared=False):
     from isaaclab.sensors import ContactSensorCfg
     from isaaclab.sim import activate_contact_sensors
     from .tactile.gelsight import _paths
     for key in PADS:
         path = _paths(key)[1]
-        activate_contact_sensors(path, stage=stage)
+        # Automatic tasks already prepared all pad reports. Calling the Lab
+        # helper on them would also change the rigid bodies' sleep thresholds.
+        if not prepared:
+            activate_contact_sensors(path, stage=stage)
         setattr(cfg, "force_" + key, ContactSensorCfg(prim_path=path, update_period=0.))
 
 
@@ -100,7 +103,14 @@ class Sampler:
         loads = [float(self.scene["force_" + pad].data.net_forces_w.norm()) for pad in PADS]
         state = np.r_[q[:15], tcp_poses(robot).ravel(), q[15:], base, velocity, wrists.ravel(), loads]
 
-        target = data.joint_pos_target[0].cpu().numpy()
+        if episode.meta["control"] == "auto":
+            # These controllers write USD/DC drives directly, outside the Lab cache.
+            view = robot.root_physx_view
+            target = view.get_dof_position_targets()[0].cpu().numpy()
+            speeds = view.get_dof_velocity_targets()[0].cpu().numpy()
+        else:
+            target = data.joint_pos_target[0].cpu().numpy()
+            speeds = data.joint_vel_target[0].cpu().numpy()
         if controller is None:
             mounts = data.body_link_pose_w[0, self.mounts].cpu().numpy()
             arms = target[self.ids[:14]].reshape(2, 7)
@@ -108,4 +118,4 @@ class Sampler:
         else:
             tcp = controller.targets
         action = np.r_[tcp.ravel(), target[self.ids[15:]], twist, target[self.ids[14]]]
-        episode.append(step, state, action, target, data.joint_vel_target[0].cpu().numpy(), images)
+        episode.append(step, state, action, target, speeds, images)

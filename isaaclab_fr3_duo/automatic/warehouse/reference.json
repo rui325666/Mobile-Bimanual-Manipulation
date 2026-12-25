@@ -1,0 +1,119 @@
+{
+  "source": "warehouse_040_local_002",
+  "frames": 3665,
+  "fps": 30,
+  "phases": [
+    [
+      1,
+      "pick_settle"
+    ],
+    [
+      92,
+      "pick_move_front"
+    ],
+    [
+      751,
+      "pick_pregrasp"
+    ],
+    [
+      931,
+      "pick_approach"
+    ],
+    [
+      1291,
+      "pick_seat"
+    ],
+    [
+      1442,
+      "pick_close"
+    ],
+    [
+      1538,
+      "pick_lift"
+    ],
+    [
+      1718,
+      "pick_extract"
+    ],
+    [
+      2438,
+      "pick_hold"
+    ],
+    [
+      2504,
+      "settle"
+    ],
+    [
+      2548,
+      "back_clear"
+    ],
+    [
+      2805,
+      "turn"
+    ],
+    [
+      4085,
+      "approach"
+    ],
+    [
+      4984,
+      "settle_at_rack"
+    ],
+    [
+      5029,
+      "align_box"
+    ],
+    [
+      5150,
+      "insert"
+    ],
+    [
+      6109,
+      "lower"
+    ],
+    [
+      6234,
+      "seat"
+    ],
+    [
+      6283,
+      "open"
+    ],
+    [
+      6343,
+      "clear_rim"
+    ],
+    [
+      6493,
+      "withdraw"
+    ],
+    [
+      7213,
+      "rest"
+    ],
+    [
+      7272,
+      "verify_support"
+    ],
+    [
+      7331,
+      "done"
+    ]
+  ],
+  "metrics": {
+    "steps": 7331,
+    "elapsed_sim_s": 122.18333333332768,
+    "measured_extraction_m": 0.48377156257629395,
+    "peak_lift_m": 0.058252930641174316,
+    "turn_overshoot_deg": 0.05813878948671027,
+    "turn_center_max_drift_m": 0.013831947754233307,
+    "max_box_bottom_error_after_open_m": 0.00015038642318720985,
+    "max_box_planar_shift_after_open_m": 0.006187762946374821,
+    "initial_distance_to_rack_center_m": 1.445415735244751,
+    "final_distance_to_rack_center_m": 1.4488798618316654,
+    "box_x_m": -3.995706796646118,
+    "box_y_m": -4.352884292602539,
+    "box_z_m": 0.8210967183113098
+  },
+  "measured_joints_sha256": "c99d8c58ef35c87b828f59709a0093d9d334ca8099d6a50b8dbf0f1c05ed2f3e"
+}

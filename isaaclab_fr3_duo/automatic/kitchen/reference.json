@@ -1,0 +1,117 @@
+{
+  "source": "kitchen_full_plate_cycle_30hz",
+  "physics_hz": 60,
+  "phases": [
+    [
+      0,
+      "open dishwasher"
+    ],
+    [
+      661,
+      "left gripper nudges the door"
+    ],
+    [
+      1213,
+      "right gripper opens the door"
+    ],
+    [
+      1741,
+      "reach upper rack handle"
+    ],
+    [
+      2371,
+      "pull upper rack"
+    ],
+    [
+      3163,
+      "approach and pinch"
+    ],
+    [
+      3703,
+      "level and retract"
+    ],
+    [
+      3913,
+      "close door from below"
+    ],
+    [
+      4783,
+      "tuck hands and raise spine"
+    ],
+    [
+      5023,
+      "turn towards counter"
+    ],
+    [
+      5383,
+      "approach counter"
+    ],
+    [
+      5803,
+      "place over counter"
+    ],
+    [
+      5983,
+      "lower to countertop"
+    ],
+    [
+      6103,
+      "release and withdraw"
+    ],
+    [
+      6223,
+      "settle"
+    ]
+  ],
+  "checks": {
+    "closed_start": true,
+    "opened": true,
+    "rack_extended": true,
+    "level_plate_in_gripper_before_closing": true,
+    "door_closed_and_rack_returned": true,
+    "waist_040": true,
+    "supported_before_release": true,
+    "stable_on_target": true,
+    "held_through_transport": true
+  },
+  "metrics": {
+    "steps": 6463,
+    "duration_s": 107.71666666666667,
+    "initial_door_deg": 7.588506156264597e-06,
+    "peak_door_deg": 80.01464717266485,
+    "final_door_deg": 0.002393371192460678,
+    "peak_upper_travel_m": 0.28497815132141113,
+    "final_upper_travel_m": 0.0031921863555908203,
+    "plate_slot": 5,
+    "plate_start_world_m": [
+      2.1342761516571045,
+      0.47001177072525024,
+      0.4432802200317383
+    ],
+    "plate_final_world_m": [
+      1.2938162088394165,
+      1.9825652837753296,
+      0.8019651174545288
+    ],
+    "plate_final_tilt_deg": 1.210433051621537e-05,
+    "final_2s_drift_mm": 0.0,
+    "final_spine_m": 0.39665818214416504,
+    "support_time_s": 101.5,
+    "release_time_s": 101.7
+  },
+  "frames": 3231,
+  "fps": 30,
+  "measured_joints_sha256": "94d15013f478b6f45c452fcfd72e71d17685fab449ca53cfe42ba8885dda117c",
+  "bodies": [
+    "door",
+    "upper",
+    "lower",
+    "plate",
+    "base",
+    "left_leftpad",
+    "left_rightpad",
+    "right_leftpad",
+    "right_rightpad"
+  ],
+  "body_poses_sha256": "d9d89082dc80fad5562d8a4446e9878cfc496fbb8c1ea87d423d8d3f57f4606b"
+}

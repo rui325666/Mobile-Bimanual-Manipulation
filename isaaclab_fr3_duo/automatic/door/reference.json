@@ -1,0 +1,70 @@
+{
+  "source": "Door_Compact_Bilateral_30Hz",
+  "phases": [
+    [
+      1,
+      "settle"
+    ],
+    [
+      91,
+      "right/reach_pregrasp"
+    ],
+    [
+      259,
+      "right/pregrasp"
+    ],
+    [
+      291,
+      "right/align"
+    ],
+    [
+      358,
+      "right/close"
+    ],
+    [
+      431,
+      "right/turn"
+    ],
+    [
+      472,
+      "right/push"
+    ],
+    [
+      528,
+      "right/hold"
+    ],
+    [
+      529,
+      "passage/left_reach"
+    ],
+    [
+      730,
+      "passage/left_push"
+    ],
+    [
+      1210,
+      "passage/clear_and_tuck"
+    ],
+    [
+      1294,
+      "passage/settle"
+    ],
+    [
+      1326,
+      "passage/passed"
+    ]
+  ],
+  "metrics": {
+    "steps": 1326,
+    "elapsed_s": 22.1,
+    "handle_travel_deg": 17.29,
+    "handoff_angle_deg": 11.830088634861264,
+    "max_leaf_deg": 95.21,
+    "far_clearance_m": 1.4341,
+    "base_x_m": 2.9995250701904297,
+    "base_y_m": -0.8238952159881592
+  },
+  "frames": 663,
+  "fps": 30,
+  "measured_joints_sha256": "b49d62fe09557f6d5c4975fdb9fedb902a8958d9c628e708f0c91edeeea85f65"
+}

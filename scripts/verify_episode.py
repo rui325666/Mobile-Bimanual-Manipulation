@@ -55,7 +55,9 @@ def verify(path, seven=False, probe=None):
         require(isinstance(meta["complete"], (bool, np.bool_)) and meta["complete"], "Incomplete episode")
         require(meta["scene"] in ("door", "warehouse", "kitchen", "kitchen_vr", "kitchen_plate_vr_ready"),
                 "Unknown scene")
-        require(meta["control"] in ("demo", "hold", "rmpflow", "vr"), "Unknown control")
+        require(meta["control"] in ("demo", "hold", "rmpflow", "vr", "auto"), "Unknown control")
+        if meta["control"] == "auto":
+            require(isinstance(meta.get("task_success"), (bool, np.bool_)) and meta["task_success"], "Automatic task did not succeed")
         require(meta["physics_hz"] == 60 and meta["fps"] == 30, "Incorrect rates")
         require(isinstance(meta["frames"], np.integer) and meta["frames"] > 0, "Invalid frame count")
         n = int(meta["frames"])

@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import os
 import sys
 import traceback
 from pathlib import Path
@@ -11,8 +12,8 @@ def options(task):
     parser = argparse.ArgumentParser(description=f"Mobile FR3 Duo · {task}")
     parser.add_argument("--assets", type=Path, default=Path(__file__).resolve().parent / "assets")
     parser.add_argument("--headless", action="store_true")
-    parser.add_argument("--steps", type=int, help="Physics steps (default 120 headless or until window closes)")
-    parser.add_argument("--control", choices=("demo", "hold", "rmpflow", "vr"), default="demo")
+    parser.add_argument("--steps", type=int, help="Physics steps (auto: stop at completion or this limit)")
+    parser.add_argument("--control", choices=("demo", "hold", "rmpflow", "vr", "auto"), default="demo")
     if task == "kitchen":
         parser.add_argument("--start", choices=("closed", "manual", "ready"), default="closed")
     parser.add_argument("--tactile", action="store_true", help="Render four TacEx GelSight Mini sensors")
@@ -28,6 +29,12 @@ def options(task):
     args.scene = task
     if task == "kitchen":
         args.scene = {"closed": "kitchen", "manual": "kitchen_vr", "ready": "kitchen_plate_vr_ready"}[args.start]
+    if args.control == "auto":
+        from .automatic import STEP_LIMIT
+        if args.scene != task:
+            parser.error("Automatic kitchen starts with the dishwasher closed")
+        if args.steps is None:
+            args.steps = STEP_LIMIT[task]
     if args.steps is None:
         args.steps = 120 if args.headless else 0
     if args.steps < 0 or (args.headless and not args.steps):
@@ -53,23 +60,35 @@ def options(task):
 
 def main(task):
     args = options(task)
+    kitchen_cycle = args.control == "auto" and task == "kitchen"
+    if kitchen_cycle:
+        # Process-local settings used by the 30 Hz full-cycle launcher.
+        os.environ.update(OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1", PXR_WORK_THREAD_LIMIT="3")
     from isaaclab.app import AppLauncher
 
     kit_args = "--/app/extensions/registryEnabled=false"
-    if args.control in ("rmpflow", "vr"):
+    settings = {}
+    if kitchen_cycle:
+        kit_args += " --/plugins/carb.tasking.plugin/threadCount=3"
+        settings.update(multi_gpu=False, width=256 if args.headless else 1280,
+                        height=144 if args.headless else 720)
+    if args.control in ("rmpflow", "vr") or (args.control == "auto" and task in ("door", "kitchen")):
         kit_args += " --enable isaacsim.robot_motion.motion_generation"
-    app = AppLauncher(headless=args.headless, device="cpu", enable_cameras=args.rgb or args.tactile,
-                      kit_args=kit_args).app
+    app = AppLauncher(headless=args.headless, device="cpu", enable_cameras=args.rgb or args.tactile or kitchen_cycle,
+                      kit_args=kit_args, **settings).app
     failed = False
     try:
         from .runtime import run
         result = run(app, args)
-        message = json.dumps(dict(event="fr3_demo", ok=True, **result), allow_nan=False)
+        failed = "automatic" in result and not result["automatic"]["success"]
+        message = json.dumps(dict(event="fr3_demo", ok=not failed, **result), allow_nan=False)
         if args.report:
             args.report.parent.mkdir(parents=True, exist_ok=True)
             with args.report.open("x") as stream:
                 stream.write(message + "\n")
         print(message, flush=True)
+        if failed:
+            app._app.post_quit(1)
     except Exception:
         traceback.print_exc()
         failed = True

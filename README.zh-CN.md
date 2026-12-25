@@ -96,7 +96,7 @@
 
 ## Isaac Lab 仿真
 
-此分支包括三个 InteractiveScene 关节 Demo、四指垫光学触觉、双臂 RMPflow、Quest 与 ROS 2 输入，以及 30 Hz HDF5 采集。**原始 USD 资产和第三方标定文件单独提供。** 需要先准备相应的本地资产。关节 Demo 用于检查动作和反馈。完整任务应另接示教轨迹或策略。
+此分支包括三个 InteractiveScene 关节 Demo、四指垫光学触觉、双臂 RMPflow、Quest 与 ROS 2 输入，以及 30 Hz HDF5 采集。**原始 USD 资产和第三方标定文件单独提供。** 需要先准备相应的本地资产。[三个完整自动实验](docs/12_automatic.md)沿用同一套场景和各自的原控制器。
 
 [运行代码 ZIP](https://github.com/rui325666/Mobile-Bimanual-Manipulation/archive/refs/heads/codex/isaaclab-runtime.zip) · [安装资产](docs/05_assets.md) · [逐步导读](docs/06_interactive_scene.md) · [触觉](docs/07_gelsight.md) · [RMPflow](docs/08_rmpflow.md) · [VR](docs/09_vr.md) · [采集](docs/10_recording.md) · [复测](docs/11_validation.md)
 
@@ -104,7 +104,9 @@
 # 使用 Isaac Lab 2.3 和 Isaac Sim 5.1 环境，首次安装时指定已解压的资产目录
 python scripts/prepare_assets.py --source /path/to/FR3-Duo-Assets-v1.0
 bash run.sh check
+bash run.sh auto door
+bash run.sh auto warehouse
+bash run.sh auto kitchen
+# Short joint exercise
 bash run.sh demo door
-bash run.sh demo warehouse
-bash run.sh demo kitchen
 ```
