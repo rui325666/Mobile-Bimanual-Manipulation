@@ -1,0 +1,84 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+# Two-shelf transfer scene built on the local simple warehouse.
+# Shelf centers are 2.5 m apart along X: each base is 2.0 m wide,
+# leaving exactly 0.5 m of clear space between their nearest edges.
+def Xform "World"
+{
+    def Xform "warehouse_multiple_shelves" (
+        prepend references = @./vendor/workshop/assets/simple_warehouse.usd@</Root>
+    )
+    {
+    }
+
+    def Xform "HeavyDutySteelShelving_Left" (
+        prepend references = @./vendor/arena/small_warehouse_box/intreaction_obj/HeavyDutySteelShelving_A06_PR_NVD_01_physics.usd@</Root>
+    )
+    {
+        double3 xformOp:translate = (-4, -1, 0.011025551394075371)
+        double3 xformOp:rotateXYZ = (0, 0, 0)
+        double3 xformOp:scale = (1, 1, 1)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+    }
+
+    def Xform "HeavyDutySteelShelving_Right" (
+        prepend references = @./vendor/arena/small_warehouse_box/intreaction_obj/HeavyDutySteelShelving_A06_PR_NVD_01_physics.usd@</Root>
+    )
+    {
+        double3 xformOp:translate = (-1.5, -1, 0.011025551394075371)
+        double3 xformOp:rotateXYZ = (0, 0, 0)
+        double3 xformOp:scale = (1, 1, 1)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+        # Keep the right shelf empty while preserving its frame and collisions.
+        over "Cardbox_A1" (active = false) {}
+        over "Cardbox_A1_01" (active = false) {}
+        over "Cardbox_C3" (active = false) {}
+        over "Cardbox_C3_01" (active = false) {}
+        over "Cardbox_D1" (active = false) {}
+        over "Cardbox_D1_01" (active = false) {}
+        over "Cardbox_D1_02" (active = false) {}
+        over "Cardbox_C3_02" (active = false) {}
+    }
+
+    # Movable task box on the lower deck of the left shelf.
+    def Xform "LogisticBox_01" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysxRigidBodyAPI", "PhysicsMassAPI"]
+        prepend payload = @./vendor/fasim/static/box/LogisticBox_01.usdc@
+    )
+    {
+        bool physics:kinematicEnabled = false
+        bool physics:rigidBodyEnabled = true
+        float physics:mass = 2
+        double3 xformOp:rotateXYZ = (0, 0, 0)
+        float3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (-4, -1, 0.661)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+    }
+
+    # Fallback floor collision across the robot work area.
+    def Cube "SafetyGround" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        double size = 2
+        bool physics:collisionEnabled = true
+        double3 xformOp:translate = (0, 1, -0.05)
+        double3 xformOp:scale = (12, 18, 0.05)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        token visibility = "invisible"
+    }
+
+    def PhysicsScene "PhysicsScene"
+    {
+        vector3f physics:gravityDirection = (0, 0, -1)
+        float physics:gravityMagnitude = 9.81
+    }
+}
+

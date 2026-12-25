@@ -91,3 +91,7 @@ Follow a link to view or download the corresponding MP4. The checkpoints and sta
 `docs/` holds the guides and recording index. `img/` contains the animations and task diagrams. `replay/` contains the offline website, 20 videos, three synchronized demonstrations and the CSV tables. See the [file index](code_structure.md) for the code behind each view.
 
 **This release supports playback of recorded experiments.** The count of 320 covers the full demonstration collection. The download includes one synchronized example per task. The USD scenes and robot, GelSight simulation, VR and RMPflow runtime, full training set and model weights are outside this release.
+
+### Isaac Lab asset preview
+
+For a local asset pack, follow the [USD setup and verification guide](docs/05_assets.md). The [viewer](isaaclab_fr3_duo/view_stage.py) can open the robot or a task and step physics. The original models and textures are kept outside Git. The ZIP linked at the top of this page is the public offline showcase.

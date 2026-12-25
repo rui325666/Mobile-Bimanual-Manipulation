@@ -1,0 +1,117 @@
+#usda 1.0
+(
+    customLayerData = {
+        dictionary cameraSettings = {
+            string boundCamera = "/World/KitchenPlanCamera"
+        }
+    }
+    defaultPrim = "World"
+    metersPerUnit = 1
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+    subLayers = [
+        @./KitchenRoom_dishwasher_upper_load.usda@,
+        @./KitchenRoom_dishwasher_load.usda@,
+        @./KitchenRoom_demo.usda@
+    ]
+)
+
+# Task overrides shared by the kitchen demo and its robot scene.
+over "World"
+{
+    over "Kitchen"
+    {
+        over "Kitchen_InsularShelf_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Dishwasher054_01"
+        {
+            over "Dishwasher054_Door001"
+            {
+                bool physics:rigidBodyEnabled = true
+
+                over "Dishwasher054_Door001"
+                {
+                    over "RevoluteJoint" (
+                        active = true
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Dishwasher054_Container001"
+            {
+                bool physics:rigidBodyEnabled = true
+
+                over "PrismaticJoint" (
+                    active = true
+                )
+                {
+                }
+            }
+
+            over "Dishwasher054_Container002"
+            {
+                bool physics:rigidBodyEnabled = true
+
+                over "PrismaticJoint" (
+                    active = true
+                )
+                {
+                }
+            }
+
+            over "Dishwasher054_Button001"
+            {
+                bool physics:rigidBodyEnabled = true
+
+                over "PrismaticJoint" (
+                    active = true
+                )
+                {
+                }
+            }
+        }
+    }
+
+    def Xform "TaskAssets"
+    {
+        def Xform "StorageFurniture135" (
+            active = false
+            prepend references = @./vendor/fasim/articulation/drawer/StorageFurniture135/StorageFurniture135.usd@
+        )
+        {
+            # Scale matches the existing grasp_apple_drawer task. Keep the
+            # cabinet at Z=0 degrees, matching the robot scene override.
+            double3 xformOp:translate = (0.34, 0.28, 1.07325)
+            double3 xformOp:rotateXYZ = (0, 0, 0)
+            double3 xformOp:scale = (0.85, 0.85, 0.85)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+        }
+
+        def Xform "Apple" (
+            active = false
+            prepend references = @./vendor/fasim/moveable/fruits/apple.usd@
+        )
+        {
+            # At inner scale 0.028, the lower bound is -0.0127229 m.
+            # Keep the same XY placement and 3 mm initial tabletop clearance.
+            double3 xformOp:translate = (-0.20, 0.27, 0.87410288)
+            double3 xformOp:rotateXYZ = (0, 0, 0)
+            double3 xformOp:scale = (1, 1, 1)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+            over "apple"
+            {
+                # Actual fully-open GelSight face clearance is ~33.95 mm.
+                # 0.028 gives <=26.42 mm horizontal width (was 75.46 mm),
+                # leaving ~3.77 mm per side for centered approach.
+                double3 xformOp:scale = (0.028, 0.028, 0.028)
+            }
+        }
+    }
+}

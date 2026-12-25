@@ -1,0 +1,5 @@
+# OpenUSD writes a trailing empty line when serializing ASCII layers.
+*.usda text eol=lf whitespace=-blank-at-eof
+*.sh text eol=lf
+*.usd binary
+*.usdc binary

@@ -1,0 +1,76 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+    subLayers = [@./lift_box_two_shelves_simple_warehouse_local.usda@]
+)
+
+# Task-local shelf height: original Z scale 0.0085 -> 0.011.
+# Keep X/Y scale, floor bases, carton sizes and physics unchanged.
+# Preserve the previous carton XY arrangement, with 1 mm support gaps.
+over "World"
+{
+    over "HeavyDutySteelShelving_Left"
+    {
+        over "HeavyDutySteelShelving_A06_PR_NVD_01_physics"
+        {
+            float3 xformOp:scale = (0.02, 0.01, 0.011)
+        }
+
+        # Bottom deck top Z = 0.206423473200. Preserve the small-box stack.
+        over "Cardbox_A1"
+        {
+            double3 xformOp:translate = (-0.310138835874641, 0.000001096725439, 0.196397921805618)
+        }
+        over "Cardbox_D1"
+        {
+            double3 xformOp:translate = (0.216688762153276, 0.000000959808084, 0.196395339802895)
+        }
+        over "Cardbox_D1_02"
+        {
+            double3 xformOp:translate = (0.510063003876168, 0.000000959808084, 0.196395339802895)
+        }
+        over "Cardbox_D1_01"
+        {
+            double3 xformOp:translate = (0.363374232186149, 0.000000061988829, 0.363507408628236)
+        }
+
+        # Third deck top Z = 1.491654614001. Keep cartons between the posts.
+        over "Cardbox_A1_01"
+        {
+            double3 xformOp:translate = (-0.404975448002343, 0.000001096725439, 1.481629062606932)
+            float3 xformOp:rotateXYZ = (0, 0, 0)
+        }
+        over "Cardbox_C3"
+        {
+            double3 xformOp:translate = (-0.035088183852424, 0.000000047683715, 1.683729197630829)
+        }
+        over "Cardbox_C3_02"
+        {
+            double3 xformOp:translate = (0.501053238326737, 0.000000047683715, 1.481798774759195)
+        }
+
+        # Fourth deck top Z = 2.162286102982.
+        over "Cardbox_C3_01"
+        {
+            double3 xformOp:translate = (0.501053238326737, 0.000000047683715, 2.152430263740509)
+        }
+    }
+
+    over "HeavyDutySteelShelving_Right"
+    {
+        over "HeavyDutySteelShelving_A06_PR_NVD_01_physics"
+        {
+            float3 xformOp:scale = (0.02, 0.01, 0.011)
+        }
+        # Right-shelf cartons remain inactive in the original layer.
+    }
+
+    # Second deck top Z = 0.821096474019. Keep X/Y, zero yaw, size and mass.
+    over "LogisticBox_01"
+    {
+        double3 xformOp:translate = (-4, -1, 0.822096474019)
+    }
+}

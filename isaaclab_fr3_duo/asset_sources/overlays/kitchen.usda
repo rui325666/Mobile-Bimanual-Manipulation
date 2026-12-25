@@ -1,0 +1,1266 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    doc = "Start of a continuous middle-point dishwasher opening, upper rack pull and slot 5 plate transfer."
+    framesPerSecond = 60
+    metersPerUnit = 1
+    subLayers = [
+        @./kitchen_plate_rack_handle.usda@,
+        @./kitchen_vr.usda@
+    ]
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Kitchen"
+    {
+        over "Dishwasher054_01"
+        {
+            over "Dishwasher054_Container001"
+            {
+                def Xform "PlateGuides" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </World/Kitchen/Dishwasher054_01/Looks/M_Chrome>
+                    matrix4d xformOp:transform = ( (-1, 1.2891019570553818e-16, 0, 0), (-1.2246468525851679e-16, -1.0526316165924074, 0, 0), (0, 0, 1, 0), (-0.01134273670771846, -0.2196945290349186, -0.0000026799370765329122, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Capsule "Front01" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.21438692471768384, -0.1316222140204384, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front02" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.14608692471768392, -0.13162221635824767, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front03" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.07778692471768389, -0.13162221869605695, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front04" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.009486924717683975, -0.13162222103386645, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front05" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (-0.05881307528231605, -0.13162222337167573, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front06" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (-0.12711307528231608, -0.131622225709485, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front07" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (-0.195413075282316, -0.1316222280472945, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "FrontRail" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "X"
+                        double height = 0.4238
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.003
+                        double3 xformOp:translate = (0.017035620446195443, -0.13162222077548558, -0.057964504846957754)
+                        uniform token[] xformOpOrder = ["xformOp:translate"]
+                    }
+
+                    def Capsule "Rear01" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.21438692232168588, -0.06162221564544934, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear02" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.14608692232168596, -0.06162221798325862, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear03" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.07778692232168594, -0.0616222203210679, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear04" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.00948692232168602, -0.0616222226588774, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear05" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (-0.05881307767831401, -0.06162222499668668, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear06" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (-0.12711307767831398, -0.06162222733449596, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear07" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (-0.1954130776783139, -0.061622229672305906, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "RearRail" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "X"
+                        double height = 0.42380000000000007
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.003
+                        double3 xformOp:translate = (0.017035618050197487, -0.06162222240049653, -0.057964504846957754)
+                        uniform token[] xformOpOrder = ["xformOp:translate"]
+                    }
+
+                    def Xform "Slot01"
+                    {
+                        matrix4d xformOp:transform = ( (-0.0020518436433723504, 0.9999768900886844, 0.006477869981072785, 0), (-0.30599579196826027, -0.006795000266648331, 0.9520086151222318, 0), (0.9520306535166716, -0.000028828129082291177, 0.3060026698144292, 0), (0.15696397854281552, -0.09701877578236862, 0.00047439800934440113, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Xform "Slot02"
+                    {
+                        matrix4d xformOp:transform = ( (-0.0020518436433723504, 0.9999768900886844, 0.006477869981072785, 0), (-0.30599579196826027, -0.006795000266648331, 0.9520086151222318, 0), (0.9520306535166716, -0.000028828129082291177, 0.3060026698144292, 0), (0.08866397854281549, -0.0970187781201779, 0.00047439800934440113, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Xform "Slot03"
+                    {
+                        matrix4d xformOp:transform = ( (-0.0020518436433723504, 0.9999768900886844, 0.006477869981072785, 0), (-0.30599579196826027, -0.006795000266648331, 0.9520086151222318, 0), (0.9520306535166716, -0.000028828129082291177, 0.3060026698144292, 0), (0.020363978542815575, -0.0970187804579874, 0.00047439800934440113, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Xform "Slot04"
+                    {
+                        matrix4d xformOp:transform = ( (-0.0020518436433723504, 0.9999768900886844, 0.006477869981072785, 0), (-0.30599579196826027, -0.006795000266648331, 0.9520086151222318, 0), (0.9520306535166716, -0.000028828129082291177, 0.3060026698144292, 0), (-0.04793602145718445, -0.09701878279579668, 0.00047439800934440113, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Xform "Slot05"
+                    {
+                        matrix4d xformOp:transform = ( (-0.0020518436433723504, 0.9999768900886844, 0.006477869981072785, 0), (-0.30599579196826027, -0.006795000266648331, 0.9520086151222318, 0), (0.9520306535166716, -0.000028828129082291177, 0.3060026698144292, 0), (-0.11623602145718448, -0.09701878513360596, 0.00047439800934440113, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Xform "Slot06"
+                    {
+                        matrix4d xformOp:transform = ( (-0.0020518436433723504, 0.9999768900886844, 0.006477869981072785, 0), (-0.30599579196826027, -0.006795000266648331, 0.9520086151222318, 0), (0.9520306535166716, -0.000028828129082291177, 0.3060026698144292, 0), (-0.1845360214571844, -0.09701878747141546, 0.00047439800934440113, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+                }
+
+                over "PotSupport" (
+                    active = false
+                )
+                {
+                }
+
+                over "PrismaticJoint" (
+                    prepend apiSchemas = ["PhysicsDriveAPI:linear"]
+                )
+                {
+                    float drive:linear:physics:damping = 120
+                    float drive:linear:physics:maxForce = 2
+                    float drive:linear:physics:stiffness = 0
+                    float drive:linear:physics:targetVelocity = 0
+                }
+            }
+
+            over "Dishwasher054_Container002"
+            {
+                over "PlateGuides" (
+                    active = false
+                )
+                {
+                }
+            }
+        }
+    }
+
+    over "TaskAssets"
+    {
+        over "Plate01" (
+            doc = "Free saucer in the upper basket."
+        )
+        {
+            matrix4d xformOp:transform = ( (-0.9999769133728192, -0.002051809415620672, 0.006477869981072785, 0), (0.006794989950600668, -0.305995792200843, 0.9520086151222318, 0), (0.00002886071637263513, 0.9520306535156842, 0.3060026698144292, 0), (2.1349312082454164, 0.4696173800090351, 0.44454012852251523, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            over "Kitchen_Disk001_01" (
+                prepend apiSchemas = ["PhysxConvexDecompositionCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI", "PhysxCollisionAPI"]
+            )
+            {
+                rel material:binding:physics = </World/TaskAssets/PlateContactMaterials/Ceramic>
+                vector3f physics:angularVelocity = (0, 0, 0)
+                float physics:mass = 0.11712
+                vector3f physics:velocity = (0, 0, 0)
+                float physxCollision:contactOffset = 0.001
+                float physxCollision:restOffset = 0
+                float physxConvexDecompositionCollision:errorPercentage = 0.05
+                int physxConvexDecompositionCollision:maxConvexHulls = 128
+                bool physxConvexDecompositionCollision:shrinkWrap = 1
+                int physxConvexDecompositionCollision:voxelResolution = 2000000
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:translate = (0, 0, 0)
+            }
+        }
+
+        def "PlateContactMaterials"
+        {
+            def Material "Ceramic" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.35
+                float physics:restitution = 0
+                float physics:staticFriction = 0.48
+            }
+
+            def Material "RightFingerGel" (
+                prepend apiSchemas = ["PhysicsMaterialAPI", "PhysxMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.86
+                float physics:restitution = 0
+                float physics:staticFriction = 1.05
+                token physxMaterial:frictionCombineMode = "max"
+            }
+        }
+
+        over "Pot" (
+            active = false
+        )
+        {
+        }
+
+        over "Plate02" (
+            active = false
+        )
+        {
+        }
+    }
+}
+
+over "mobile_fr3_duo_v0_2"
+{
+    over "joints"
+    {
+        over "left_fr3v2_joint1"
+        {
+            float drive:angular:physics:targetPosition = 0
+            float state:angular:physics:position = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "left_fr3v2_joint2"
+        {
+            float drive:angular:physics:targetPosition = -22.918312
+            float state:angular:physics:position = -22.918312
+            float state:angular:physics:velocity = 0
+        }
+
+        over "left_fr3v2_joint3"
+        {
+            float drive:angular:physics:targetPosition = 0
+            float state:angular:physics:position = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "left_fr3v2_joint4"
+        {
+            float drive:angular:physics:targetPosition = -88.80846
+            float state:angular:physics:position = -88.80846
+            float state:angular:physics:velocity = 0
+        }
+
+        over "left_fr3v2_joint5"
+        {
+            float drive:angular:physics:targetPosition = 0
+            float state:angular:physics:position = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "left_fr3v2_joint6"
+        {
+            float drive:angular:physics:targetPosition = 77.349304
+            float state:angular:physics:position = 77.349304
+            float state:angular:physics:velocity = 0
+        }
+
+        over "left_fr3v2_joint7"
+        {
+            float drive:angular:physics:targetPosition = 0
+            float state:angular:physics:position = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "right_fr3v2_joint1"
+        {
+            float drive:angular:physics:targetPosition = 0
+            float state:angular:physics:position = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "right_fr3v2_joint2"
+        {
+            float drive:angular:physics:targetPosition = -22.918312
+            float state:angular:physics:position = -22.918312
+            float state:angular:physics:velocity = 0
+        }
+
+        over "right_fr3v2_joint3"
+        {
+            float drive:angular:physics:targetPosition = 0
+            float state:angular:physics:position = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "right_fr3v2_joint4"
+        {
+            float drive:angular:physics:targetPosition = -88.80846
+            float state:angular:physics:position = -88.80846
+            float state:angular:physics:velocity = 0
+        }
+
+        over "right_fr3v2_joint5"
+        {
+            float drive:angular:physics:targetPosition = 0
+            float state:angular:physics:position = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "right_fr3v2_joint6"
+        {
+            float drive:angular:physics:targetPosition = 77.349304
+            float state:angular:physics:position = 77.349304
+            float state:angular:physics:velocity = 0
+        }
+
+        over "right_fr3v2_joint7"
+        {
+            float drive:angular:physics:targetPosition = 0
+            float state:angular:physics:position = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "franka_spine_vertical_joint"
+        {
+            float drive:linear:physics:targetPosition = 0.08
+            float state:linear:physics:position = 0.08
+            float state:linear:physics:velocity = 0
+        }
+    }
+
+    over "left_Robotiq_2F_85"
+    {
+        over "left__Robotiq_2F_85"
+        {
+            over "base_link"
+            {
+                custom quatd xformOp:orient = (0.9950041621503761, -3.3191897519740014e-7, 0.09983344781820683, -2.1730799976999684e-7)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.3031303218644191, 0.06138658369471878, 0.07565644875605004)
+            }
+
+            over "left_outer_knuckle"
+            {
+                custom quatd xformOp:orient = (0.9950041621503761, -3.3191897519740014e-7, 0.09983344781820683, -2.1730799976999684e-7)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.3031303218644191, 0.06138658369471878, 0.07565644875605004)
+            }
+
+            over "left_outer_finger"
+            {
+                custom quatd xformOp:orient = (0.995004166796378, -4.3603716035137695e-7, 0.09983340151282573, -1.851986950086501e-7)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.3031303218644191, 0.06138658369471878, 0.07565644875605004)
+            }
+
+            over "left_inner_finger"
+            {
+                custom quatd xformOp:orient = (0.9950041702693149, -2.945841924642831e-7, 0.09983336689980156, -1.8733821513571897e-7)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.3031303425681514, 0.061386675167987736, 0.07565637517037738)
+            }
+
+            over "left_inner_knuckle"
+            {
+                custom quatd xformOp:orient = (0.9950041711900954, -2.546538487083242e-7, 0.09983335772278003, -2.04577788294564e-7)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.3031303425681514, 0.061386675167987736, 0.07565637517037738)
+            }
+
+            over "right_outer_knuckle"
+            {
+                custom quatd xformOp:orient = (0.9950041621503761, -3.3191897519740014e-7, 0.09983344781820683, -2.1730799976999684e-7)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.3031303218644191, 0.06138658369471878, 0.07565644875605004)
+            }
+
+            over "right_outer_finger"
+            {
+                custom quatd xformOp:orient = (0.9950041607317767, -3.644632101106485e-7, 0.09983346195673724, -2.29380304550948e-7)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.30313042688395087, 0.06138653586766846, 0.07565641885076735)
+            }
+
+            over "right_inner_finger"
+            {
+                custom quatd xformOp:orient = (0.9950041606832675, -3.9651977295203843e-7, 0.09983346244008301, -2.3185667885540347e-7)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.30313042688395087, 0.06138653586766846, 0.07565641885076735)
+            }
+
+            over "right_inner_knuckle"
+            {
+                custom quatd xformOp:orient = (0.9950041606347573, -4.2857633055055804e-7, 0.09983346292342841, -2.343330531830843e-7)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.30313030116068684, 0.06138649222144982, 0.07565652234172315)
+            }
+
+            over "gelsight_mini_case_left_leftfinger"
+            {
+                custom quatf xformOp:orient = (-0.703574, 0.7035744, -0.07059295, -0.07059271)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.3299506229589687, 0.016386736866009943, 0.20796551088269943)
+            }
+
+            over "gelsight_mini_gelpad_left_leftfinger"
+            {
+                custom quatf xformOp:orient = (-0.70357394, 0.7035744, -0.07059297, -0.0705927)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.3299506882918263, 0.04038671891656559, 0.20796543306974336)
+            }
+
+            over "gelsight_mini_case_left_rightfinger"
+            {
+                custom quatf xformOp:orient = (0.7035745, 0.70357394, 0.070592776, -0.07059308)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.32995078573494896, 0.10638662439130592, 0.20796547776712693)
+            }
+
+            over "gelsight_mini_gelpad_left_rightfinger"
+            {
+                custom quatf xformOp:orient = (0.7035745, 0.70357394, 0.07059276, -0.07059309)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.3299507784828565, 0.08238647322403886, 0.20796555481478318)
+            }
+        }
+    }
+
+    over "right_Robotiq_2F_85"
+    {
+        over "right_Robotiq_2F_85"
+        {
+            over "base_link"
+            {
+                custom quatd xformOp:orient = (0.9950041668240857, 2.1427030840232623e-8, 0.09983340123777583, -6.260398277887476e-8)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.3031303737014974, -0.0613870136207344, 0.0756564184158357)
+            }
+
+            over "left_outer_knuckle"
+            {
+                custom quatd xformOp:orient = (0.9950041668240857, 2.1427030840232623e-8, 0.09983340123777583, -6.260398277887476e-8)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.30313037698087686, -0.0613870173477834, 0.07565642397154693)
+            }
+
+            over "left_outer_finger"
+            {
+                custom quatd xformOp:orient = (0.9950041707730426, -1.0087707279288048e-7, 0.09983336187987553, -3.904243258650819e-8)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.3031302752407241, -0.06138706890188261, 0.07565645943254085)
+            }
+
+            over "left_inner_finger"
+            {
+                custom quatd xformOp:orient = (0.9950041734116034, -1.3626110833211696e-7, 0.09983333558222096, -3.0628486686535415e-8)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.30313037698087686, -0.0613870173477834, 0.07565642397154693)
+            }
+
+            over "left_inner_knuckle"
+            {
+                custom quatd xformOp:orient = (0.9950041724367354, -1.2351859472968079e-7, 0.09983334529840622, -3.425810008869265e-8)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.3031302719613449, -0.0613870651748335, 0.07565645387682962)
+            }
+
+            over "right_outer_knuckle"
+            {
+                custom quatd xformOp:orient = (0.9950041668240857, 2.1427030840232623e-8, 0.09983340123777583, -6.260398277887476e-8)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.3031303737014974, -0.0613870136207344, 0.0756564184158357)
+            }
+
+            over "right_outer_finger"
+            {
+                custom quatd xformOp:orient = (0.9950041623347382, -6.03720024995687e-8, 0.09983344598148794, -6.019096309158385e-8)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.30313038784647106, -0.06138709763990502, 0.07565633371874014)
+            }
+
+            over "right_inner_finger"
+            {
+                custom quatd xformOp:orient = (0.9950041621456834, -1.2164172355693475e-7, 0.09983344786566845, -6.761861093591651e-8)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.30313035074584227, -0.061386987531390824, 0.07565637952585669)
+            }
+
+            over "right_inner_knuckle"
+            {
+                custom quatd xformOp:orient = (0.9950041623842126, -1.3170603982559977e-7, 0.09983344548833051, -5.114786700854103e-8)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.303130374728954, -0.061387082731708786, 0.07565631149589525)
+            }
+
+            over "gelsight_mini_case_right_leftfinger"
+            {
+                custom quatf xformOp:orient = (0.70357424, -0.7035742, 0.07059288, 0.070592836)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.32995068561372864, -0.10638698085471027, 0.20796550647217782)
+            }
+
+            over "gelsight_mini_gelpad_right_leftfinger"
+            {
+                custom quatf xformOp:orient = (-0.7035742, 0.70357424, -0.07059288, -0.07059282)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.32995062786708607, -0.0823870753692274, 0.2079654884766159)
+
+                over "mesh" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "PhysxCollisionAPI"]
+                )
+                {
+                    rel material:binding:physics = </World/TaskAssets/PlateContactMaterials/RightFingerGel>
+                    float physxCollision:contactOffset = 0.001
+                    float physxCollision:restOffset = 0
+                }
+            }
+
+            over "gelsight_mini_case_right_rightfinger"
+            {
+                custom quatf xformOp:orient = (0.7035741, 0.7035743, 0.07059286, -0.07059301)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.3299507535805444, -0.01638708914858278, 0.20796540619151216)
+            }
+
+            over "gelsight_mini_gelpad_right_rightfinger"
+            {
+                custom quatf xformOp:orient = (0.7035742, 0.70357424, 0.07059286, -0.07059297)
+                custom float3 xformOp:scale = (1, 1, 1)
+                custom double3 xformOp:translate = (0.32995081132718673, -0.0403869946340657, 0.20796542418707387)
+
+                over "mesh" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "PhysxCollisionAPI"]
+                )
+                {
+                    rel material:binding:physics = </World/TaskAssets/PlateContactMaterials/RightFingerGel>
+                    float physxCollision:contactOffset = 0.001
+                    float physxCollision:restOffset = 0
+                }
+            }
+
+            over "Joints"
+            {
+                over "right_right_finger_joint"
+                {
+                    float drive:angular:physics:damping = 0.03
+                    float drive:angular:physics:maxForce = 1.2
+                }
+            }
+        }
+    }
+
+    over "zedmini"
+    {
+        over "base"
+        {
+            custom quatd xformOp:orient = (0.9366696089633864, 1.1919111437184087e-9, -0.3502142824677156, -5.389340600867775e-10)
+            custom double3 xformOp:scale = (1, 1, 1)
+            custom double3 xformOp:translate = (0.06377885072117428, 0.019999980521440475, -0.14927307276561708)
+        }
+
+        over "zed_mini_camera_link"
+        {
+            custom quatd xformOp:orient = (0.999999999999986, 1.3082532825577579e-9, 1.6725998033825087e-7, -8.758510352454863e-11)
+            custom double3 xformOp:scale = (1, 1, 1)
+            custom double3 xformOp:translate = (-0.05248553392139321, -4.0507319720717305e-10, 0.060376354691331846)
+        }
+    }
+
+    over "base"
+    {
+        custom quatd xformOp:orient = (1, 0, 0, 0)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (7.724761941219072e-9, -1.9031524689516743e-8, -9.810000589638435e-10)
+    }
+
+    over "base_link"
+    {
+        custom quatd xformOp:orient = (1, 0, 0, 0)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (7.724761941219072e-9, -1.9031524689516743e-8, 0)
+    }
+
+    over "argo_drive_front_fixed_link"
+    {
+        custom quatd xformOp:orient = (0.9999999999999999, -1.490101908733335e-8, 5.820710580989591e-11, -2.9103552904948622e-11)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.30000013885498045, -0.2000000667152405, 0.050000011920928955)
+    }
+
+    over "argo_drive_front_steering_link"
+    {
+        custom quatd xformOp:orient = (0.9999999999999998, 7.253302301313864e-11, 2.105689489214692e-8, -8.313400698343784e-10)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.30000013885498045, -0.2000000667152405, 0.050000011920928955)
+    }
+
+    over "argo_drive_front_link"
+    {
+        custom quatd xformOp:orient = (0.9999999999999998, 7.253302301313864e-11, 2.105689489214692e-8, -8.313400698343784e-10)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.30000013885498045, -0.2000000667152405, 0.050000011920928955)
+    }
+
+    over "base_inertia"
+    {
+        custom quatd xformOp:orient = (0.9999999999999999, -1.4893777041761415e-8, 5.8178816569380554e-11, -4.6543053255504485e-10)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (6.73294067166097e-8, 4.057312008587388e-8, 0)
+    }
+
+    over "caster_front_left_fixed_link"
+    {
+        custom quatd xformOp:orient = (1, 0, 0, 0)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.3000001984596252, 0.2000000882568359, 0.07999999076128006)
+    }
+
+    over "caster_front_left_steering_link"
+    {
+        custom quatd xformOp:orient = (0.9999999999999996, 7.277995430580338e-9, -2.8770825605174945e-8, 2.7292482864676264e-9)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.3000001984596252, 0.2000000882568359, 0.07999999821186066)
+    }
+
+    over "caster_front_left_link"
+    {
+        custom quatd xformOp:orient = (0.9999999999999996, 7.277995430580338e-9, -2.8770825605174945e-8, 2.7292482864676264e-9)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.2650001722335815, 0.2000000882568359, 0.0299999937415123)
+    }
+
+    over "franka_spine"
+    {
+        custom quatd xformOp:orient = (1, 0, 0, 0)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.1382890420913696, -1.9031524689516743e-8, 0.35000014305114746)
+    }
+
+    over "franka_spine_support"
+    {
+        custom quatd xformOp:orient = (0.9999999999999984, 9.953875105366292e-10, 5.57374478357948e-8, -9.851809003211677e-10)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.40500021753311155, -1.9031524689516743e-8, 0.5300000905990601)
+    }
+
+    over "mount_link"
+    {
+        custom quatd xformOp:orient = (0.9999999999999981, 9.560022384058793e-10, 6.142427145502184e-8, -9.503786958270214e-10)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.40500021753311155, -1.9031524689516743e-8, 0.5300000905990601)
+    }
+
+    over "head_link"
+    {
+        custom quatd xformOp:orient = (0.9999999999999981, 9.560022384058793e-10, 6.142427145502184e-8, -9.503786958270214e-10)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.4050002771377563, -1.9031524689516743e-8, 0.6970001459121704)
+    }
+
+    over "head_camera_mounting_point"
+    {
+        custom quatd xformOp:orient = (0.9366695296502053, 1.191911392464943e-9, 0.35021449459561654, -5.389340289090305e-10)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.45480031547546385, -0.01999999995803836, 0.9315001964569092)
+    }
+
+    over "left_base"
+    {
+        custom quatd xformOp:orient = (0.8658066628544857, -0.43687834938580977, 0.02228798510734631, -0.24293903785633963)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.4419002014160156, 0.050179998916625945, 0.580885112285614)
+    }
+
+    over "left_fr3v2_link0"
+    {
+        custom quatd xformOp:orient = (0.8658066296719573, -0.43687839476314244, 0.022287965412830922, -0.2429390763196042)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.4419002014160156, 0.050179998916625945, 0.580885112285614)
+    }
+
+    over "left_fr3v2_link1"
+    {
+        custom quatd xformOp:orient = (0.8658066408014112, -0.4368783828899035, 0.02228800019735877, -0.2429390548159794)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.5254377799987793, 0.29848984960937497, 0.7864397764205933)
+    }
+
+    over "left_fr3v2_link2"
+    {
+        custom quatd xformOp:orient = (-0.26625516206291194, 0.9400352118510609, -0.0008036828918070262, 0.21316975219011128)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.5254378992080688, 0.29848984960937497, 0.786439836025238)
+    }
+
+    over "left_fr3v2_link3"
+    {
+        custom quatd xformOp:orient = (0.8529760834029997, -0.4764344888978137, -0.15016544485325586, -0.15130207567373835)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.4900445419311523, 0.5696858573379516, 0.9447309374809265)
+    }
+
+    over "left_fr3v2_link4"
+    {
+        custom quatd xformOp:orient = (0.6710186052124116, 0.3393765093033899, 0.03401007504411372, -0.6583319308580814)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.5650466161727905, 0.5601962018432617, 0.9777594804763794)
+    }
+
+    over "left_fr3v2_link5"
+    {
+        custom quatd xformOp:orient = (0.7144572589660623, -0.2345064729955293, 0.4895596207238606, -0.4414622486584871)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.9023793416976928, 0.5938737798156738, 1.1760894060134888)
+    }
+
+    over "left_fr3v2_link6"
+    {
+        custom quatd xformOp:orient = (0.9352587473908437, 0.2862064051363897, -0.18552357652136936, -0.0946465617047678)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.9023793416976928, 0.5938736606063842, 1.1760894060134888)
+    }
+
+    over "left_fr3v2_link7"
+    {
+        custom quatd xformOp:orient = (0.4589493619826065, 0.8637062801247598, -0.1981101607811353, 0.0642596996886971)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.9827449995040893, 0.5689491439285278, 1.2018600702285767)
+    }
+
+    over "left_fr3v2_link8"
+    {
+        custom quatd xformOp:orient = (0.4589493619826065, 0.8637062801247598, -0.1981101607811353, 0.0642596996886971)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.9751649576187134, 0.48139576200866696, 1.1408195495605469)
+    }
+
+    over "left_fr3v2_link5_accelerometer_bottom"
+    {
+        custom quatd xformOp:orient = (-0.008968798304973503, -0.21592619899334353, -0.2640227479074065, 0.9399933115893293)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.9341278749465942, 0.651875178855896, 1.1232792139053345)
+    }
+
+    over "left_fr3v2_link5_accelerometer_top"
+    {
+        custom quatd xformOp:orient = (-0.33937522560538386, 0.6710192549697228, -0.6583318699091315, -0.03401124471581727)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.9273514228820801, 0.6525417972030639, 1.115483045578003)
+    }
+
+    over "left_fr3v2_link4_accelerometer_bottom"
+    {
+        custom quatd xformOp:orient = (0.8173584869517381, 0.18034938008341, 0.5119913229078424, 0.1930390897682968)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.6013140159606933, 0.6086000609817505, 1.0302971601486206)
+    }
+
+    over "left_fr3v2_link4_accelerometer_top"
+    {
+        custom quatd xformOp:orient = (-0.48956150893752765, 0.4414638952490782, 0.7144559148074758, -0.23450352652984782)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.6015244203567505, 0.6156626153411865, 1.0227349996566772)
+    }
+
+    over "left_fr3v2_link3_accelerometer_bottom"
+    {
+        custom quatd xformOp:orient = (-0.6641351163299951, -0.3390056777067742, -0.037536438423276045, 0.6652749157531872)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.5765262323379516, 0.600691359085083, 0.9140411615371704)
+    }
+
+    over "left_fr3v2_link3_accelerometer_top"
+    {
+        custom quatd xformOp:orient = (-0.266253478249795, 0.940035704503696, -0.0008040926872369455, 0.21316968127075767)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.5811423736572265, 0.5941378283920288, 0.9074959754943848)
+    }
+
+    over "left_fr3v2_link2_accelerometer_bottom"
+    {
+        custom quatd xformOp:orient = (0.7101317885460405, -0.4430713652916115, 0.23070871826610662, 0.4961593448389732)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.5294587093353271, 0.3973572659912109, 0.855015218257904)
+    }
+
+    over "left_fr3v2_link2_accelerometer_top"
+    {
+        custom quatd xformOp:orient = (0.15016211439337354, 0.15130405605385128, 0.8529758478487787, -0.4764353314031421)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.5315193611145019, 0.3992484021606445, 0.845049262046814)
+    }
+
+    over "left_fr3v2_link1_accelerometer_bottom"
+    {
+        custom quatd xformOp:orient = (0.32478857271075634, -0.5187281841975298, 0.7839567473529702, 0.10414063681097226)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.5072090106964111, 0.24606088880920407, 0.8596931099891663)
+    }
+
+    over "left_fr3v2_link1_accelerometer_top"
+    {
+        custom quatd xformOp:orient = (0.18754243636165469, -0.1560208673778054, -0.3033004162689948, 0.921137438712197)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.5013410526275635, 0.23826388601684567, 0.8562362790107727)
+    }
+
+    over "left_fr3v2_link0_accelerometer_bottom"
+    {
+        custom quatd xformOp:orient = (-0.4404324285341406, 0.32467909089577923, 0.2931602456577979, 0.7840024452745471)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.4378641324996948, 0.09748683456802365, 0.6075941324234009)
+    }
+
+    over "left_fr3v2_link0_accelerometer_top"
+    {
+        custom quatd xformOp:orient = (0.43687522336963897, 0.8658082342247087, -0.24293914036181993, -0.022287100185534665)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.43523950157165525, 0.0890602279129028, 0.6130080819129944)
+    }
+
+    over "right_base"
+    {
+        custom quatd xformOp:orient = (0.8658066847457302, 0.43687831590887943, 0.022287975606655245, 0.24293902091180467)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.4419002014160156, -0.050180036979675324, 0.580885112285614)
+    }
+
+    over "right_fr3v2_link0"
+    {
+        custom quatd xformOp:orient = (0.8658066512934907, 0.43687836133148755, 0.022287965227675444, 0.242939059400246)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.4419002014160156, -0.050180036979675324, 0.580885112285614)
+    }
+
+    over "right_fr3v2_link1"
+    {
+        custom quatd xformOp:orient = (0.8658066657147557, 0.4368783191033701, 0.02228798322020731, 0.24293908229283923)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.5254378992080688, -0.29848988767242435, 0.786439836025238)
+    }
+
+    over "right_fr3v2_link2"
+    {
+        custom quatd xformOp:orient = (0.9400351472081379, -0.26625527304658186, -0.21316989849653628, 0.0008037183842270263)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.5254378992080688, -0.29848988767242435, 0.7864398956298828)
+    }
+
+    over "right_fr3v2_link3"
+    {
+        custom quatd xformOp:orient = (0.8529760832647424, 0.4764343995135942, -0.15016556406972123, 0.15130223959374342)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.4900445419311523, -0.569685969906807, 0.9447311162948608)
+    }
+
+    over "right_fr3v2_link4"
+    {
+        custom quatd xformOp:orient = (0.3393768339533866, 0.6710185228024158, 0.6583318533173006, -0.034009962358809216)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.5650466161727905, -0.5601962920603752, 0.9777596592903137)
+    }
+
+    over "right_fr3v2_link5"
+    {
+        custom quatd xformOp:orient = (0.7144574757056859, 0.23450610033504857, 0.48955959064711896, 0.44146212920173894)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.9023792224884033, -0.5938735869107247, 1.176089882850647)
+    }
+
+    over "right_fr3v2_link6"
+    {
+        custom quatd xformOp:orient = (0.2862065228084934, 0.9352586688407494, 0.09464658759517625, 0.18552377776632692)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.9023792224884033, -0.5938735869107247, 1.176089882850647)
+    }
+
+    over "right_fr3v2_link7"
+    {
+        custom quatd xformOp:orient = (-0.45894909012089086, 0.8637063507787052, 0.19811043153643867, 0.0642598569729571)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.9827449995040893, -0.568948954748869, 1.2018604278564453)
+    }
+
+    over "right_fr3v2_link8"
+    {
+        custom quatd xformOp:orient = (-0.45894909012089086, 0.8637063507787052, 0.19811043153643867, 0.0642598569729571)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.9751648384094238, -0.4813956063566208, 1.1408199071884155)
+    }
+
+    over "right_fr3v2_link5_accelerometer_bottom"
+    {
+        custom quatd xformOp:orient = (0.21592644986068749, 0.00896954473831728, 0.9399921834017558, -0.2640265340100257)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.8681100088119507, -0.5695612453249693, 1.2495445013046265)
+    }
+
+    over "right_fr3v2_link5_accelerometer_top"
+    {
+        custom quatd xformOp:orient = (0.6710179158932382, -0.33937811782203076, 0.03400880836456619, 0.6583318696884521)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.858447261428833, -0.5666291885403395, 1.2472684383392334)
+    }
+
+    over "right_fr3v2_link4_accelerometer_bottom"
+    {
+        custom quatd xformOp:orient = (0.19303618650675536, 0.5119918108131287, 0.18034763445186078, 0.8173592521693509)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.6025577264785766, -0.6101508777914048, 1.0279185771942139)
+    }
+
+    over "right_fr3v2_link4_accelerometer_top"
+    {
+        custom quatd xformOp:orient = (-0.4895629820422207, -0.4414622175993549, 0.7144551854400033, 0.23450583157797725)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.5952094274520874, -0.607788995313406, 1.0348130464553833)
+    }
+
+    over "right_fr3v2_link3_accelerometer_bottom"
+    {
+        custom quatd xformOp:orient = (0.3390035076972766, 0.664136336305425, 0.6652746657876074, -0.037538881562150524)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.5173441844940185, -0.5269007016298771, 1.02723228931427)
+    }
+
+    over "right_fr3v2_link3_accelerometer_top"
+    {
+        custom quatd xformOp:orient = (0.9400346786273576, -0.2662569002093416, -0.21316993362058984, 0.0008034108952427757)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.5190747457504272, -0.5167494606552124, 1.0262057781219482)
+    }
+
+    over "right_fr3v2_link2_accelerometer_bottom"
+    {
+        custom quatd xformOp:orient = (0.4961567577116006, 0.23070699029250988, -0.4430721412295875, 0.7101336733837598)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.5307025390625, -0.3989080529985428, 0.8526365756988525)
+    }
+
+    over "right_fr3v2_link2_accelerometer_top"
+    {
+        custom quatd xformOp:orient = (0.15016269080588354, -0.15130363242832126, 0.8529774807377947, 0.47643236084268836)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.5252044874191284, -0.39137472625350955, 0.8571271300315857)
+    }
+
+    over "right_fr3v2_link1_accelerometer_bottom"
+    {
+        custom quatd xformOp:orient = (0.5187269337016975, -0.32479044663223217, 0.10413776295837118, 0.7839571801794382)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.5792248922348022, -0.3358532678661347, 0.7219568490982056)
+    }
+
+    over "right_fr3v2_link1_accelerometer_top"
+    {
+        custom quatd xformOp:orient = (0.15602689009398887, -0.18754522703141843, 0.9211373427746942, -0.3032958838021182)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.5762471633911133, -0.33166000660038, 0.7129720449447632)
+    }
+
+    over "right_fr3v2_link0_accelerometer_bottom"
+    {
+        custom quatd xformOp:orient = (0.7840007851854806, 0.2931590959401663, 0.3246801777040824, -0.4404353476983198)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.43662006435394285, -0.09593554254150394, 0.6099737882614136)
+    }
+
+    over "right_fr3v2_link0_accelerometer_top"
+    {
+        custom quatd xformOp:orient = (-0.4368814145982449, 0.8658051172549018, 0.24293895662955978, -0.022288828268964597)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.44155616340637205, -0.09693600650405887, 0.6009271740913391)
+    }
+
+    over "front_mounting_point"
+    {
+        custom quatd xformOp:orient = (-4.3713953284781674e-8, 0.9999999999999992, 3.5429437161837975e-12, 3.637978807091711e-12)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.380705185508728, -1.9031524689516743e-8, 0.23450006544589996)
+    }
+
+    over "imu_mounting_point"
+    {
+        custom quatd xformOp:orient = (-4.3713953284781674e-8, 0.9999999999999992, 3.5429437161837975e-12, 3.637978807091711e-12)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.26000005779266355, -1.9031524689516743e-8, 0.14780005812644958)
+    }
+
+    over "left_mounting_point"
+    {
+        custom quatd xformOp:orient = (-3.093927730107505e-8, 0.707106810988868, 0.7071067513842246, -3.0893715234547556e-8)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (6.73294067166097e-8, 0.27271203283691403, 0.11450005322694778)
+    }
+
+    over "lidar_front_mounting_point"
+    {
+        custom quatd xformOp:orient = (1.674343247954145e-8, 0.9238795182215107, -0.3826834668636568, 4.037064883029029e-8)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (0.3275001722335815, 0.2175000119628906, 0.1906500607728958)
+    }
+
+    over "lidar_rear_mounting_point"
+    {
+        custom quatd xformOp:orient = (-4.0400329465003274e-8, 0.3826835133749544, 0.923879498955897, 1.6721969491811492e-8)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (-0.3275000375747681, -0.21750005002593997, 0.190650075674057)
+    }
+
+    over "rear_mounting_point"
+    {
+        custom quatd xformOp:orient = (-4.611361122743093e-12, -4.371394979330025e-8, 0.9999999999999982, -4.3723439091536334e-8)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (-0.3807050210475922, -1.9031524689516743e-8, 0.23450006544589996)
+    }
+
+    over "right_mounting_point"
+    {
+        custom quatd xformOp:orient = (3.090517470289232e-8, -0.7071067513842246, 0.707106810988868, -3.087734430931666e-8)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (6.73294067166097e-8, -0.2727121007022858, 0.11450004577636719)
+    }
+
+    over "rocker_arm_link"
+    {
+        custom quatd xformOp:orient = (0.9999999999999999, -3.6025053902675374e-12, 1.4813502164777398e-8, 1.613922414839561e-9)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (-0.30000012340545656, -1.9031524689516743e-8, 0.0845000147819519)
+    }
+
+    over "argo_drive_rear_fixed_link"
+    {
+        custom quatd xformOp:orient = (1, -0, -0, -0)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (-0.30000015320777895, 0.20000002865219113, 0.05000001937150955)
+    }
+
+    over "argo_drive_rear_steering_link"
+    {
+        custom quatd xformOp:orient = (0.9999999999999999, -3.828175084356064e-9, -1.4390248509868579e-8, -5.571609038436296e-10)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (-0.30000015320777895, 0.20000002865219113, 0.050000011920928955)
+    }
+
+    over "argo_drive_rear_link"
+    {
+        custom quatd xformOp:orient = (0.9999999999999999, -3.828175084356064e-9, -1.4390248509868579e-8, -5.571609038436296e-10)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (-0.30000015320777895, 0.20000002865219113, 0.050000011920928955)
+    }
+
+    over "caster_rear_right_fixed_link"
+    {
+        custom quatd xformOp:orient = (0.9999999999999996, 1.859017793988601e-9, -2.9744284703817615e-8, 0)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (-0.30000012340545656, -0.20000021572685245, 0.07999999821186066)
+    }
+
+    over "caster_rear_right_steering_link"
+    {
+        custom quatd xformOp:orient = (0.9999999999999982, 9.218053602411919e-9, -5.8880314550301334e-8, -9.218053162860789e-10)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (-0.30000012340545656, -0.20000021572685245, 0.08000000566244125)
+    }
+
+    over "caster_rear_right_link"
+    {
+        custom quatd xformOp:orient = (0.9999999999999982, 9.218053602411919e-9, -5.8880314550301334e-8, -9.218053162860789e-10)
+        custom double3 xformOp:scale = (1, 1, 1)
+        custom double3 xformOp:translate = (-0.3350001198291779, -0.20000021572685245, 0.030000001192092896)
+    }
+
+    over "left_d405_camera_with_mount"
+    {
+        over "d405_camera_link"
+        {
+            custom quatd xformOp:orient = (0.9972236974061889, 0.07446406738399468, -3.696278361206344e-7, -1.584586222742854e-7)
+            custom double3 xformOp:scale = (1, 1, 1)
+            custom double3 xformOp:translate = (-0.06138659416127307, 0.3785957477234917, 0.1056619286627245)
+        }
+
+        over "left_wrist_cam_mount_link"
+        {
+            custom quatd xformOp:orient = (0.9950041665296127, -0.09983340417185309, -3.285921404626298e-7, -2.496065824392483e-7)
+            custom double3 xformOp:scale = (1, 1, 1)
+            custom double3 xformOp:translate = (-0.061386607374484814, 0.3368037848694382, 0.10586886750072821)
+        }
+
+        over "left_mount_base"
+        {
+            custom quatd xformOp:orient = (0.9950041665296127, -0.09983340417185309, -3.285921404626298e-7, -2.496065824392483e-7)
+            custom double3 xformOp:scale = (1, 1, 1)
+            custom double3 xformOp:translate = (-0.06138658369471878, 0.3031303218644187, 0.07565644875605049)
+        }
+    }
+
+    over "right_d405_camera_with_mount"
+    {
+        over "d405_camera_link"
+        {
+            custom quatd xformOp:orient = (0.9972237012295162, 0.0744640161830034, 3.5861269982333546e-8, -2.6979185735043015e-8)
+            custom double3 xformOp:scale = (1, 1, 1)
+            custom double3 xformOp:translate = (0.061387024087288605, 0.37859579956057, 0.1056618983225096)
+        }
+
+        over "right_mount_base"
+        {
+            custom quatd xformOp:orient = (0.9950041628540867, -0.09983344080534948, -1.930633819388457e-8, -5.0990479180759073e-8)
+            custom double3 xformOp:scale = (1, 1, 1)
+            custom double3 xformOp:translate = (0.06138700989368509, 0.303130370422118, 0.07565641286012426)
+        }
+
+        over "right_wrist_cam_mount_link"
+        {
+            custom quatd xformOp:orient = (0.9950041645358465, -0.09983342404384409, 6.029014671670693e-8, -2.1875829026477084e-8)
+            custom double3 xformOp:scale = (1, 1, 1)
+            custom double3 xformOp:translate = (0.061387014938206, 0.336803817030241, 0.10586880382624542)
+        }
+    }
+}
+

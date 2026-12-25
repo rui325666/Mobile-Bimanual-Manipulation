@@ -8,3 +8,8 @@ Thumbs.db
 *.zip
 *.tar.gz
 /exported/
+
+# Generated installs and local paths
+/isaaclab_fr3_duo/assets/
+/sources.local.json
+/outputs/

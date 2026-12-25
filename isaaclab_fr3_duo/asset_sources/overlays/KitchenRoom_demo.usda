@@ -1,0 +1,1004 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "Kitchen" (
+        prepend references = @./vendor/kitchen/KitchenRoom.usd@</root>
+    )
+    {
+        over "Kitchen_InsularShelf_01"
+        {
+            over "Kitchen_InsularShelf"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "FixedJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Kitchen_InsularShelf_Door001"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_InsularShelf_Door001"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_InsularShelf_Door002"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_InsularShelf_Door002"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_InsularShelf_Door003"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "RevoluteJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+        }
+
+        over "Kitchen_Cabinet001_01"
+        {
+            over "Kitchen_Cabinet001"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "Kitchen_Cabinet001_Door001"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_Cabinet001_Door001"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_Cabinet001_Door002"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_Cabinet001_Door002"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_Cabinet001_Door003"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_Cabinet001_Door003"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_Cabinet001_Door004"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_Cabinet001_Door004"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_Cabinet001_Door005"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_Cabinet001_Door005"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+        }
+
+        over "WallStackOven004_01"
+        {
+            over "WallStackOven004_Door001"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "RevoluteJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "WallStackOven004_Shelf001"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "WallStackOven004_Shelf002"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "WallStackOven004_Door001_Clear"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "FixedJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "WallStackOven004_Body001"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+        }
+
+        over "Kitchen_TopCabinet_01"
+        {
+            over "Kitchen_TopCabinet_Body_01"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "Kitchen_TopCabinet_Door001_01"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_TopCabinet_Door001"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_TopCabinet_Door001_02"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_TopCabinet_Door002"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_TopCabinet_Door001_03"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_TopCabinet_Door003"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_TopCabinet_Door001_04"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_TopCabinet_Door004"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_TopCabinet_Door001_05"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_TopCabinet_Door005"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_TopCabinet_Door001_06"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_TopCabinet_Door006"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_TopCabinet_Door001_07"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_TopCabinet_Door007"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+        }
+
+        over "Sink054_01"
+        {
+            over "Sink054_Body001"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "Sink054_Funnel001"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Sink054_Shelf001"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Sink054_Shelf002"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Sink054_spout"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "RevoluteJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Sink054_handle"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "D6Joint" (
+                    active = false
+                )
+                {
+                }
+            }
+        }
+
+        over "Stovetop012_01"
+        {
+            over "Stovetop012_knob_center"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "RevoluteJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Stovetop012_knob_rear_right"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "RevoluteJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Stovetop012_knob_rear_left"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "RevoluteJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Stovetop012_knob_front_right"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "RevoluteJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Stovetop012_knob_front_left"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "RevoluteJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Stovetop012_Body001"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+        }
+
+        over "Refrigerator001"
+        {
+            over "Refrigerator001_Door4"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "RevoluteJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Refrigerator001_Container8"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Refrigerator001_Container7"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Refrigerator001_Switch"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "RevoluteJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Refrigerator001_Door3"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "RevoluteJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Refrigerator001_Door2"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "RevoluteJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Refrigerator001_Door1"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "RevoluteJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Refrigerator001_Container1"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Refrigerator001_Container2"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Refrigerator001_Container4"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Refrigerator001_Container3"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Refrigerator001_Container6"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Refrigerator001_Container5"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Refrigerator001_Body"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "FixedJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+        }
+
+        over "Kitchen_Cabinet002"
+        {
+            over "Kitchen_Cabinet002"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "Kitchen_Cabinet002_Door001"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_Cabinet002_Door001"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_Cabinet002_Door002"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_Cabinet002_Door002"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_Cabinet002_Door003"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_Cabinet002_Door003"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_Cabinet002_Door004"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_Cabinet002_Door004"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_Cabinet002_Door005"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_Cabinet002_Door005"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_Cabinet002_Door006"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_Cabinet002_Door006"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_Cabinet002_Door007"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_Cabinet002_Door007"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_Cabinet002_Door008"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_Cabinet002_Door008"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_Cabinet002_Drawer001"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_Cabinet002_Drawer001"
+                {
+                    over "PrismaticJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+            over "Kitchen_Cabinet002_Drawer002"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Kitchen_Cabinet002_Drawer002"
+                {
+                    over "PrismaticJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+        }
+
+        over "RangeHood015"
+        {
+            over "RangeHood015_Button002"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "RangeHood015_Button001"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "RangeHood015_Button003"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "RangeHood015_Button004"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "RangeHood015_Body001_01"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+        }
+
+        over "Microwave017"
+        {
+            over "Microwave017_Body"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "Microwave017_Container"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "RevoluteJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Microwave017_Door"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "RevoluteJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Microwave017_Knob"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "RevoluteJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Microwave017_Button2"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Microwave017_Button3"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Microwave017_Button4"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Microwave017_Button1"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Microwave017_Button6"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Microwave017_Button5"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Microwave017_Button7"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Microwave017_Button8"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+        }
+
+        over "Dishwasher054_01"
+        {
+            over "Dishwasher054_Container001"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Dishwasher054_Container002"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Dishwasher054_Button001"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "PrismaticJoint" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Dishwasher054_Door001"
+            {
+                bool physics:rigidBodyEnabled = 0
+
+                over "Dishwasher054_Door001"
+                {
+                    over "RevoluteJoint" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+        }
+    }
+}
+
+def PhysicsScene "physicsScene" (
+    prepend apiSchemas = ["PhysxSceneAPI", "MaterialBindingAPI"]
+)
+{
+    rel material:binding:physics = </physicsScene/defaultMaterial> (
+        bindMaterialAs = "strongerThanDescendants"
+    )
+    vector3f physics:gravityDirection = (0, 0, -1)
+    float physics:gravityMagnitude = 9.81
+    float physxScene:bounceThreshold = 0.5
+    uniform token physxScene:broadphaseType = "MBP"
+    bool physxScene:enableCCD = 0
+    bool physxScene:enableEnhancedDeterminism = 0
+    bool physxScene:enableGPUDynamics = 0
+    bool physxScene:enableSceneQuerySupport = 1
+    bool physxScene:enableStabilization = 0
+    float physxScene:frictionCorrelationDistance = 0.025
+    float physxScene:frictionOffsetThreshold = 0.04
+    uniform uint physxScene:maxPositionIterationCount = 255
+    uniform uint physxScene:maxVelocityIterationCount = 255
+    uniform uint physxScene:minPositionIterationCount = 1
+    uniform uint physxScene:minVelocityIterationCount = 0
+    uniform token physxScene:solverType = "TGS"
+    uint physxScene:timeStepsPerSecond = 60
+
+    def Material "defaultMaterial" (
+        prepend apiSchemas = ["PhysicsMaterialAPI", "PhysxMaterialAPI"]
+    )
+    {
+        float physics:dynamicFriction = 0.5
+        float physics:restitution = 0
+        float physics:staticFriction = 0.5
+        uniform token physxMaterial:frictionCombineMode = "average"
+        uniform token physxMaterial:restitutionCombineMode = "average"
+    }
+}
+

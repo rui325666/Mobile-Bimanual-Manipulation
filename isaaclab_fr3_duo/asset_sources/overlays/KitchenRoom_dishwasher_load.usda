@@ -1,0 +1,416 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    doc = "Free tableware and collision-enabled rack inserts for the Dishwasher054 unloading task. The two plates use the kitchen saucer. The bowl is a local copy of IROS_Workshop/assets/bowl2.usd."
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Kitchen"
+    {
+        over "Dishwasher054_01"
+        {
+            over "Dishwasher054_Container002"
+            {
+                def Xform "PlateGuides" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </World/Kitchen/Dishwasher054_01/Looks/M_Chrome>
+                    float3 xformOp:scale = (1, 1.0526316, 1)
+                    uniform token[] xformOpOrder = ["xformOp:scale"]
+
+                    def Capsule "Front01" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.14610692471768388, -0.1316222163575631, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear01" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.14610692232168593, -0.06162221798257406, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front02" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.10055692471768396, -0.13162221791667328, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear02" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.100556922321686, -0.06162221954168423, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front03" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.055036924717683844, -0.13162221947475627, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear03" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.05503692232168589, -0.06162222109976723, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front04" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.009486924717683864, -0.13162222103386645, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear04" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.009486922321685909, -0.0616222226588774, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front05" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (-0.036043075282316095, -0.13162222259229184, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear05" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (-0.03604307767831405, -0.06162222421730279, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front06" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (-0.08157307528231605, -0.13162222415071723, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear06" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (-0.08157307767831401, -0.06162222577572818, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front07" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (-0.12714307528231605, -0.1316222257105122, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear07" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (-0.127143077678314, -0.06162222733552314, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "FrontRail" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "X"
+                        double height = 0.28725000000000006
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.003
+                        double3 xformOp:translate = (0.017035620446195332, -0.13162222077548558, -0.057964504846957754)
+                        uniform token[] xformOpOrder = ["xformOp:translate"]
+                    }
+
+                    def Capsule "RearRail" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "X"
+                        double height = 0.28725000000000006
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.003
+                        double3 xformOp:translate = (0.017035618050197376, -0.06162222240049653, -0.057964504846957754)
+                        uniform token[] xformOpOrder = ["xformOp:translate"]
+                    }
+                }
+
+                over "Dishwasher054_Container002" (
+                    prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+                    doc = "The rack travel is constrained by its prismatic joint. Skip the overlapping housing-to-runner mesh pair to let the loaded rack slide freely."
+                )
+                {
+                    prepend rel physics:filteredPairs = </World/Kitchen/Dishwasher054_01/Dishwasher054_Body001/Dishwasher054_Body001>
+                }
+            }
+
+            over "Dishwasher054_Container001"
+            {
+                def Xform "BowlGuides" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </World/Kitchen/Dishwasher054_01/Looks/M_Chrome>
+                    float3 xformOp:scale = (1, 1.0526316, 1)
+                    uniform token[] xformOpOrder = ["xformOp:scale"]
+
+                    def Capsule "Front01" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.079
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0024
+                        float xformOp:rotateY = 28
+                        double3 xformOp:translate = (0.10389479268418822, -0.14662221745420778, -0.03879198053231975)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear01" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.079
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0024
+                        float xformOp:rotateY = 28
+                        double3 xformOp:translate = (0.10389479097276111, -0.0966222186149297, -0.03879198053231975)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front02" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.079
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0024
+                        float xformOp:rotateY = 28
+                        double3 xformOp:translate = (0.03558479268418813, -0.14662221979235968, -0.03879198053231975)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear02" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.079
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0024
+                        float xformOp:rotateY = 28
+                        double3 xformOp:translate = (0.03558479097276113, -0.0966222209530816, -0.03879198053231975)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front03" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.079
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0024
+                        float xformOp:rotateY = 28
+                        double3 xformOp:translate = (-0.032705207315811835, -0.14662222212982678, -0.03879198053231975)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear03" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.079
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0024
+                        float xformOp:rotateY = 28
+                        double3 xformOp:translate = (-0.032705209027238835, -0.0966222232905487, -0.03879198053231975)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front04" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.079
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0024
+                        float xformOp:rotateY = 28
+                        double3 xformOp:translate = (-0.1010152073158117, -0.14662222446797823, -0.03879198053231975)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear04" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.079
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0024
+                        float xformOp:rotateY = 28
+                        double3 xformOp:translate = (-0.1010152090272387, -0.09662222562870015, -0.03879198053231975)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "FrontRail" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "X"
+                        double height = 0.21891
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.003
+                        double3 xformOp:translate = (-0.01710433404585454, -0.14662222159583171, -0.06106841045024736)
+                        uniform token[] xformOpOrder = ["xformOp:translate"]
+                    }
+
+                    def Capsule "RearRail" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "X"
+                        double height = 0.21891
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.003
+                        double3 xformOp:translate = (-0.01710433575728154, -0.09662222275655363, -0.06106841045024736)
+                        uniform token[] xformOpOrder = ["xformOp:translate"]
+                    }
+                }
+            }
+        }
+    }
+
+    over "TaskAssets"
+    {
+        def Xform "Plate01" (
+            doc = "Front-accessible saucer in the first loaded lower rack slot."
+            prepend references = @./vendor/kitchen/Kitchen_Other/Kitchen_Disk001.usd@</root>
+        )
+        {
+            quatd xformOp:orient = (0.8078917043145052, 0.5893216941881821, -0.0018865790161895501, 0.0027158200586120122)
+            double3 xformOp:translate = (2.1496137705991734, 0.5085978879982833, 0.25247127488104226)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Xform "Plate02" (
+            doc = "Second saucer in a separate lower rack slot."
+            prepend references = @./vendor/kitchen/Kitchen_Other/Kitchen_Disk001.usd@</root>
+        )
+        {
+            quatd xformOp:orient = (0.8080150200264478, 0.5891578323104878, -0.0012280897753806103, 0.001807715234745154)
+            double3 xformOp:translate = (2.149605662781098, 0.6452018800251617, 0.25246781595032713)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+
+        def Xform "Bowl" (
+            doc = "Inverted rice bowl in the upper rack."
+            prepend references = @./vendor/kitchen/Kitchen_Other/Kitchen_RiceBowl.usd@</root>
+        )
+        {
+            quatd xformOp:orient = (-0.08910908861228604, 0.986046073988043, -0.12699608377050983, -0.060371392284825735)
+            double3 xformOp:translate = (2.1292087000000004, 0.5489261, 0.4535979)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+    }
+}
+

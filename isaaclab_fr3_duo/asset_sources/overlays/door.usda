@@ -1,0 +1,110 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+    subLayers = [@./small_warehouse_digital_twin_flatgrid_door_robot_4x_gelsight_repositioned.usda@]
+    customLayerData = {
+        double tacex_legacy_ik_target_z_shift = -0.15
+    }
+)
+
+# Door-only 1.4x-width experiment. Keep the validated room, robot pose,
+# floor, lighting, gate root pose, left hinge, and fixed world anchor intact.
+# The source gate's X direction is the scene's -Y direction. Extend the leaf
+# from the left hinge, then move the right jamb/fence edge just far enough to
+# preserve the original gap. The outer fence edge stays at its original X.
+over "World"
+{
+    over "model_door001_vali_gate_welded"
+    {
+        over "E_bodyM1_1"
+        {
+            # Frame width: 1.06248 m -> 1.48747 m. Its left edge is fixed.
+            over "P_bf8ad97477e9d06f"
+            {
+                double3 xformOp:translate = (-0.18535991484861897, -1.3487309830084726e-7, 0.04324401552340778)
+                float3 xformOp:scale = (1.4, 1, 1)
+            }
+
+            over "gate"
+            {
+                over "gate"
+                {
+                    # Move the two posts at the right edge of the doorway.
+                    over "pole_01"
+                    {
+                        double3 xformOp:translate = (-0.025254927218868375, 0.022553426740185976, 0.011936349285669832)
+                    }
+                    over "pole_04"
+                    {
+                        double3 xformOp:translate = (-0.025804687128328372, 0.022553426740185976, 0.011936349285669832)
+                    }
+
+                    # Extend the header over the larger opening.
+                    over "crossbar_01"
+                    {
+                        double3 xformOp:translate = (-0.017985357872810137, 0.022553426740185963, 0.02185355166043953)
+                        double3 xformOp:scale = (0.014096995384309944, 0.0005000000000000002, 0.0005000000000000002)
+                    }
+                    over "fence"
+                    {
+                        double3 xformOp:translate = (-0.017943695142223097, 0.022553426740185963, 0.02310794612556905)
+                        double3 xformOp:scale = (0.014224689242551663, 0.00003, 0.002033690929201366)
+                    }
+
+                    # Shorten only the adjacent right fence panel and rails;
+                    # their far ends and the total gate width do not move.
+                    over "fence01"
+                    {
+                        double3 xformOp:translate = (-0.033404994153931715, 0.02255342674018598, 0.012004723166768)
+                        double3 xformOp:scale = (0.01495699505517512, 0.00003, 0.024298845938338132)
+                    }
+                    over "crossbar_02"
+                    {
+                        double3 xformOp:translate = (-0.033351415964947013, 0.022553426740185963, 0.0127098119211925)
+                        double3 xformOp:scale = (0.015564888901180686, 0.0002, 0.0002)
+                    }
+                    over "crossbar_04"
+                    {
+                        double3 xformOp:translate = (-0.03329783021991909, 0.022553426740185963, 0.0002670549150236922)
+                        double3 xformOp:scale = (0.016172991060376514, 0.0005000000000000001, 0.0005000000000000001)
+                    }
+                }
+            }
+        }
+
+        # Scale only the leaf's visual/collision meshes, not the rigid-body
+        # Xform or the door hinge joint. This keeps the left hinge fixed.
+        over "E_leaf_2"
+        {
+            over "E_Group_3"
+            {
+                float3 xformOp:scale = (1.4, 1, 1)
+            }
+            over "E_switch_8"
+            {
+                double3 xformOp:translate = (1.103543, -0.10248874747859704, 0.0019999999999975593)
+            }
+        }
+
+        # Handle is a separate rigid body. Move it with the widened leaf and
+        # move its leaf-side revolute-joint anchor by the same local offset.
+        over "E_handle_4"
+        {
+            double3 xformOp:translate = (0.6095653377003479, -0.10198605951132775, 1.1570005464553834)
+            over "RevoluteJoint"
+            {
+                point3f physics:localPos0 = (1.01106558, -0.07782686, 0.13000059)
+            }
+        }
+    }
+}
+
+# Shift the complete robot 0.30 m along world -Y. The scene launcher derives
+# its initial Lula target XY offset from this world pose automatically.
+over "mobile_fr3_duo_v0_2"
+{
+    double3 xformOp:translate = (-0.3, -0.65, 0)
+}

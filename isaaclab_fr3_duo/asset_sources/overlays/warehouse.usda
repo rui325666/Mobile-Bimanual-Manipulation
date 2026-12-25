@@ -1,0 +1,43 @@
+#usda 1.0
+(
+    customLayerData = {
+        string scene_profile = "warehouse"
+        double tacex_legacy_ik_target_z_shift = -0.15
+    }
+    defaultPrim = "World"
+    metersPerUnit = 1
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+    subLayers = [
+        @./warehouse_gelsight_aligned.usda@
+    ]
+)
+
+over "World"
+{
+    over "HeavyDutySteelShelving_Right"
+    {
+        double3 xformOp:rotateXYZ = (0, 0, 180)
+        double3 xformOp:translate = (-4, -4.4, 0.011025551394075371)
+    }
+    over "LogisticBox_01"
+    {
+        double3 xformOp:rotateXYZ = (0, 0, -0.1357)
+        double3 xformOp:translate = (-3.998, -1.036, 0.8214)
+    }
+}
+
+over "mobile_fr3_duo_v0_2"
+{
+    double3 xformOp:translate = (-4, -2.445, 0)
+    over "joints"
+    {
+        over "franka_spine_vertical_joint"
+        {
+            float drive:linear:physics:stiffness = 2400000
+            float drive:linear:physics:damping = 27712.812
+            float drive:linear:physics:targetPosition = 0.4
+            float state:linear:physics:position = 0.4
+        }
+    }
+}

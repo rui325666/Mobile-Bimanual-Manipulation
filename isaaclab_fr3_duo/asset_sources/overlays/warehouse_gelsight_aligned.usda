@@ -1,0 +1,455 @@
+#usda 1.0
+(
+    customLayerData = {
+        string scene_profile = "warehouse"
+        double tacex_legacy_ik_target_z_shift = -0.15
+    }
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @./lift_box_two_shelves_simple_warehouse_robot_local.usda@
+    ]
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "LogisticBox_01"
+    {
+        over "box"
+        {
+            over "box"
+            {
+                bool physics:collisionEnabled = 0
+            }
+        }
+
+        def Scope "ExactColliders" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </World/LogisticBox_01/_materials/MTL0>
+            token visibility = "invisible"
+
+            def Cube "Block_01" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.6000000284, 0.400000019, 0.0150000007)
+                double3 xformOp:translate = (0, 0, 0.00750000035)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_02" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.010000000399999986, 0.015000000699999988, 0.16000000760000002)
+                double3 xformOp:translate = (-0.295000014, -0.19250000914999998, 0.0950000045)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_03" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.003000000100000011, 0.38500001829999997, 0.030000001400000004)
+                double3 xformOp:translate = (-0.29850001415, 0.007500000349999994, 0.1600000076)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_04" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.015000000700000016, 0.004000000200000006, 0.13000000620000002)
+                double3 xformOp:translate = (-0.29250001385, -0.1220000058, 0.0800000038)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_05" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.015000000700000016, 0.004000000200000006, 0.13000000620000002)
+                double3 xformOp:translate = (-0.29250001385, 0.1220000058, 0.0800000038)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_06" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.6000000284, 0.005000000199999993, 0.13000000620000002)
+                double3 xformOp:translate = (0, 0.18750000890000001, 0.0800000038)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_07" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.010000000399999986, 0.010000000499999995, 0.13000000620000002)
+                double3 xformOp:translate = (-0.295000014, 0.19500000925, 0.0800000038)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_08" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.012000000600000005, 0.38500001829999997, 0.015000000700000016)
+                double3 xformOp:translate = (-0.29100001379999996, 0.007500000349999994, 0.16750000795)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_09" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.5970000283, 0.005000000199999993, 0.015000000699999988)
+                double3 xformOp:translate = (0.0015000000500000055, 0.18750000890000001, 0.15250000725)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_10" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.0070000002999999755, 0.010000000499999995, 0.015000000699999988)
+                double3 xformOp:translate = (-0.29350001395, 0.19500000925, 0.15250000725)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_11" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.590000028, 0.003000000099999983, 0.030000001400000004)
+                double3 xformOp:translate = (0.005000000199999993, -0.19850000945000001, 0.1600000076)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_12" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.590000028, 0.012000000600000005, 0.015000000700000016)
+                double3 xformOp:translate = (0.005000000199999993, -0.1910000091, 0.16750000795)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_13" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.590000028, 0.005000000199999993, 0.1450000069)
+                double3 xformOp:translate = (0.005000000199999993, -0.18750000890000001, 0.08750000414999999)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_14" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.005000000300000029, 0.0610000029, 0.1450000069)
+                double3 xformOp:translate = (-0.28750001365, -0.15450000735, 0.08750000414999999)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_15" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.005000000300000029, 0.3090000147, 0.015000000699999988)
+                double3 xformOp:translate = (-0.28750001365, 0.03050000145, 0.15250000725)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_16" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.005000000300000029, 0.2400000114, 0.0965000046)
+                double3 xformOp:translate = (-0.28750001365, 0, 0.063250003)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_17" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.005000000300000029, 0.0650000031, 0.03350000160000001)
+                double3 xformOp:translate = (-0.28750001365, -0.08750000415, 0.1282500061)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_18" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.005000000300000029, 0.1750000083, 0.005500000300000002)
+                double3 xformOp:translate = (-0.28750001365, 0.03250000155, 0.14225000675)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_19" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.005000000300000029, 0.0650000031, 0.028000001300000008)
+                double3 xformOp:translate = (-0.28750001365, 0.08750000415, 0.12550000595)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_20" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.005000000300000029, 0.0610000029, 0.13000000620000002)
+                double3 xformOp:translate = (-0.28750001365, 0.15450000735, 0.0800000038)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_21" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.590000028, 0.003000000099999983, 0.015000000699999988)
+                double3 xformOp:translate = (0.005000000199999993, 0.19850000945000001, 0.15250000725)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_22" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.5850000277, 0.015000000699999988, 0.015000000700000016)
+                double3 xformOp:translate = (0.007500000350000008, 0.19250000914999998, 0.16750000795)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_23" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.004000000199999992, 0.010000000499999995, 0.13000000620000002)
+                double3 xformOp:translate = (-0.1620000077, -0.19500000925, 0.0800000038)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_24" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.004000000199999992, 0.010000000499999995, 0.13000000620000002)
+                double3 xformOp:translate = (-0.1620000077, 0.19500000925, 0.0800000038)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_25" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.004000000199999992, 0.010000000499999995, 0.13000000620000002)
+                double3 xformOp:translate = (0.1620000077, -0.19500000925, 0.0800000038)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_26" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.004000000199999992, 0.010000000499999995, 0.13000000620000002)
+                double3 xformOp:translate = (0.1620000077, 0.19500000925, 0.0800000038)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_27" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.005000000300000029, 0.3700000176, 0.0965000046)
+                double3 xformOp:translate = (0.28750001365, 0, 0.063250003)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_28" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.005000000300000029, 0.13000000620000002, 0.06350000300000001)
+                double3 xformOp:translate = (0.28750001365, -0.1200000057, 0.1432500068)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_29" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.005000000300000029, 0.2400000114, 0.035500001700000006)
+                double3 xformOp:translate = (0.28750001365, 0.06500000310000001, 0.15725000745)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_30" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.005000000300000029, 0.13000000620000002, 0.028000001300000008)
+                double3 xformOp:translate = (0.28750001365, 0.1200000057, 0.12550000595)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_31" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.010000000399999986, 0.010000000499999995, 0.13000000620000002)
+                double3 xformOp:translate = (0.295000014, -0.19500000925, 0.0800000038)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_32" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.010000000399999986, 0.0070000004000000116, 0.015000000699999988)
+                double3 xformOp:translate = (0.295000014, -0.1935000092, 0.15250000725)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_33" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.010000000399999986, 0.3700000176, 0.015000000700000016)
+                double3 xformOp:translate = (0.295000014, 0, 0.16750000795)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_34" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.010000000399999986, 0.004000000200000006, 0.13000000620000002)
+                double3 xformOp:translate = (0.295000014, -0.1220000058, 0.0800000038)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_35" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.010000000399999986, 0.004000000200000006, 0.13000000620000002)
+                double3 xformOp:translate = (0.295000014, 0.1220000058, 0.0800000038)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_36" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.010000000399999986, 0.010000000499999995, 0.13000000620000002)
+                double3 xformOp:translate = (0.295000014, 0.19500000925, 0.0800000038)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_37" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.010000000399999986, 0.0070000004000000116, 0.015000000699999988)
+                double3 xformOp:translate = (0.295000014, 0.1935000092, 0.15250000725)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Block_38" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                bool physics:collisionEnabled = 1
+                double size = 1
+                double3 xformOp:scale = (0.003000000100000011, 0.3700000176, 0.015000000699999988)
+                double3 xformOp:translate = (0.29850001415, 0, 0.15250000725)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+    }
+}
+

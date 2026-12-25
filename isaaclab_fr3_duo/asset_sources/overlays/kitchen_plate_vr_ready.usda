@@ -1,0 +1,1293 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    doc = "Manual dish pickup at frame 1422 (23.7 s) of the middle-grasp rack pull. One free saucer in a right-hand slot, passive drawer rails and door hinge."
+    framesPerSecond = 60
+    metersPerUnit = 1
+    subLayers = [
+        @./kitchen_plate_rack_handle.usda@,
+        @./kitchen_pot_state.usda@,
+        @./kitchen_vr.usda@
+    ]
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Kitchen"
+    {
+        over "Dishwasher054_01"
+        {
+            over "Dishwasher054_Container001"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+
+                def Xform "PlateGuides" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </World/Kitchen/Dishwasher054_01/Looks/M_Chrome>
+                    matrix4d xformOp:transform = ( (-1, 1.2891019570553818e-16, 0, 0), (-1.2246468525851679e-16, -1.0526316165924074, 0, 0), (0, 0, 1, 0), (-0.01134273670771846, -0.2196945290349186, -0.0000026799370765329122, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Capsule "Front01" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.21438692471768384, -0.1316222140204384, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front02" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.14608692471768392, -0.13162221635824767, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front03" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.07778692471768389, -0.13162221869605695, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front04" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.009486924717683975, -0.13162222103386645, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front05" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (-0.05881307528231605, -0.13162222337167573, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front06" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (-0.12711307528231608, -0.131622225709485, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Front07" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (-0.195413075282316, -0.1316222280472945, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "FrontRail" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "X"
+                        double height = 0.4238
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.003
+                        double3 xformOp:translate = (0.017035620446195443, -0.13162222077548558, -0.057964504846957754)
+                        uniform token[] xformOpOrder = ["xformOp:translate"]
+                    }
+
+                    def Capsule "Rear01" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.21438692232168588, -0.06162221564544934, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear02" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.14608692232168596, -0.06162221798325862, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear03" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.07778692232168594, -0.0616222203210679, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear04" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (0.00948692232168602, -0.0616222226588774, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear05" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (-0.05881307767831401, -0.06162222499668668, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear06" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (-0.12711307767831398, -0.06162222733449596, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "Rear07" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.087
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.0023
+                        float xformOp:rotateY = -10
+                        double3 xformOp:translate = (-0.1954130776783139, -0.061622229672305906, -0.0307253675909267)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+                    }
+
+                    def Capsule "RearRail" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "X"
+                        double height = 0.42380000000000007
+                        color3f[] primvars:displayColor = [(0.43, 0.48, 0.48)]
+                        double radius = 0.003
+                        double3 xformOp:translate = (0.017035618050197487, -0.06162222240049653, -0.057964504846957754)
+                        uniform token[] xformOpOrder = ["xformOp:translate"]
+                    }
+
+                    def Xform "Slot01"
+                    {
+                        matrix4d xformOp:transform = ( (-0.0020518436433723504, 0.9999768900886844, 0.006477869981072785, 0), (-0.30599579196826027, -0.006795000266648331, 0.9520086151222318, 0), (0.9520306535166716, -0.000028828129082291177, 0.3060026698144292, 0), (0.15696397854281552, -0.09701877578236862, 0.00047439800934440113, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Xform "Slot02"
+                    {
+                        matrix4d xformOp:transform = ( (-0.0020518436433723504, 0.9999768900886844, 0.006477869981072785, 0), (-0.30599579196826027, -0.006795000266648331, 0.9520086151222318, 0), (0.9520306535166716, -0.000028828129082291177, 0.3060026698144292, 0), (0.08866397854281549, -0.0970187781201779, 0.00047439800934440113, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Xform "Slot03"
+                    {
+                        matrix4d xformOp:transform = ( (-0.0020518436433723504, 0.9999768900886844, 0.006477869981072785, 0), (-0.30599579196826027, -0.006795000266648331, 0.9520086151222318, 0), (0.9520306535166716, -0.000028828129082291177, 0.3060026698144292, 0), (0.020363978542815575, -0.0970187804579874, 0.00047439800934440113, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Xform "Slot04"
+                    {
+                        matrix4d xformOp:transform = ( (-0.0020518436433723504, 0.9999768900886844, 0.006477869981072785, 0), (-0.30599579196826027, -0.006795000266648331, 0.9520086151222318, 0), (0.9520306535166716, -0.000028828129082291177, 0.3060026698144292, 0), (-0.04793602145718445, -0.09701878279579668, 0.00047439800934440113, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Xform "Slot05"
+                    {
+                        matrix4d xformOp:transform = ( (-0.0020518436433723504, 0.9999768900886844, 0.006477869981072785, 0), (-0.30599579196826027, -0.006795000266648331, 0.9520086151222318, 0), (0.9520306535166716, -0.000028828129082291177, 0.3060026698144292, 0), (-0.11623602145718448, -0.09701878513360596, 0.00047439800934440113, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Xform "Slot06"
+                    {
+                        matrix4d xformOp:transform = ( (-0.0020518436433723504, 0.9999768900886844, 0.006477869981072785, 0), (-0.30599579196826027, -0.006795000266648331, 0.9520086151222318, 0), (0.9520306535166716, -0.000028828129082291177, 0.3060026698144292, 0), (-0.1845360214571844, -0.09701878747141546, 0.00047439800934440113, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+                }
+
+                over "PotSupport" (
+                    active = false
+                )
+                {
+                }
+
+                over "PrismaticJoint" (
+                    prepend apiSchemas = ["PhysicsDriveAPI:linear"]
+                )
+                {
+                    float drive:linear:physics:damping = 120
+                    float drive:linear:physics:maxForce = 2
+                    float drive:linear:physics:stiffness = 0
+                    float drive:linear:physics:targetVelocity = 0
+                }
+            }
+
+            over "Dishwasher054_Container002"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+
+                over "PlateGuides" (
+                    active = false
+                )
+                {
+                }
+            }
+
+            over "Dishwasher054_Door001"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "Dishwasher054_Button001"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+        }
+    }
+
+    over "TaskAssets"
+    {
+        over "Plate01" (
+            doc = "Free saucer in the upper basket."
+        )
+        {
+            matrix4d xformOp:transform = ( (-0.999976913372819, -0.002051809415620672, 0.006477869981072785, 0), (0.0067949899506006654, -0.305995792200843, 0.9520086151222318, 0), (0.000028860716372635123, 0.9520306535156842, 0.3060026698144292, 0), (1.85, 0.4696170550095569, 0.44454, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            over "Kitchen_Disk001_01" (
+                prepend apiSchemas = ["PhysxConvexDecompositionCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI", "PhysxCollisionAPI"]
+            )
+            {
+                rel material:binding:physics = </World/TaskAssets/PlateContactMaterials/Ceramic>
+                vector3f physics:angularVelocity = (0, 0, 0)
+                float physics:mass = 0.11712
+                vector3f physics:velocity = (0, 0, 0)
+                float physxCollision:contactOffset = 0.001
+                float physxCollision:restOffset = 0
+                float physxConvexDecompositionCollision:errorPercentage = 0.05
+                int physxConvexDecompositionCollision:maxConvexHulls = 128
+                bool physxConvexDecompositionCollision:shrinkWrap = 1
+                int physxConvexDecompositionCollision:voxelResolution = 2000000
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:translate = (0, 0, 0)
+            }
+        }
+
+        over "Pot" (
+            active = false
+        )
+        {
+        }
+
+        over "Plate02" (
+            active = false
+        )
+        {
+        }
+
+        def "PlateContactMaterials"
+        {
+            def Material "Ceramic" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.35
+                float physics:restitution = 0
+                float physics:staticFriction = 0.48
+            }
+
+            def Material "RightFingerGel" (
+                prepend apiSchemas = ["PhysicsMaterialAPI", "PhysxMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.86
+                float physics:restitution = 0
+                float physics:staticFriction = 1.05
+                token physxMaterial:frictionCombineMode = "max"
+            }
+        }
+    }
+}
+
+over "mobile_fr3_duo_v0_2"
+{
+    over "zedmini"
+    {
+        over "base"
+        {
+            vector3f physics:angularVelocity = (0, 0, 0)
+            vector3f physics:velocity = (0, 0, 0)
+        }
+
+        over "zed_mini_camera_link"
+        {
+            vector3f physics:angularVelocity = (0, 0, 0)
+            vector3f physics:velocity = (0, 0, 0)
+        }
+    }
+
+    over "right_Robotiq_2F_85"
+    {
+        over "right_Robotiq_2F_85"
+        {
+            over "base_link"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "left_outer_knuckle"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "left_outer_finger"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "left_inner_finger"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "left_inner_knuckle"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "right_outer_knuckle"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "right_outer_finger"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "right_inner_finger"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "right_inner_knuckle"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "gelsight_mini_case_right_leftfinger"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "gelsight_mini_gelpad_right_leftfinger"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+
+                over "mesh" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "PhysxCollisionAPI"]
+                )
+                {
+                    rel material:binding:physics = </World/TaskAssets/PlateContactMaterials/RightFingerGel>
+                    float physxCollision:contactOffset = 0.001
+                    float physxCollision:restOffset = 0
+                }
+            }
+
+            over "gelsight_mini_case_right_rightfinger"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "gelsight_mini_gelpad_right_rightfinger"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+
+                over "mesh" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "PhysxCollisionAPI"]
+                )
+                {
+                    rel material:binding:physics = </World/TaskAssets/PlateContactMaterials/RightFingerGel>
+                    float physxCollision:contactOffset = 0.001
+                    float physxCollision:restOffset = 0
+                }
+            }
+
+            over "Joints"
+            {
+                over "right_outer_knuckle_joint"
+                {
+                    float state:angular:physics:velocity = 0
+                }
+
+                over "right_right_inner_finger_joint"
+                {
+                    float state:angular:physics:velocity = 0
+                }
+
+                over "right_right_inner_finger_knuckle_joint"
+                {
+                    float state:angular:physics:velocity = 0
+                }
+
+                over "right_left_inner_finger_knuckle_joint"
+                {
+                    float state:angular:physics:velocity = 0
+                }
+
+                over "right_left_inner_finger_joint"
+                {
+                    float state:angular:physics:velocity = 0
+                }
+
+                over "right_right_finger_joint"
+                {
+                    float drive:angular:physics:damping = 0.03
+                    float drive:angular:physics:maxForce = 1.2
+                    float drive:angular:physics:targetPosition = 21.198643
+                    float drive:angular:physics:targetVelocity = 0
+                    float state:angular:physics:velocity = 0
+                }
+            }
+        }
+    }
+
+    over "left_Robotiq_2F_85"
+    {
+        over "left__Robotiq_2F_85"
+        {
+            over "base_link"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "left_outer_knuckle"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "left_outer_finger"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "left_inner_finger"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "left_inner_knuckle"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "right_outer_knuckle"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "right_outer_finger"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "right_inner_finger"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "right_inner_knuckle"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "gelsight_mini_case_left_leftfinger"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "gelsight_mini_gelpad_left_leftfinger"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "gelsight_mini_case_left_rightfinger"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "gelsight_mini_gelpad_left_rightfinger"
+            {
+                vector3f physics:angularVelocity = (0, 0, 0)
+                vector3f physics:velocity = (0, 0, 0)
+            }
+
+            over "Joints"
+            {
+                over "left_outer_knuckle_joint"
+                {
+                    float state:angular:physics:velocity = 0
+                }
+
+                over "left_right_inner_finger_joint"
+                {
+                    float state:angular:physics:velocity = 0
+                }
+
+                over "left_right_inner_finger_knuckle_joint"
+                {
+                    float state:angular:physics:velocity = 0
+                }
+
+                over "left_left_inner_finger_knuckle_joint"
+                {
+                    float state:angular:physics:velocity = 0
+                }
+
+                over "left_left_inner_finger_joint"
+                {
+                    float state:angular:physics:velocity = 0
+                }
+
+                over "left_right_finger_joint"
+                {
+                    float drive:angular:physics:targetPosition = 0.00998245
+                    float drive:angular:physics:targetVelocity = 0
+                    float state:angular:physics:velocity = 0
+                }
+            }
+        }
+    }
+
+    over "base"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "base_link"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "argo_drive_front_fixed_link"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "argo_drive_front_steering_link"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "argo_drive_front_link"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "base_inertia"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "caster_front_left_fixed_link"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "caster_front_left_steering_link"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "caster_front_left_link"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "franka_spine"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "franka_spine_support"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "mount_link"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "head_link"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "head_camera_mounting_point"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_base"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link0"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link1"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link2"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link3"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link4"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link5"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link6"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link7"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link8"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link5_accelerometer_bottom"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link5_accelerometer_top"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link4_accelerometer_bottom"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link4_accelerometer_top"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link3_accelerometer_bottom"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link3_accelerometer_top"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link2_accelerometer_bottom"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link2_accelerometer_top"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link1_accelerometer_bottom"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link1_accelerometer_top"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link0_accelerometer_bottom"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_fr3v2_link0_accelerometer_top"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_base"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link0"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link1"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link2"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link3"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link4"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link5"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link6"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link7"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link8"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link5_accelerometer_bottom"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link5_accelerometer_top"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link4_accelerometer_bottom"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link4_accelerometer_top"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link3_accelerometer_bottom"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link3_accelerometer_top"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link2_accelerometer_bottom"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link2_accelerometer_top"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link1_accelerometer_bottom"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link1_accelerometer_top"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link0_accelerometer_bottom"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_fr3v2_link0_accelerometer_top"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "front_mounting_point"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "imu_mounting_point"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_mounting_point"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "lidar_front_mounting_point"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "lidar_rear_mounting_point"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "rear_mounting_point"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "right_mounting_point"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "rocker_arm_link"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "argo_drive_rear_fixed_link"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "argo_drive_rear_steering_link"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "argo_drive_rear_link"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "caster_rear_right_fixed_link"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "caster_rear_right_steering_link"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "caster_rear_right_link"
+    {
+        vector3f physics:angularVelocity = (0, 0, 0)
+        vector3f physics:velocity = (0, 0, 0)
+    }
+
+    over "left_d405_camera_with_mount"
+    {
+        over "d405_camera_link"
+        {
+            vector3f physics:angularVelocity = (0, 0, 0)
+            vector3f physics:velocity = (0, 0, 0)
+        }
+
+        over "left_wrist_cam_mount_link"
+        {
+            vector3f physics:angularVelocity = (0, 0, 0)
+            vector3f physics:velocity = (0, 0, 0)
+        }
+
+        over "left_mount_base"
+        {
+            vector3f physics:angularVelocity = (0, 0, 0)
+            vector3f physics:velocity = (0, 0, 0)
+        }
+    }
+
+    over "right_d405_camera_with_mount"
+    {
+        over "d405_camera_link"
+        {
+            vector3f physics:angularVelocity = (0, 0, 0)
+            vector3f physics:velocity = (0, 0, 0)
+        }
+
+        over "right_mount_base"
+        {
+            vector3f physics:angularVelocity = (0, 0, 0)
+            vector3f physics:velocity = (0, 0, 0)
+        }
+
+        over "right_wrist_cam_mount_link"
+        {
+            vector3f physics:angularVelocity = (0, 0, 0)
+            vector3f physics:velocity = (0, 0, 0)
+        }
+    }
+
+    over "joints"
+    {
+        over "left_fr3v2_joint1"
+        {
+            float drive:angular:physics:targetPosition = 53.169914
+            float drive:angular:physics:targetVelocity = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "left_fr3v2_joint2"
+        {
+            float drive:angular:physics:targetPosition = 32.433037
+            float drive:angular:physics:targetVelocity = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "left_fr3v2_joint3"
+        {
+            float drive:angular:physics:targetPosition = -32.55127
+            float drive:angular:physics:targetVelocity = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "left_fr3v2_joint4"
+        {
+            float drive:angular:physics:targetPosition = -162.59695
+            float drive:angular:physics:targetVelocity = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "left_fr3v2_joint5"
+        {
+            float drive:angular:physics:targetPosition = 2.5569682
+            float drive:angular:physics:targetVelocity = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "left_fr3v2_joint6"
+        {
+            float drive:angular:physics:targetPosition = 262.1742
+            float drive:angular:physics:targetVelocity = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "left_fr3v2_joint7"
+        {
+            float drive:angular:physics:targetPosition = 161.80267
+            float drive:angular:physics:targetVelocity = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "right_fr3v2_joint1"
+        {
+            float drive:angular:physics:targetPosition = 84.38423
+            float drive:angular:physics:targetVelocity = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "right_fr3v2_joint2"
+        {
+            float drive:angular:physics:targetPosition = 39.965504
+            float drive:angular:physics:targetVelocity = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "right_fr3v2_joint3"
+        {
+            float drive:angular:physics:targetPosition = -92.588486
+            float drive:angular:physics:targetVelocity = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "right_fr3v2_joint4"
+        {
+            float drive:angular:physics:targetPosition = -115.65815
+            float drive:angular:physics:targetVelocity = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "right_fr3v2_joint5"
+        {
+            float drive:angular:physics:targetPosition = -8.199514
+            float drive:angular:physics:targetVelocity = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "right_fr3v2_joint6"
+        {
+            float drive:angular:physics:targetPosition = 100.70877
+            float drive:angular:physics:targetVelocity = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "right_fr3v2_joint7"
+        {
+            float drive:angular:physics:targetPosition = 24.765932
+            float drive:angular:physics:targetVelocity = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "rocker_arm_joint"
+        {
+            float state:angular:physics:velocity = 0
+        }
+
+        over "tmrv0_2_joint_0"
+        {
+            float state:angular:physics:velocity = 0
+        }
+
+        over "tmrv0_2_joint_1"
+        {
+            float drive:angular:physics:stiffness = 400000
+            float drive:angular:physics:targetPosition = 66.86051
+            float drive:angular:physics:targetVelocity = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "caster_front_left_steering_joint"
+        {
+            float state:angular:physics:velocity = 0
+        }
+
+        over "caster_front_left_joint"
+        {
+            float state:angular:physics:velocity = 0
+        }
+
+        over "franka_spine_vertical_joint"
+        {
+            float drive:linear:physics:targetPosition = 0.021617575
+            float drive:linear:physics:targetVelocity = 0
+            float state:linear:physics:velocity = 0
+        }
+
+        over "tmrv0_2_joint_2"
+        {
+            float state:angular:physics:velocity = 0
+        }
+
+        over "tmrv0_2_joint_3"
+        {
+            float drive:angular:physics:stiffness = 400000
+            float drive:angular:physics:targetPosition = 66.49671
+            float drive:angular:physics:targetVelocity = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "caster_rear_right_steering_joint"
+        {
+            float state:angular:physics:velocity = 0
+        }
+
+        over "caster_rear_right_joint"
+        {
+            float state:angular:physics:velocity = 0
+        }
+    }
+}
+

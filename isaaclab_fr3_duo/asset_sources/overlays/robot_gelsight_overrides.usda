@@ -1,0 +1,135 @@
+#usda 1.0
+(
+    defaultPrim = "mobile_fr3_duo_v0_2"
+    metersPerUnit = 1
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+# Shared warehouse and kitchen overrides. Each scene authors its own base pose.
+def Xform "mobile_fr3_duo_v0_2" (
+    prepend references = @./robot.usda@</mobile_fr3_duo_v0_2>
+)
+{
+    # Keep the four sensor plates bound to the local material and preserve
+    # the two right-hand pad mesh collision settings from the original layers.
+    over "right_Robotiq_2F_85"
+    {
+        over "right_Robotiq_2F_85"
+        {
+            over "gelsight_mini_case_right_leftfinger"
+            {
+                over "Looks"
+                {
+                    over "Plate"
+                    {
+                        over "Shader"
+                        {
+                            uniform asset info:mdl:sourceAsset = @./vendor/nvidia/Materials/Base/Glass/Red_Glass.mdl@
+                        }
+                    }
+                }
+                over "plate"
+                {
+                    rel material:binding = </mobile_fr3_duo_v0_2/right_Robotiq_2F_85/right_Robotiq_2F_85/gelsight_mini_case_right_leftfinger/Looks/Plate>
+                }
+            }
+
+            over "gelsight_mini_gelpad_right_leftfinger"
+            {
+                over "mesh" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+                )
+                {
+                    bool physics:collisionEnabled = true
+                    uniform token physics:approximation = "convexHull"
+                }
+            }
+
+            over "gelsight_mini_case_right_rightfinger"
+            {
+                over "Looks"
+                {
+                    over "Plate"
+                    {
+                        over "Shader"
+                        {
+                            uniform asset info:mdl:sourceAsset = @./vendor/nvidia/Materials/Base/Glass/Red_Glass.mdl@
+                        }
+                    }
+                }
+                over "plate"
+                {
+                    rel material:binding = </mobile_fr3_duo_v0_2/right_Robotiq_2F_85/right_Robotiq_2F_85/gelsight_mini_case_right_rightfinger/Looks/Plate>
+                }
+            }
+
+            over "gelsight_mini_gelpad_right_rightfinger"
+            {
+                over "mesh" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+                )
+                {
+                    bool physics:collisionEnabled = true
+                    uniform token physics:approximation = "convexHull"
+                }
+            }
+        }
+    }
+
+    over "left_Robotiq_2F_85"
+    {
+        over "left__Robotiq_2F_85"
+        {
+            over "gelsight_mini_case_left_leftfinger"
+            {
+                over "Looks"
+                {
+                    over "Plate"
+                    {
+                        over "Shader"
+                        {
+                            uniform asset info:mdl:sourceAsset = @./vendor/nvidia/Materials/Base/Glass/Red_Glass.mdl@
+                        }
+                    }
+                }
+                over "plate"
+                {
+                    rel material:binding = </mobile_fr3_duo_v0_2/left_Robotiq_2F_85/left__Robotiq_2F_85/gelsight_mini_case_left_leftfinger/Looks/Plate>
+                }
+            }
+
+            over "gelsight_mini_case_left_rightfinger"
+            {
+                over "Looks"
+                {
+                    over "Plate"
+                    {
+                        over "Shader"
+                        {
+                            uniform asset info:mdl:sourceAsset = @./vendor/nvidia/Materials/Base/Glass/Red_Glass.mdl@
+                        }
+                    }
+                }
+                over "plate"
+                {
+                    rel material:binding = </mobile_fr3_duo_v0_2/left_Robotiq_2F_85/left__Robotiq_2F_85/gelsight_mini_case_left_rightfinger/Looks/Plate>
+                }
+            }
+        }
+    }
+
+    # Loading the robot alone does not start ROS subscribers or sensor graphs.
+    over "Graph" (
+        active = false
+    )
+    {
+    }
+
+    # Use the lighting from the selected scene.
+    over "DistantLight" (
+        active = false
+    )
+    {
+    }
+}

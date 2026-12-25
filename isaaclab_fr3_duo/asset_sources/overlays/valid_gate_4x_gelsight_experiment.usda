@@ -1,0 +1,52 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+# The original FlatGrid and the validated gate are shared with the door-only
+# experiment. The four-GelSight robot is referenced from its standalone asset,
+# so the older door in new_scenario_override.usd is not duplicated here.
+def Xform "World"
+{
+    def Xform "model_door001_vali_gate_welded" (
+        references = @./vendor/gate/valid_gate.usd@</World/model_door001_vali_gate_welded>
+    )
+    {
+        double3 xformOp:rotateZYX = (0, 0, -90)
+        double3 xformOp:translate = (1.1576475050187833, -0.3299447492455915, 0)
+
+        # The referenced gate's world-fixed joint was authored at the origin.
+        # Move its world-side frame with the gate so Play does not snap the
+        # assembly back to that original anchor.
+        over "E_bodyM1_1"
+        {
+            over "FixedJoint"
+            {
+                point3f physics:localPos0 = (1.0643826050187832, -0.36095022970760915, 0)
+                quatf physics:localRot0 = (0, 0.70710678, -0.70710678, 0)
+            }
+        }
+    }
+}
+
+def Xform "mobile_fr3_duo_v0_2" (
+    references = @./robot.usda@</mobile_fr3_duo_v0_2>
+)
+{
+    double3 xformOp:translate = (0, 0.11728900178174165, 0)
+}
+
+def "FlatGrid" (
+    references = @./vendor/nvidia/Assets/Isaac/5.1/Isaac/Environments/Grid/default_environment.usd@
+)
+{
+}
+
+def Xform "Environment" (
+    references = @./vendor/gate/valid_gate.usd@</Environment>
+)
+{
+}

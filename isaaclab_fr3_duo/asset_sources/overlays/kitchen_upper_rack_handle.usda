@@ -1,0 +1,144 @@
+#usda 1.0
+(
+    doc = "Upper dishwasher rack pull using the silver handle from the tabletop drawer."
+)
+
+over "World"
+{
+    over "Kitchen"
+    {
+        over "Dishwasher054_01"
+        {
+            over "Dishwasher054_Container001"
+            {
+                def Xform "UpperRackPullHandle" (
+                    doc = "Compound colliders on the upper rack rigid body. Two welded brackets center the grip in the opening between the rack lip and upper fascia."
+                )
+                {
+                    float3 xformOp:scale = (1, 1.0526316, 1)
+                    double3 xformOp:translate = (0, -0.252944446736842, 0.041326589550000015)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+
+                    def Xform "OriginalPull" (
+                        doc = "The earlier tabletop scene used 0.85 scale. Only the X length increases to 1.5 here."
+                    )
+                    {
+                        float3 xformOp:scale = (1.5, 0.85, 0.85)
+                        double3 xformOp:translate = (0, 0.21502785000000024, -0.07401884999999997)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+
+                        def Xform "Visuals" (
+                            prepend apiSchemas = ["MaterialBindingAPI"]
+                            prepend references = @./vendor/fasim/articulation/drawer/StorageFurniture135/StorageFurniture135.usd@</root/StorageFurniture135_Handle001/Visuals>
+                        )
+                        {
+                            rel material:binding = </World/Kitchen/Dishwasher054_01/Dishwasher054_Container001/UpperRackPullHandle/OriginalSilver>
+
+                            over "StorageFurniture135_StorageFurniture135_Handle001" (
+                                prepend apiSchemas = ["MaterialBindingAPI"]
+                            )
+                            {
+                                rel material:binding = </World/Kitchen/Dishwasher054_01/Dishwasher054_Container001/UpperRackPullHandle/OriginalSilver>
+                            }
+                        }
+
+                        def Xform "Collisions" (
+                            prepend references = @./vendor/fasim/articulation/drawer/StorageFurniture135/StorageFurniture135.usd@</root/StorageFurniture135_Handle001/Collisions>
+                        )
+                        {
+                            over "StorageFurniture135_Handle001_Collider1_m" (
+                                prepend apiSchemas = ["MaterialBindingAPI", "PhysxCollisionAPI"]
+                            )
+                            {
+                                rel material:binding:physics = </World/Kitchen/Dishwasher054_01/Dishwasher054_Container001/UpperRackPullHandle/OriginalContactMaterial>
+                                float physxCollision:contactOffset = 0.0015
+                                float physxCollision:restOffset = 0
+                            }
+
+                            over "StorageFurniture135_Handle001_Collider2_m" (
+                                prepend apiSchemas = ["MaterialBindingAPI", "PhysxCollisionAPI"]
+                            )
+                            {
+                                rel material:binding:physics = </World/Kitchen/Dishwasher054_01/Dishwasher054_Container001/UpperRackPullHandle/OriginalContactMaterial>
+                                float physxCollision:contactOffset = 0.0015
+                                float physxCollision:restOffset = 0
+                            }
+
+                            over "StorageFurniture135_Handle001_Collider3_m" (
+                                prepend apiSchemas = ["MaterialBindingAPI", "PhysxCollisionAPI"]
+                            )
+                            {
+                                rel material:binding:physics = </World/Kitchen/Dishwasher054_01/Dishwasher054_Container001/UpperRackPullHandle/OriginalContactMaterial>
+                                float physxCollision:contactOffset = 0.0015
+                                float physxCollision:restOffset = 0
+                            }
+
+                            over "StorageFurniture135_Handle001_Collider4_m" (
+                                prepend apiSchemas = ["MaterialBindingAPI", "PhysxCollisionAPI"]
+                            )
+                            {
+                                rel material:binding:physics = </World/Kitchen/Dishwasher054_01/Dishwasher054_Container001/UpperRackPullHandle/OriginalContactMaterial>
+                                float physxCollision:contactOffset = 0.0015
+                                float physxCollision:restOffset = 0
+                            }
+
+                            over "StorageFurniture135_Handle001_Collider5_m" (
+                                prepend apiSchemas = ["MaterialBindingAPI", "PhysxCollisionAPI"]
+                            )
+                            {
+                                rel material:binding:physics = </World/Kitchen/Dishwasher054_01/Dishwasher054_Container001/UpperRackPullHandle/OriginalContactMaterial>
+                                float physxCollision:contactOffset = 0.0015
+                                float physxCollision:restOffset = 0
+                            }
+                        }
+                    }
+
+                    def Material "OriginalSilver" (
+                        prepend references = @./vendor/fasim/articulation/drawer/StorageFurniture135/StorageFurniture135.usd@</root/Looks/material_StorageFurniture135_Handle001_material>
+                    )
+                    {
+                    }
+
+                    def Material "OriginalContactMaterial" (
+                        prepend references = @./vendor/fasim/articulation/drawer/StorageFurniture135/StorageFurniture135.usd@</root/Physics/PhysicsMaterial>
+                    )
+                    {
+                    }
+
+                    def Capsule "LeftMount" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.04554667935206693
+                        rel material:binding = </World/Kitchen/Dishwasher054_01/Looks/M_Chrome>
+                        float physxCollision:contactOffset = 0.0015
+                        float physxCollision:restOffset = 0
+                        color3f[] primvars:displayColor = [(0.55, 0.57, 0.59)]
+                        double radius = 0.004
+                        quatd xformOp:orient = (0.9887022142210559, -0.1498930671991916, 0, 0)
+                        double3 xformOp:translate = (-0.092, 0.00675, 0.02175)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                    }
+
+                    def Capsule "RightMount" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        uniform token axis = "Z"
+                        double height = 0.04554667935206693
+                        rel material:binding = </World/Kitchen/Dishwasher054_01/Looks/M_Chrome>
+                        float physxCollision:contactOffset = 0.0015
+                        float physxCollision:restOffset = 0
+                        color3f[] primvars:displayColor = [(0.55, 0.57, 0.59)]
+                        double radius = 0.004
+                        quatd xformOp:orient = (0.9887022142210559, -0.1498930671991916, 0, 0)
+                        double3 xformOp:translate = (0.092, 0.00675, 0.02175)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                    }
+                }
+            }
+        }
+    }
+}
+

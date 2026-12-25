@@ -1,0 +1,45 @@
+#usda 1.0
+(
+    doc = "Plate task upper-rack handle tilted toward the operator about its two original welds."
+)
+
+over "World"
+{
+    over "Kitchen"
+    {
+        over "Dishwasher054_01"
+        {
+            over "Dishwasher054_Container001"
+            {
+                over "UpperRackPullHandle"
+                {
+                    float xformOp:rotateX:tiltAtWeld = 8.5
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale", "xformOp:rotateX:tiltAtWeld"]
+
+                    over "OriginalPull"
+                    {
+                        over "Collisions" (
+                            active = false
+                        )
+                        {
+                        }
+
+                        over "Visuals"
+                        {
+                            over "StorageFurniture135_StorageFurniture135_Handle001" (
+                                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI", "PhysxCollisionAPI"]
+                            )
+                            {
+                                uniform token physics:approximation = "sdf"
+                                float physxCollision:contactOffset = 0.0015
+                                float physxCollision:restOffset = 0
+                                int physxSDFMeshCollision:sdfResolution = 512
+                                rel material:binding:physics = </World/Kitchen/Dishwasher054_01/Dishwasher054_Container001/UpperRackPullHandle/OriginalContactMaterial>
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

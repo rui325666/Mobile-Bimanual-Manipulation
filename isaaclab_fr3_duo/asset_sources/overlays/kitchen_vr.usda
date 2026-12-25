@@ -1,0 +1,123 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    doc = "Dishwasher kitchen for Isaac Lab and Isaac Sim 5.1. Live camera products are created by the active viewport and capture session."
+    metersPerUnit = 1
+    timeCodesPerSecond = 60
+    framesPerSecond = 60
+    upAxis = "Z"
+    subLayers = [
+        @./kitchen_dishwasher_rigid_scale.usda@,
+        @./kitchen_upper_rack_handle.usda@,
+        @./KitchenRoom_apple_drawer_demo.usda@
+    ]
+    customLayerData = {
+        dictionary cameraSettings = {
+            dictionary Perspective = {
+                double3 position = (-2.2, -3.4, 2.5)
+                double3 target = (0.1, -0.1, 1.0)
+            }
+            string boundCamera = "/OmniverseKit_Persp"
+        }
+        string scene_profile = "kitchen"
+        double tacex_legacy_ik_target_z_shift = -0.15
+    }
+)
+
+# Reference the robot component alone to omit saved camera windows and past recording sessions.
+def Xform "mobile_fr3_duo_v0_2" (
+    prepend references = @./KitchenRoom_apple_drawer_robot_demo.usda@</mobile_fr3_duo_v0_2>
+)
+{
+    # Face +X, centred on the door. Set back 0.3756 m from the previous manual park.
+    double3 xformOp:translate = (0.5744, 0.575381, 0)
+    quatd xformOp:orient = (1, 0, 0, 0)
+
+    over "zedmini"
+    {
+        over "zed_mini_camera_link"
+        {
+            over "zed_mini_left_camera_frame"
+            {
+                # The virtual optical centre is 10 cm forward and 8 cm above the
+                # original one so the shoulders clear the view of the open door.
+                over "head_Camera"
+                {
+                    double3 xformOp:translate = (0.04375182, -0.01020055, 0.12598301)
+                    quatd xformOp:orient = (-0.54143819, -0.45480181, 0.45480181, 0.54143819)
+                    float focalLength = 9.43
+                    float horizontalAperture = 37.253333
+                    float verticalAperture = 20.955
+                }
+
+                # The square recording is the centre crop of the 16:9 head view.
+                def Camera "head_Camera_square" (
+                    prepend references = </mobile_fr3_duo_v0_2/zedmini/zed_mini_camera_link/zed_mini_left_camera_frame/head_Camera>
+                )
+                {
+                    float horizontalAperture = 20.955
+                }
+            }
+        }
+    }
+
+    over "joints"
+    {
+        over "franka_spine_vertical_joint"
+        {
+            float state:linear:physics:position = 0.08
+            float drive:linear:physics:targetPosition = 0.08
+        }
+    }
+}
+
+over "physicsScene" (
+    prepend references = @./KitchenRoom_apple_drawer_robot_demo.usda@</physicsScene>
+)
+{
+}
+
+over "World"
+{
+    over "Kitchen"
+    {
+        # The door hinge sweeps into the built-in cabinet toe kick at 35 degrees.
+        # Keep contacts with the grippers, racks and dishes throughout its travel.
+        over "Dishwasher054_01"
+        {
+            over "Dishwasher054_Door001"
+            {
+                over "Dishwasher054_Door001" (
+                    prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+                )
+                {
+                    prepend rel physics:filteredPairs = </World/Kitchen/Kitchen_Cabinet002/Kitchen_Cabinet002/Collisions/Kitchen_Cabinet002_C023_Shape>
+                }
+            }
+        }
+
+        over "Refrigerator001"
+        {
+            # The closed refrigerator has three interior lights driven by an every-frame graph.
+            over "ActionGraph" (active = false)
+            {
+            }
+
+            over "Lights"
+            {
+                over "RectLight"
+                {
+                    float inputs:intensity = 0
+                }
+                over "RectLight_01"
+                {
+                    float inputs:intensity = 0
+                }
+                over "RectLight_02"
+                {
+                    float inputs:intensity = 0
+                }
+            }
+        }
+    }
+}

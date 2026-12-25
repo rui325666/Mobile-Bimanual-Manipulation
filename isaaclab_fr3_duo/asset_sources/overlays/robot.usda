@@ -1,0 +1,226 @@
+#usda 1.0
+(
+    defaultPrim = "mobile_fr3_duo_v0_2"
+    metersPerUnit = 1
+    subLayers = [
+        @./vendor/workshop/DEMO/Robotiq_2f_85_with_d405_mobile_fr3_duo_v0_2.usd@
+    ]
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+over "mobile_fr3_duo_v0_2"
+{
+    over "left_Robotiq_2F_85"
+    {
+        over "left__Robotiq_2F_85"
+        {
+            over "left_inner_finger"
+            {
+                def PhysicsFixedJoint "gsmini_case_joint"
+                {
+                    rel physics:body0 = </mobile_fr3_duo_v0_2/left_Robotiq_2F_85/left__Robotiq_2F_85/gelsight_mini_case_left_leftfinger>
+                    rel physics:body1 = </mobile_fr3_duo_v0_2/left_Robotiq_2F_85/left__Robotiq_2F_85/left_inner_finger>
+                    point3f physics:localPos0 = (2.220446e-16, 0.13499999, 0.045000006)
+                    point3f physics:localPos1 = (0, 0, 0)
+                    quatf physics:localRot0 = (0.70710677, 0.7071068, 5.3235947e-16, -1.6412372e-15)
+                    quatf physics:localRot1 = (1, 0, 0, 0)
+                }
+            }
+
+            def Xform "gelsight_mini_gelpad_left_leftfinger" (
+                prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+                prepend references = @./vendor/tacex/Gelpad_low_res.usd@</Gelpad>
+            )
+            {
+                quatf xformOp:orient = (-0.7071067, 0.7071068, 4.15653e-8, -2.5329483e-8)
+                double3 xformOp:translate = (-2.8482954883557454e-9, 0.02257964707725968, 0.14836627768547195)
+
+                over "mesh" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+                )
+                {
+                    uniform token orientation = "rightHanded"
+                    uniform token physics:approximation = "convexHull"
+                    bool physics:collisionEnabled = 1
+                }
+            }
+
+            def Xform "gelsight_mini_case_left_leftfinger" (
+                prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+                prepend references = @./vendor/tacex/Case.usd@</GelsightMiniCase>
+            )
+            {
+                quatf xformOp:orient = (-0.7071067, 0.7071068, 4.15653e-8, -2.5329483e-8)
+                double3 xformOp:translate = (-5.778111322740642e-10, -0.0014203529227397038, 0.1483662812852633)
+
+                def PhysicsFixedJoint "gsmini_gel_joint"
+                {
+                    rel physics:body0 = </mobile_fr3_duo_v0_2/left_Robotiq_2F_85/left__Robotiq_2F_85/gelsight_mini_gelpad_left_leftfinger>
+                    rel physics:body1 = </mobile_fr3_duo_v0_2/left_Robotiq_2F_85/left__Robotiq_2F_85/gelsight_mini_case_left_leftfinger>
+                    point3f physics:localPos0 = (2.220446e-16, 1.2677908e-9, -0.024)
+                    point3f physics:localPos1 = (0, 0, 0)
+                    quatf physics:localRot0 = (1, 0, 0, 0)
+                    quatf physics:localRot1 = (1, 0, 0, 0)
+                }
+            }
+
+            over "right_inner_finger"
+            {
+                def PhysicsFixedJoint "gsmini_case_joint"
+                {
+                    rel physics:body0 = </mobile_fr3_duo_v0_2/left_Robotiq_2F_85/left__Robotiq_2F_85/gelsight_mini_case_left_rightfinger>
+                    rel physics:body1 = </mobile_fr3_duo_v0_2/left_Robotiq_2F_85/left__Robotiq_2F_85/right_inner_finger>
+                    point3f physics:localPos0 = (-2.220446e-16, -0.135, 0.044999994)
+                    point3f physics:localPos1 = (0, 0, 0)
+                    quatf physics:localRot0 = (0.70710677, -0.70710677, 1.0257733e-15, 8.06819e-16)
+                    quatf physics:localRot1 = (1, 0, 0, 0)
+                }
+            }
+
+            def Xform "gelsight_mini_gelpad_left_rightfinger" (
+                prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+                prepend references = @./vendor/tacex/Gelpad_low_res.usd@</Gelpad>
+            )
+            {
+                quatf xformOp:orient = (0.7071069, 0.70710665, 4.2205688e-8, -1.1614837e-9)
+                double3 xformOp:translate = (1.7328110724079693e-8, -0.022579594350255527, 0.14836628998795054)
+
+                over "mesh" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+                )
+                {
+                    uniform token orientation = "rightHanded"
+                    uniform token physics:approximation = "convexHull"
+                    bool physics:collisionEnabled = 1
+                }
+            }
+
+            def Xform "gelsight_mini_case_left_rightfinger" (
+                prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+                prepend references = @./vendor/tacex/Case.usd@</GelsightMiniCase>
+            )
+            {
+                quatf xformOp:orient = (0.7071069, 0.70710665, 4.2205688e-8, -1.1614836e-9)
+                double3 xformOp:translate = (1.593502430008442e-8, 0.0014204056497432727, 0.14836628481956993)
+
+                def PhysicsFixedJoint "gsmini_gel_joint"
+                {
+                    rel physics:body0 = </mobile_fr3_duo_v0_2/left_Robotiq_2F_85/left__Robotiq_2F_85/gelsight_mini_gelpad_left_rightfinger>
+                    rel physics:body1 = </mobile_fr3_duo_v0_2/left_Robotiq_2F_85/left__Robotiq_2F_85/gelsight_mini_case_left_rightfinger>
+                    point3f physics:localPos0 = (2.220446e-16, 2.1023296e-9, -0.024)
+                    point3f physics:localPos1 = (0, 0, 0)
+                    quatf physics:localRot0 = (1, 0, 0, 0)
+                    quatf physics:localRot1 = (1, 0, 0, 0)
+                }
+            }
+        }
+    }
+
+    over "right_Robotiq_2F_85"
+    {
+        over "right_Robotiq_2F_85"
+        {
+            over "left_inner_finger"
+            {
+                def PhysicsFixedJoint "gsmini_case_joint"
+                {
+                    rel physics:body0 = </mobile_fr3_duo_v0_2/right_Robotiq_2F_85/right_Robotiq_2F_85/gelsight_mini_case_right_leftfinger>
+                    rel physics:body1 = </mobile_fr3_duo_v0_2/right_Robotiq_2F_85/right_Robotiq_2F_85/left_inner_finger>
+                    point3f physics:localPos0 = (-1.110223e-16, 0.135, 0.045)
+                    point3f physics:localPos1 = (0, 0, 0)
+                    quatf physics:localRot0 = (0.70710677, 0.70710677, 7.3598084e-17, -9.813078e-18)
+                    quatf physics:localRot1 = (1, 0, 0, 0)
+                }
+            }
+
+            def Xform "gelsight_mini_gelpad_right_leftfinger" (
+                prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+                prepend references = @./vendor/tacex/Gelpad_low_res.usd@</Gelpad>
+            )
+            {
+                quatf xformOp:orient = (-0.7071067, 0.7071068, 4.15653e-8, -2.5329483e-8)
+                double3 xformOp:translate = (-2.8482954883557454e-9, 0.02257964707726015, 0.14836627768547195)
+
+                over "mesh" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+                )
+                {
+                    uniform token orientation = "rightHanded"
+                    uniform token physics:approximation = "convexHull"
+                    bool physics:collisionEnabled = 1
+                }
+            }
+
+            def Xform "gelsight_mini_case_right_leftfinger" (
+                prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+                prepend references = @./vendor/tacex/Case.usd@</GelsightMiniCase>
+            )
+            {
+                quatf xformOp:orient = (-0.7071067, 0.7071068, 4.15653e-8, -2.5329483e-8)
+                double3 xformOp:translate = (-5.778112432963667e-10, -0.0014203529227394263, 0.14836628128526352)
+
+                def PhysicsFixedJoint "gsmini_gel_joint"
+                {
+                    rel physics:body0 = </mobile_fr3_duo_v0_2/right_Robotiq_2F_85/right_Robotiq_2F_85/gelsight_mini_gelpad_right_leftfinger>
+                    rel physics:body1 = </mobile_fr3_duo_v0_2/right_Robotiq_2F_85/right_Robotiq_2F_85/gelsight_mini_case_right_leftfinger>
+                    point3f physics:localPos0 = (0, 0, -0.024)
+                    point3f physics:localPos1 = (0, 0, 0)
+                    quatf physics:localRot0 = (1, 0, 0, 0)
+                    quatf physics:localRot1 = (1, 0, 0, 0)
+                }
+            }
+
+            over "right_inner_finger"
+            {
+                def PhysicsFixedJoint "gsmini_case_joint"
+                {
+                    rel physics:body0 = </mobile_fr3_duo_v0_2/right_Robotiq_2F_85/right_Robotiq_2F_85/gelsight_mini_case_right_rightfinger>
+                    rel physics:body1 = </mobile_fr3_duo_v0_2/right_Robotiq_2F_85/right_Robotiq_2F_85/right_inner_finger>
+                    point3f physics:localPos0 = (-1.110223e-16, -0.135, 0.045)
+                    point3f physics:localPos1 = (0, 0, 0)
+                    quatf physics:localRot0 = (0.70710677, -0.70710677, -9.19976e-19, 1.9319496e-17)
+                    quatf physics:localRot1 = (1, 0, 0, 0)
+                }
+            }
+
+            def Xform "gelsight_mini_gelpad_right_rightfinger" (
+                prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+                prepend references = @./vendor/tacex/Gelpad_low_res.usd@</Gelpad>
+            )
+            {
+                quatf xformOp:orient = (0.7071069, 0.7071067, 4.220569e-8, -1.1614837e-9)
+                double3 xformOp:translate = (1.7328110724079693e-8, -0.022579594350256027, 0.1483662899879512)
+
+                over "mesh" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+                )
+                {
+                    uniform token orientation = "rightHanded"
+                    uniform token physics:approximation = "convexHull"
+                    bool physics:collisionEnabled = 1
+                }
+            }
+
+            def Xform "gelsight_mini_case_right_rightfinger" (
+                prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+                prepend references = @./vendor/tacex/Case.usd@</GelsightMiniCase>
+            )
+            {
+                quatf xformOp:orient = (0.7071069, 0.7071067, 4.220569e-8, -1.1614837e-9)
+                double3 xformOp:translate = (1.5935024078039817e-8, 0.001420405649743245, 0.14836628481957015)
+
+                def PhysicsFixedJoint "gsmini_gel_joint"
+                {
+                    rel physics:body0 = </mobile_fr3_duo_v0_2/right_Robotiq_2F_85/right_Robotiq_2F_85/gelsight_mini_gelpad_right_rightfinger>
+                    rel physics:body1 = </mobile_fr3_duo_v0_2/right_Robotiq_2F_85/right_Robotiq_2F_85/gelsight_mini_case_right_rightfinger>
+                    point3f physics:localPos0 = (0, 1.2677912e-9, -0.024)
+                    point3f physics:localPos1 = (0, 0, 0)
+                    quatf physics:localRot0 = (1, 0, 0, 0)
+                    quatf physics:localRot1 = (1, 0, 0, 0)
+                }
+            }
+        }
+    }
+}
+

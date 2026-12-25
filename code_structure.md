@@ -49,3 +49,16 @@ Thesis tables → replay/data/*.csv         Archived policy runs → replay/medi
 | `kitchen` | [洗碗机取盘](img/scenes/task-3.png) | [Rack](img/scenes/kitchen-touch.png) | [3,231 frames](replay/media/kitchen-sensors.mp4) | [kitchen.js](replay/data/kitchen.js) |
 
 The guide numbering, separate image directory and root file index follow the organization of [HumanoidArena](https://github.com/RL2-humanoid-VLA/HumanoidArena). The player runs independently.
+
+## Isaac Lab assets · 场景资产
+
+The [asset guide](docs/05_assets.md) covers a supplied local pack and rebuilding from matching originals. The showcase ZIP on the main branch contains recordings only.
+
+| Step | Source | Purpose · 用途 |
+| --- | --- | --- |
+| 1 | [Input map](isaaclab_fr3_duo/asset_sources/sources.example.json) · [File list](isaaclab_fr3_duo/asset_sources/vendor_manifest.json) | Match local sources by SHA-256 · 定位与校验本地原件 |
+| 2 | [Assembly](scripts/prepare_assets.py) · [Overlays](isaaclab_fr3_duo/asset_sources/overlays) | Rebuild relative references, register the four pads and prepare the gate contacts · 相对引用、指垫对齐、门的碰撞设置 |
+| 3 | [Dependency checks](scripts/check_assets.py) · [Physics checks](scripts/scene_contract.py) | Walk local USD and MDL dependencies, validate joint targets and task objects · 检查图层、材质、主从关节与任务物体 |
+| 4 | [Launcher](run.sh) · [Isaac Lab viewer](isaaclab_fr3_duo/view_stage.py) | Open the stage in Isaac Lab and step physics at 60 Hz · 打开场景并推进物理仿真 |
+
+The raw overlays are assembly inputs. Open the resulting root layers in the installed pack. 初次装配前，请勿直接打开 `asset_sources/overlays/` 中的草稿层。安装目录是 `isaaclab_fr3_duo/assets/`。

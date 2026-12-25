@@ -1,0 +1,1783 @@
+{
+  "arena/SubUSDs/materials/Aluminum_Anodized_Black.mdl": {
+    "sha256": "d622d5132059372dbeb1204f2bdac44abf3d9830be634f7e66d8c66df5b4d670",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/materials/Aluminum_Polished.mdl": {
+    "sha256": "248d9612d3fbc5182eef1696df8ae1005c8e4e149423e629d27e58e3c024ae3d",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/materials/Chain_Link_Fence.mdl": {
+    "sha256": "454a5265327da53d37e9b802ba220c6f6dfb011a798e8b92ed339a776c46857e",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/materials/Clear_Glass.mdl": {
+    "sha256": "5454a44463d100c648eeec2ae1c2e12ef9d16f0d4caebf675ff65e8427a6b40a",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/materials/Concrete_Polished.mdl": {
+    "sha256": "2d9cfbff9bb06ce58d3b4def32c3e3712211342080a671a71745553111623b10",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/materials/MI_Clock.mdl": {
+    "sha256": "530826bb3b78551d9ceed259f5568dfdf2a349c1e3414a7c5e58286c796ac92e",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/materials/MI_DoorA.mdl": {
+    "sha256": "912bf1535250ca5370f23846f0cf4be9c013b21f428b62eed71c5284b150ee33",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/materials/MI_PC_ON_02.mdl": {
+    "sha256": "fb894755a16695b42b1ae8d5c3aae7a8ae26caa2d6953160d7eaf4789f502385",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/materials/MI_Props.mdl": {
+    "sha256": "69297dc9cda06192fe6a11eb85f9139cadda38ac4bdb36f651e427e64e2bac52",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/materials/M_TrafficCone.mdl": {
+    "sha256": "703a4ee5efadce47c83d6af5c7e476e096e8395656f6fc4960554fc5662032a1",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/materials/OmniUe4Base.mdl": {
+    "sha256": "5ca22bdae198012f2fa285de0c1b6c7041c8c539c76671a19e471f021b99370d",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/materials/OmniUe4Base_1.mdl": {
+    "sha256": "5ca22bdae198012f2fa285de0c1b6c7041c8c539c76671a19e471f021b99370d",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/materials/OmniUe4Function.mdl": {
+    "sha256": "9217e09bfd17109af755e4a1910c8c6fa7fca3f859b9081ff28e75167795bd85",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/materials/OmniUe4Function_1.mdl": {
+    "sha256": "9217e09bfd17109af755e4a1910c8c6fa7fca3f859b9081ff28e75167795bd85",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/materials/Paint_Gloss.mdl": {
+    "sha256": "d5003a4eeb25d066726d0875d6c1602cb8014a0521d99306061ba5e0bd4fd91e",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/materials/Paint_Satin.mdl": {
+    "sha256": "1f6bb818963f03e051b39cb197c0048d758628867f4956513f176b51b2430248",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/materials/Plastic.mdl": {
+    "sha256": "eec05fc1f50a27f5fd3f05ec5464c3ca41537d3c476b4325275e234bb77f4429",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/materials/Plastic_Acrylic.mdl": {
+    "sha256": "7580631ef7e211f31c7fd67083943d20946689453e7a4f0eb5746a1d34abdf5b",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/materials/Plywood.mdl": {
+    "sha256": "1aa5a2f0b07e4836c61c05ea4af92a1c341217aa4884c642609f24fdbf1c6805",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/12.png": {
+    "sha256": "345a75cd7746e04e915ae3423407ad649e35576ea4d306483d36206442366ba7",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/14.png": {
+    "sha256": "f8e2498d1b976bfe793a254d816462354ecdd2c496e6e8633ad213ae2e77ce27",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/15.png": {
+    "sha256": "98ec7df300ba337905d045cfb9aa2b0ea40d308275672c776f120fcf5f3468af",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/16.png": {
+    "sha256": "b456f0c04b92f35f66d20a3521220bc389d986693b12fc26f1df3059a703c231",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/18.png": {
+    "sha256": "faa43224001b853cda58422df7a75d31924585e862aed3b0d3082525bd1dc981",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/19.png": {
+    "sha256": "fa54fccb250102d6df66cfe9b5304dc92576c02500fc34af7da2a68a21381a83",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Aluminum_Anodized_Black/Aluminum_Anodized_BaseColor.png": {
+    "sha256": "d1d042502d7d94bca13cee10c63ab5b3801fb0a46e26d79169e13f5b9c7b5a31",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Aluminum_Anodized_Black/Aluminum_Anodized_Normal.png": {
+    "sha256": "6dc1cb1b23a9abd766188a85ccbad1a2639d0a9a334f284e359c6c5d4438608e",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Aluminum_Anodized_Black/Aluminum_Anodized_ORM.png": {
+    "sha256": "768f2dbb4f702a9624b912b431efd1a6a8e0ff3e93744cf54f3866ef8f7986e9",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Aluminum_Polished/Aluminum_Polished_BaseColor.png": {
+    "sha256": "d1d042502d7d94bca13cee10c63ab5b3801fb0a46e26d79169e13f5b9c7b5a31",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Aluminum_Polished/Aluminum_Polished_Normal.png": {
+    "sha256": "8221595d4a575d1e95f059288ce11f1bd0bc7c107ad77bbe482ae7c717816c65",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Aluminum_Polished/Aluminum_Polished_ORM.png": {
+    "sha256": "27a1ffae09aca47be92ea6d9df39d365c58fb7e4d6a28ed3d14563a696b5dad4",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Chain_Link_Fence/Chain_Link_Fence_BaseColor.png": {
+    "sha256": "3c66d9bdaf8c7de0dd60721796841fb1697a5cf813c72610836f9beab9308453",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Chain_Link_Fence/Chain_Link_Fence_Normal.png": {
+    "sha256": "aaa8b43c5431d80e6e6900e0df3f6e8532dd518cd12587cae386b7df25be0aff",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Chain_Link_Fence/Chain_Link_Fence_ORM.png": {
+    "sha256": "7560df5292164c9d8cec02e55499def1bc24216218d8b40f186229d72db4ba37",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Chain_Link_Fence/Chain_Link_Fence_Opacity.png": {
+    "sha256": "cdcbb0dd9ccfd6de0ba080136e15a440920748ac6089d563472d132741a3efb7",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Concrete_Polished_BaseColor.png": {
+    "sha256": "a6a171a49c11a248453b7d86fbb44af6753a8a2fd7766ed71d1ae7d23a426e73",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Concrete_Polished_Normal.png": {
+    "sha256": "b2f673264ecd2332ad84e77f81888e8c7829fe45e37071adf1cf5691b26ecd9f",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Concrete_Polished_ORM.png": {
+    "sha256": "9320323d668687d69f7cd0a86bf19c08d34855e2964b48f3a1d84db570f0884c",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/FlatWhite.png": {
+    "sha256": "584ef7b779afd1d0ed2fc7ca3033e51157df31019376cd0b612352ac5a38b507",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/M_TrafficCone/T_TrafficCone_D.png": {
+    "sha256": "fa4d1df7d12975144ff0316ec9bc5ed17f354e4744e22d6c92caad0dbe3c895c",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/M_TrafficCone/T_TrafficCone_N.png": {
+    "sha256": "5a24681cea87641c6503d356f7f66e338260ecbd3d0dbc3724af1ab79aa6e5ba",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/M_TrafficCone/T_TrafficCone_ORM.png": {
+    "sha256": "0f77691e554c5592e9df11e593b0f03d479b19e6efb27cd972c0a02284302d03",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/M_TrafficCone/T_TrafficCone_Stripes.png": {
+    "sha256": "bfa42e8c9621153e0b1cb3fa885672e287258153f3cf66bbe7e4b98e957de478",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Paint_Gloss/Paint_Gloss_Finish_BaseColor.png": {
+    "sha256": "b7e943d2da8a763700341c1147020ba4501df4d205055e01264a5111acab1789",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Paint_Gloss/Paint_Gloss_Finish_N.png": {
+    "sha256": "c967c5323ba12a3d1d7224b1e9c305aa035332be8686096c60dffbc5f02e2370",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Paint_Gloss/Paint_Gloss_Finish_ORM.png": {
+    "sha256": "6bf79d681e3c65b6318ae23cf59471d5a2fe7e82ee4791c19bb81b26d9203bf5",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Paint_Satin_Finish_BaseColor.png": {
+    "sha256": "55aa783346d66cea115c505166694afe60a65782e4690de705bad848ce754b66",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Paint_Satin_Finish_N.png": {
+    "sha256": "4dd87470d9549a18c3b41201d08308df9bd41de0571b9b7317e74dac5c9d0c5d",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Paint_Satin_Finish_ORM.png": {
+    "sha256": "8aecdead5d61ab7ba222563e87c52c7710ce35fd25e1895eb6ef46ef3eaf65ed",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Plywood/Plywood_BaseColor.png": {
+    "sha256": "5d9e23d7205ad811389fb4e7e143f72e279e9f92670ac02a5646ba74600ade0c",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Plywood/Plywood_N.png": {
+    "sha256": "46f4b53061d71a7398853b1aed98fd7653594d0beab096dc1ac8191dda29c66b",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/Plywood/Plywood_ORM.png": {
+    "sha256": "8ebb20999afd9d0791b98008a71b6e52e558631239496f3e4e7ed052b34c1db8",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_Bookcase_ao_r_m.png": {
+    "sha256": "0a57ab8013df3041924d7ccbd58f0f443360c100fd377e1079b824a684e8657e",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_Bookcase_bc.png": {
+    "sha256": "03b58eae66065bdd2b7f3ef375d0e696c545cb3e4bcaf4b8151083b20a4b4bd4",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_Bookcase_n.png": {
+    "sha256": "1673b324535abb9570f3a5427d0bd3ddc3177ab23189eb035622d73ab280bbca",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_ChairOfficeA_ao_r_m.png": {
+    "sha256": "bbd57a68661b88d81c8aa0db9f796f0490682bee9c13e77bda91bdc08d1506ea",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_ChairOfficeA_bc.png": {
+    "sha256": "7c49ba2852a964a0f1a28aa3de322509ecc9e36abe46268d035b076104982255",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_ChairOfficeA_mask.png": {
+    "sha256": "5a8944b4a00405e0a37d427525a950cb559f688f4c934dea6f70edca924e017c",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_ChairOfficeA_n.png": {
+    "sha256": "f5281c50b2fc55dce8d3fbd6569013ee76bc7ef26b88bd37b9384b9a46f37834",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_PC1_ao_r_m_e.png": {
+    "sha256": "35f471f012379a24440e4ddb1b95b8d4108635a724e28b9461b10e6d7917da2f",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_PC1_bc.png": {
+    "sha256": "ea011d1b3b3c94d8224b972458e6c4511bdce4a2a6a9f5f8e0fa7f207f2a3646",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_PC1_n.png": {
+    "sha256": "38c276a2f9600b58c994b82e8da6cc933f10267732998214cf2f1c9bd457d9da",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_PC_02_e.png": {
+    "sha256": "63f6cc425e0bb102b4007cee0557c657f740f77db4514ddb9e915ca747329168",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_PC_ao_r_m.png": {
+    "sha256": "9329a630dc4d9d49f66a320717235b8c72f01f3ba099553e26ac17050d7e435e",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_PC_bc.png": {
+    "sha256": "e6d67c05cfa95aab77ab222ac391084364ffcd683cb8b38dd5f3be05ea1a9656",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_PC_n.png": {
+    "sha256": "821c254252508e9af5d5f9eee031baedb9791d620b84c7c3952005f22ac0a8be",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_PalletWooden_A_Albedo.png": {
+    "sha256": "04706baf560facd43370f87dc4f94ba37220eadc3d99398a797c03538ecb9568",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_PalletWooden_A_Normal.png": {
+    "sha256": "ff05208b2ba959d0c15fbf9955e2ababf35e89c14239e56e2ebeda750c827462",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_PalletWooden_A_ORM.png": {
+    "sha256": "d93ca2d2d847cb31844580466efa6f369794fb803bc3626a2268b300c63237d3",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_PanicDoor_ao_r_m_e.png": {
+    "sha256": "6f022df269f86f8e2461f8409c00e68319eebd114b26a3cbead7cf9a0b20ae5e",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_PanicDoor_bc.png": {
+    "sha256": "d7c3eb01f118976ed8eda24c34d44c7608297b6d52e1d6c0a322d14be9ca68ab",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_PanicDoor_mask.png": {
+    "sha256": "82c5c64b9574bb4044c50a5f17f26c4c0728c5d50ce87b8619c6ce9f68008a3d",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_PanicDoor_n.png": {
+    "sha256": "4c2f83ce7fc6bc4d8de41f7c92219f951913edeadb6a50280a422c7c65b57cea",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_Props_ao_r_m.png": {
+    "sha256": "2df8728d804e3990e554a7648456f042488267ac05d222c599c06016f5271a54",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_Props_bc.png": {
+    "sha256": "8ae67f9deba5b5b2000cb462a188d2dfd2ba8312cefff2d46ef7fb27b3f330cc",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_Props_n.png": {
+    "sha256": "a0e16cfdb80910640dbc8ddacabbe37095cb2798453df5cc282ecfd9d095f63e",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_RadioSet_ao_r_m.png": {
+    "sha256": "42126d1e005db2cde1b3605f4ab9621d7ac421e95edbfcea65d68cf7e533baf5",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_RadioSet_bc.png": {
+    "sha256": "9d170d589e0c64aa9441659dc4cb7e5c52b9b846a07b28ff374e53b02a826cc2",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_RadioSet_e.png": {
+    "sha256": "758ad0b0260a79d8921695ae0e44df41b6969569b103a14094899d6a7552743a",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_RadioSet_n.png": {
+    "sha256": "defe77528669e41b58c4439ea3f2995946dfe5d17d5c989596bd23337975671a",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_ReceptionTable_ao_r_m.png": {
+    "sha256": "904fcc482d684466fa0bb7981b02cca3c078163e8cea5745148d85f8ebf322a9",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_ReceptionTable_bc.png": {
+    "sha256": "808f3e9994faa844d5237a8f724242c9ff7375017514167b421b1cf9237130ce",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/T_ReceptionTable_n.png": {
+    "sha256": "ec4db7f0b57cc81706f6c63fe4aee449f5bced28a4c8372340be7ffae25387ec",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/board.png": {
+    "sha256": "6589e82145f948398a2c256bc24521444eb7f3f840c5a56f9c7777b2c8fb8e98",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/fof_map_shelf_cart_a_base_d.png": {
+    "sha256": "44ff4516167b7c9600bc0575bd58954807a5e6fff23bcdff91e2d25ab793b003",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/fof_map_shelf_cart_a_base_n.png": {
+    "sha256": "0c9e52dba69b9e0b6e996a64f9bbafc3a425659aceab5781b4d6e4988d290c86",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/fof_map_shelf_cart_a_base_roughness.png": {
+    "sha256": "dc109b41d8b7eee53393d8b892fd1c56ced128c68bf174fbc9a8bb237b730ec5",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/macbeth.png": {
+    "sha256": "3b55f5c9f9558626645db9096b68568b98a8dc5a1e6ae9b2a5ba1058f058c4be",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/SubUSDs/textures/tape_striping.jpg": {
+    "sha256": "3bc9044b2cacd855ba18f05812248430005a41d2f26facb2f3b537612d4638dd",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/small_warehouse_box/SubUSDs/textures/tape_striping.jpg": {
+    "sha256": "3bc9044b2cacd855ba18f05812248430005a41d2f26facb2f3b537612d4638dd",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/HeavyDutySteelShelving_A06_PR_NVD_01/materials/Metal_Painted_White_Rough_A.mdl": {
+    "sha256": "fd541e563d54e2d2902d8b853a7bc99812acdcdc56ef035d856987213718590c",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/HeavyDutySteelShelving_A06_PR_NVD_01/materials/textures/Metal_Painted_White_Rough_A/T_Metal_Painted_White_Rough_A_Albedo.png": {
+    "sha256": "d41ec0a5601c7cbdec4ac8e10659805c842a8d55d6ddd32e9eb8abf447f97bc8",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/HeavyDutySteelShelving_A06_PR_NVD_01/materials/textures/Metal_Painted_White_Rough_A/T_Metal_Painted_White_Rough_A_Normal.png": {
+    "sha256": "39f8a592ba3cacc42c4c872d429cb41a19c51710274c60a5aa32f60391da8877",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/HeavyDutySteelShelving_A06_PR_NVD_01/materials/textures/Metal_Painted_White_Rough_A/T_Metal_Painted_White_Rough_A_ORM.png": {
+    "sha256": "9b3fad5d3514ae5e16ecf0feb45338eda0bdb897e1ab70d90b36ce04b2cb428a",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/HeavyDutySteelShelving_A06_PR_NVD_01/materials/textures/T_Metal_Painted_A01_Albedo.png": {
+    "sha256": "559db4ad79a0e3c8bc28520896ed2737bd29c3db3454793bd2d1db65c2a06e80",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/HeavyDutySteelShelving_A06_PR_NVD_01/materials/textures/T_Metal_Painted_A01_Normal.png": {
+    "sha256": "8c440e43101317309f13e5c47358367d23131bb9345598170899272129b44b6d",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/HeavyDutySteelShelving_A06_PR_NVD_01/materials/textures/T_Metal_Painted_A01_ORM.png": {
+    "sha256": "5037bf813b9306889e2b5138c7f18cf4dc5f51ef6cb34495e65a4bc20767ebb5",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/HeavyDutySteelShelving_A06_PR_NVD_01/materials/textures/T_Metal_Painted_A01_Rough.png": {
+    "sha256": "1d53ee9566e0b65520b265a9034a7dd084b9fd51eeb34215b419c491c6081774",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/HeavyDutySteelShelving_A06_PR_NVD_01_physics.usd": {
+    "sha256": "01e94f99f327ba8bd9fcf5022adffc7e8d8f521553e2e2cbd099c95002353516",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/vendor_props/Cardbox_A1/Cardbox_A1.usd": {
+    "sha256": "d9212a0042c77276a4d22591c009c31382eec282eb98dada94c1adee399751c4",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/vendor_props/Cardbox_A1/materials/textures/T_Cardbox_A1_Albedo_1.png": {
+    "sha256": "db4c149f567a693bb0f4d8d94be73988ea8f0ba6b6e15902295146685baf7250",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/vendor_props/Cardbox_A1/materials/textures/T_Cardbox_A1_Normal_1.png": {
+    "sha256": "ae67a1b7327bbf244d2141c4b376005b88b3029d8df8ac219610b39f9208e261",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/vendor_props/Cardbox_A1/materials/textures/T_Cardbox_A1_ORM_1.png": {
+    "sha256": "b44ba9bc781bc4755ef60335da869d3a17b2ed214ec8645c40de81c55da1a7f3",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/vendor_props/Cardbox_C3/Cardbox_C3.usd": {
+    "sha256": "7a60f0b7acdae58ed47a31a15e77dcfeb473cd54c5b9411b0ada6edacfbdd807",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/vendor_props/Cardbox_C3/materials/textures/T_Cardbox_C3_Albedo_1.png": {
+    "sha256": "d82e972025b889a611f515af736c4513a7c51788185244fbc753a72b70923a70",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/vendor_props/Cardbox_C3/materials/textures/T_Cardbox_C3_Normal_1.png": {
+    "sha256": "931d56617b3629c5787fbcfd34a04ce6ee7e8dd367b88a9dc14b1739e4948019",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/vendor_props/Cardbox_C3/materials/textures/T_Cardbox_C3_ORM_1.png": {
+    "sha256": "52efa07b1f523a1161c8ca5846fd45f02b159e2f5bd4c00f53cd30507234cce9",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/vendor_props/Cardbox_D1/Cardbox_D1.usd": {
+    "sha256": "0d1e08aa8c961109583b172e578b79f9c6dba64b4677f1fb9d3327be2a75878c",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/vendor_props/Cardbox_D1/materials/textures/T_Cardbox_D1_Albedo.png": {
+    "sha256": "8f21d70f20e83242a789d5fea804e32838c6948398323560420b212d9899a599",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/vendor_props/Cardbox_D1/materials/textures/T_Cardbox_D1_Normal.png": {
+    "sha256": "56b236f7e5360a23e876b0855a51146ffbf78c29b05e9f98c8e5b4b1214e6786",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_box/intreaction_obj/vendor_props/Cardbox_D1/materials/textures/T_Cardbox_D1_ORM.png": {
+    "sha256": "e1c59834fa2282c8acb1c425b7e1b32ef2c127b00cbc4f49d8c829f65fcfb751",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "arena/small_warehouse_digital_twin.usd": {
+    "sha256": "f720dffced4320a7cedb4e0145d679d68b57772ff072ae216c92d74711b9de6a",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/small_warehouse_opendoor/interaction_obj/door001/resource/img/019d019e2367392832885d9a48f814e8.png": {
+    "sha256": "7423e0ed3044baaf8b460fed1ffa3f949eaeae684acba02efb747d5944ce0764",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/small_warehouse_opendoor/interaction_obj/door001/resource/img/5e8ac1cbd95bc9b7d0e67eed50f23c9f.png": {
+    "sha256": "9df84d4e9050e5e20edd79f1c9c84bceeeba33d8169f95d0052a269fe8757936",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/small_warehouse_opendoor/interaction_obj/door001/resource/img/89c542305ed32321af1463f31af79c9d.png": {
+    "sha256": "b03e0f1e9af497f5a7f8541b414fd23dcd2ba7f38fb893939ae734abe75b3560",
+    "tasks": [
+      "door"
+    ]
+  },
+  "arena/small_warehouse_opendoor/interaction_obj/door001/resource/img/a0b99d3d3f39ca1650da4e15e83e8222.png": {
+    "sha256": "690d4b4f0fb9eb36ca0cc32cc8fba697d5bbee03541dbf5b8f8d6f35dc0c1c3a",
+    "tasks": [
+      "door"
+    ]
+  },
+  "fasim/articulation/drawer/StorageFurniture135/StorageFurniture135.usd": {
+    "sha256": "cdd95b68b798c8896e4a070db2d1c9abe33955f554309fef764b254a804a0727",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "fasim/articulation/drawer/StorageFurniture135/texture/T_StorageFurniture135_BC001.png": {
+    "sha256": "b4fd9a43f0ba7b46d245d9ff84a39e90b380e0acccd01324bb59fdbf2cc90b33",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "fasim/articulation/drawer/StorageFurniture135/texture/T_StorageFurniture135_ORM001.png": {
+    "sha256": "e90396481c841a1e1b603fbb7a518dbce6776ed8d51d20762a694fdf2b0e319f",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "fasim/background/Grid/Materials/Textures/radialFalloffGrid_v02.png": {
+    "sha256": "3f80853044c13f7ba50b5ed2b39c7478c9fd0ac1a5ffa55f37b5e081a98ea511",
+    "tasks": [
+      "robot",
+      "door",
+      "warehouse",
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "fasim/background/Grid/Materials/Textures/radialGrid_clrmap_50.png": {
+    "sha256": "645616e25dd4a51ca7d888ae6f23ca644655aecfa942af9baa530af33ef9c3db",
+    "tasks": [
+      "robot",
+      "door",
+      "warehouse",
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "fasim/background/Grid/gridroom_curved.usd": {
+    "sha256": "3d61062d724f4c7fffebe9fc5ce0c97bc59f13025431fd2556d5e0491d1c82c2",
+    "tasks": [
+      "robot",
+      "door",
+      "warehouse",
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "fasim/moveable/fruits/apple.usd": {
+    "sha256": "3eacd1a49735c4c25c9d8ee0eabb37d76e573581c976057eec850f8476c39e2f",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "fasim/static/box/LogisticBox_01.usdc": {
+    "sha256": "84630b599e73d90ce247b764ea0abc483df819a4420410f62f6124736bfbc1b0",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "gate/valid_gate.usd": {
+    "map": {
+      "019d019e2367392832885d9a48f814e8.png": "arena/small_warehouse_opendoor/interaction_obj/door001/resource/img/019d019e2367392832885d9a48f814e8.png",
+      "5e8ac1cbd95bc9b7d0e67eed50f23c9f.png": "arena/small_warehouse_opendoor/interaction_obj/door001/resource/img/5e8ac1cbd95bc9b7d0e67eed50f23c9f.png",
+      "89c542305ed32321af1463f31af79c9d.png": "arena/small_warehouse_opendoor/interaction_obj/door001/resource/img/89c542305ed32321af1463f31af79c9d.png",
+      "a0b99d3d3f39ca1650da4e15e83e8222.png": "arena/small_warehouse_opendoor/interaction_obj/door001/resource/img/a0b99d3d3f39ca1650da4e15e83e8222.png"
+    },
+    "sha256": "db9339dafbf15dada8bc0d70b804d4ce3d1437ada5ae01340d2c79a2d8a9f306",
+    "tasks": [
+      "door"
+    ]
+  },
+  "kitchen/Dishwasher054/Dishwasher054.usd": {
+    "sha256": "ea4d914d14c1397300b7ccb6e931c7e742cb45ae00c1b58132db69cf251a31ed",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Dishwasher054/textures/T_Dishwasher054_BC001.png": {
+    "sha256": "72ac714b3fda8ec53badfb8f22b3de772beaf816380b8ed015c0c0695b2b73f9",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Door012/Door012.usd": {
+    "sha256": "90998e1824677d2db3b8231abd99547036f91e2cb62822a3ef18b57e2cac9fe4",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/KitchenRoom.usd": {
+    "sha256": "c4608b17a9771c4ac2614a245ba950be49bad92641a60b8374dca3aade0d69f8",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Kitchen_Cabinet001/Kitchen_Cabinet001.usd": {
+    "sha256": "d56d7b62682d19e591058c350ab5bed93dd3634994c20f3e6b5368d4655b58f6",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Kitchen_Cabinet001/texture/Kitchen_Cabinet001_BC001.jpg": {
+    "sha256": "011ff0109b2db67b1a93a1a9908f48a6fff8008aac08e631c4006c0e1c8e9ecf",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Kitchen_Cabinet001/texture/Kitchen_Cabinet001_R001.jpg": {
+    "sha256": "73f967ad10cb7bb28abd5b1bedcaa80d1136a70344d5c4d438df4e0671ffaccd",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Kitchen_Cabinet002/Kitchen_Cabinet002.usd": {
+    "sha256": "7f4b736e6392cff56afa357b3ecfffc230c98bc496c49e7b80b5e61312f00ace",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Kitchen_InsularShelf/Kitchen_InsularShelf.usd": {
+    "sha256": "343073572964cd097351c8746765c108e5af41ac9e0fa758f2394dce10d70ce3",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Kitchen_InsularShelf/texture/Kitchen_InsularShelf_BC001.jpg": {
+    "sha256": "a4052bbd23b52d2344b15340f00b8f5c8cbcc181e7f21f7a80f936738e5a022d",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Kitchen_InsularShelf/texture/Kitchen_InsularShelf_R001.jpg": {
+    "sha256": "22c23c729d09fc43f1509d384564a9316bf0ed9c680d1f6749bef19b193620b4",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Kitchen_InsularShelf/texture/tfhofbfc_4K_Albedo.jpg": {
+    "sha256": "2128f31bdbafd3ae7ee8b44af1ae43fc8cb5201097a00adf0f5381357f6bb54d",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Kitchen_InsularShelf/texture/tfhofbfc_4K_Normal.jpg": {
+    "sha256": "c489572dc591c05fc396465c41cc8dc41eaefbe5a0e7afee210f107204a0a65d",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Kitchen_InsularShelf/texture/tfhofbfc_4K_Roughness.jpg": {
+    "sha256": "6fc42075481d05046c2a011830d294a2761016afb6303d11e7ddcb9d6477a9cc",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Kitchen_InsularShelf/texture/tfjbderc_4K_Albedo.jpg": {
+    "sha256": "4c5c35fe2a26305c101a0baf66786d05ba599d1c23230d8ce5c364ea541f8e0e",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Kitchen_InsularShelf/texture/tfjbderc_4K_Albedo_lv.jpg": {
+    "sha256": "a9b9d6333a1b8afa45674d58c9a14af1533bd51e71ebc36fbbd03cf3b4cb9f11",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Kitchen_InsularShelf/texture/tfjbderc_4K_Normal.jpg": {
+    "sha256": "8635be1638792304491bbe43c8e4f064e118c09621eef0c03de10e7342f92d54",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Kitchen_InsularShelf/texture/tfjbderc_4K_Roughness.jpg": {
+    "sha256": "d55fcae6b82e76e6d1e96a7ea6876cebb33ce96e70edb27b641fba3e3fca5fed",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Kitchen_Other/Kitchen_Disk001.usd": {
+    "sha256": "822e16fe883f869398c75bde326ba06485c428d113c7891553a00ba32d6d6915",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Kitchen_Other/Kitchen_RiceBowl.usd": {
+    "sha256": "4c7addacd9fe284583a1c9c689e2b69d7464c62dcb4a06ae9e18cfd3e2e41993",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Kitchen_TopCabinet/Kitchen_TopCabinet.usd": {
+    "sha256": "d521bf4addf725d1dfdb6a2219f05c4d6ddddf2ca562782adb2b7453d92b985f",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Microwave017/Microwave017.usd": {
+    "sha256": "a6645c97c6d8d30f91d4e8bd627059e1bbeeb1f170ccd22da8ad37d6ca10b3b0",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Microwave017/Tex/T_Microwave170001.jpg": {
+    "sha256": "28daf8f2aeae081b0c7ed91c627bfbf36efe5d65647ca2ad97777a3b811adf09",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Microwave017/Tex/T_Microwave170002.jpg": {
+    "sha256": "bab71b7a63c28e530d35de1d97fe4de0f000a912edf61b55095975dc1ad07b88",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Pot057/Pot057.usd": {
+    "sha256": "4d36ce9bde33830f2df13632dffcdd56eded1188edfcf3c7229f1f9e846a753f",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Pot057/textures/T_Pot057_BC001.png": {
+    "sha256": "c2f46626129f3cc62a75f804f34bfc3c88f2b2dd3b248df21c46a3f54ce4d118",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/RangeHood015/RangeHood015.usd": {
+    "sha256": "acf43be175ab4d1c4e660807edecddc6da23bc8d4cd290590fe562919995b9d4",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/RangeHood015/textures/T_RangeHood015_BC001.png": {
+    "sha256": "d798ca1f393c795d43476dc41b60e64442803d69a2007b09a0975da6d0fb895e",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/Refrigerator001.usd": {
+    "sha256": "421d229ce4dc6837773855461c376ff1bef891d780ec2c7dc86098a7c769f64b",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0000.jpg": {
+    "sha256": "a69ae2a0448f5c3f9c83d433357dca95e228c47a118e625d310d22ab187c1726",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0002.jpg": {
+    "sha256": "5f57665ce5af8b6d9a6b0b34d8b55af751237667e70caf94f3ba0b826b5e308e",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0003.jpg": {
+    "sha256": "40555f5142443f7063ced3396767bdaa0b4924765e5770e26a1d07ee4c8ba1e5",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0004.jpg": {
+    "sha256": "2d287b80f5040e313dbe79015128a2fa95124d61ebb8b9bae0fc7826d709efac",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0006.jpg": {
+    "sha256": "a0bd5c6f32a14da9ef77fd6e163f1ef7cdce0192bd6be3e243396fab67915570",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0008.jpg": {
+    "sha256": "4ac393db01cea15a1eb62699625a147ee680a037f11d51fe0c9babf5e7bd572b",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0009.jpg": {
+    "sha256": "2c4a5c908ee4b20cab1ef177eff5520c906de1280671ecf94d350cfeb2cab376",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0011.jpg": {
+    "sha256": "fa9cade799e5f394e213b9eac56906c42e83dc60dfa18cb57a64b89f2238edec",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0013.jpg": {
+    "sha256": "bfc827fc2308a49e0d4bf0e04c59b4cd75e7beb7f783728e6dbef5a1046039bb",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0014.jpg": {
+    "sha256": "c5c20e641a39ba33b2983518121134205cd5cc53edd14c93bd1182aaf269c3ff",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0016.jpg": {
+    "sha256": "8ce2b00ba08bc1892a10f81f413fbe3feaeb4f69fbd548f55ab5ecab5444e20e",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0019.jpg": {
+    "sha256": "dc6266a465cd5fc082295fc1fe3e7ddf7d0b22d07bcfd1bdf729dcde618765d3",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0020.jpg": {
+    "sha256": "7fc1b727866b0ae2adf5617e910bb9764a141a84121e5c2b41801c5ab0e241c5",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0022.jpg": {
+    "sha256": "548378c5bfb91a0b3552b74e24135751282d422d30703eded43b4f372c8b9a68",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0024.jpg": {
+    "sha256": "e312ede85cbef5df0786ec0fda3c5a34979d9ad8ad2cbf6ad4023e4ef04b853a",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0025.jpg": {
+    "sha256": "b0415c13c7218190ad38e16c23990d90b21c2f5cbbaa3f0520c706cabe4a7836",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0027.jpg": {
+    "sha256": "0ffa13b1bcf0552816bb4fa29f6a71335290eb6e9d38d5a39a3cdc425577382e",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0029.jpg": {
+    "sha256": "b604e54c196fe5b22273f45808f45ee824fc5dd0bf4674d6e505f024f72b6fb7",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0030.jpg": {
+    "sha256": "d6bb68e34a7d996ed93ca65fbf59fcaf902d99a4ca2b56312fdbe122570d8d54",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0032.jpg": {
+    "sha256": "9dafe1a82a15744f0526d226f87c2322f1a997c2c20f875df9fe2922a8a9ce26",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Refrigerator001/texture/T_Refrigerator1_0034.jpg": {
+    "sha256": "009ba5f54f24e3f8817482844d17adc42a1cb9de906eed6a705d7f26124e226b",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Sink054/Sink054.usd": {
+    "map": {
+      "../omniverse-content-production.s3.us-west-2.amazonaws.com/Assets/Extensions/Samples/Paint/cube.usd": "kitchen/local/Paint/cube.usd"
+    },
+    "sha256": "4dd71001ea65ed14d1622f756d1c86b5433b6cadcc972f3981d4a8920dfded68",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Sink054/texutre/T_Sink054_BC001.png": {
+    "sha256": "aca8b3e2d672ce53124cc79611b6657dfac943b83708b21060381ea22e2a4dc5",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Stovetop012/Stovetop012.usd": {
+    "sha256": "2eaea2bc322e428d72043887519cbb124f64c4b7983fcb39b3b03494d058e0b4",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/Stovetop012/texture/T_Stovetop012_BC001.png": {
+    "sha256": "e9842aba69961220c38c3409b124af8159ee62460ca0787a97fd20c785e2cf5a",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/WallStackOven004/WallStackOven004.usd": {
+    "sha256": "0c32a1811e506daabe048d55622fe7b5dcae604f4a6712fd08fcd74b5d153386",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/WallStackOven004/texture/T_WallStackOven004_BC001.png": {
+    "sha256": "ca07bcabba3dbec94f93d24e8308875028076cf2bfd0ad716267f128f3d20387",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/local/Paint/cube.usd": {
+    "sha256": "1f8d657db45da241d17a6c80ba848b67b7d5fd141e57bfa7860e27a48c9ba6f5",
+    "source": "kitchen/omniverse-content-production.s3.us-west-2.amazonaws.com/Assets/Extensions/Samples/Paint/cube.usd",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/texture/Kitchen_Ground_BC.jpg": {
+    "sha256": "9f7f41d248faf4e983cbe62c0896fd1b253c86a63748089b14f3c65b5ed5bd52",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/texture/Kitchen_Ground_N.jpg": {
+    "sha256": "7b83ea7a6ee405b3801d4440dd2f12291920971b0efcf5329f29a0ec915fb021",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/texture/Kitchen_Ground_R.jpg": {
+    "sha256": "6bd6b58bc8c07c27b02fd447a97b81c66fb0ea3f1e88cce1b1be0c6bf071e990",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/texture/Kitchen_Wall_BC002.jpg": {
+    "sha256": "a20837398e5cf2f3a4269d1e3a377847420ad2b05b6b1709311598aa733ff3e7",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/texture/Kitchen_Wall_N002.jpg": {
+    "sha256": "cd29015c6a13d33f2478684511220340acdbf6d046af10210cf3bf870898035a",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/texture/Kitchen_Wall_R002.jpg": {
+    "sha256": "5879835727980ce79b61ad25bad901186dc2d3c606e76a822c0972b174a1fe11",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "kitchen/texture/chive 7000x3500.hdr": {
+    "sha256": "c59a6e3a38518541d1c99f8fdb622f0aecd1e5a2d917f2364af47f2ec2ff1ccc",
+    "tasks": [
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Grid/Materials/Textures/WireframeBlur_basecolor.png": {
+    "sha256": "deab39088eaf39ed7be951966c5e6bd5e58b90ab64743b0cdc8e5579fd5a99d9",
+    "tasks": [
+      "robot",
+      "door",
+      "warehouse",
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Grid/Materials/Textures/WireframeBlur_blue.png": {
+    "sha256": "44fc0e82007bb0bd94631cd7ec45986a71ed74b9413899fbffac13efe151be4b",
+    "tasks": [
+      "robot",
+      "door",
+      "warehouse",
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Grid/Materials/Textures/Wireframe_blue.png": {
+    "sha256": "940b96ee8c8e53bd1acbc770d4ca0ac98bed9c96439ab386d1b27dbc9790cc4e",
+    "tasks": [
+      "robot",
+      "door",
+      "warehouse",
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Grid/default_environment.usd": {
+    "sha256": "8a21c317d638d33a4e6c20c958a7ed8f4d8c5195efd7e20f1b85178b4a15638a",
+    "tasks": [
+      "robot",
+      "door",
+      "warehouse",
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_Barcode_0001.mdl": {
+    "sha256": "a0720a4347a20a2298fc59cba802a9c1636e66d74399ec466e02ff047c45cfbc",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_CeilingA_06b.mdl": {
+    "sha256": "bbc1398090cf0b78248f22b0ba5f6ec3ad4ba398e7b92f01d85d456be14a18ad",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_Floor_01.mdl": {
+    "sha256": "a0d52a8b3f7f93c31fb4629bd95390e64f86ddb19a84cb54621e1dfff4b44a78",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_FrameA_01.mdl": {
+    "sha256": "510828f6dab0648d6ac85c7c99b955d57ee37bc09e89960750ad1256fe6b17e2",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_LampCeilingA.mdl": {
+    "sha256": "14af0a60278973bbbf7dc28fb0838f4e29c7743320b21ce9c6927755160ba78d",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_SignB.mdl": {
+    "sha256": "4c7935d88dbbe882310cba331718ac17f8544d7a9abd05f845aeb9cb08441751",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_WallB_01.mdl": {
+    "sha256": "659fbee02a08b6dff0a5b38f2effb714d51af312c482183b179ebbf57957359f",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/M_Glow.mdl": {
+    "sha256": "2be6f6ba54a54c6e49c4df253ee140dc8acd4376952505e3e9d57b256a462e7a",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/M_WallBoard_01.mdl": {
+    "sha256": "f0805e600f60e76b22d415c8eb3f11cfe8d9ddffe6083dd121600a849610d95e",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/OmniUe4Base.mdl": {
+    "sha256": "5ca22bdae198012f2fa285de0c1b6c7041c8c539c76671a19e471f021b99370d",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/OmniUe4Function.mdl": {
+    "sha256": "9217e09bfd17109af755e4a1910c8c6fa7fca3f859b9081ff28e75167795bd85",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/0001.png": {
+    "sha256": "1ba947674a0128b040889844ae3d86bc2c8f5f457baf04f43c45a9ec303d5e5f",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/Alum_Anodized_roughness.png": {
+    "sha256": "78fbda4ad9fc3ceabd3286580b99829cb7bdad420cd9db37b24c91f641504d79",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_BeamsA_D.png": {
+    "sha256": "8a433ae32888ed7dcac16e2cc08372dc79bf9a4367c6f3a63023bad807fbd866",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_BeamsA_M.png": {
+    "sha256": "04c0b622294cc9b2f7a5dbf1c4ac1f9474b3f64a4f13f1d2c2dd8276071baa44",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_BeamsA_N.png": {
+    "sha256": "1cd57807234677e8052d7f83991de7e779a86c7a55c8174e549274cd08f93bd7",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_BeamsA_ORM.png": {
+    "sha256": "619e87dad93429469dcca447a573851eeee0805fae9cab432ae3bbb445f8eeea",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_BlankMask_M.png": {
+    "sha256": "2e6f6f9919cbb1a9576bbaf7aecb65e4cbef5c8b3340bf30087799c004e46a97",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_CeilingA_D.png": {
+    "sha256": "fd9f0d2f6e774981506cff5fe23716abfa3d5f92e1c1ae15392f311f81c2925f",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_CeilingA_M.png": {
+    "sha256": "70a1ec3a4d9fc822f1552312e4d8d0c18971f0b0242fb35b40dfce5c238cad90",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_CeilingA_N.png": {
+    "sha256": "cbf0404adef69512e1e83fbbdf5e5ed371e392a1e4332701bd5efa6b78dcb1c4",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_CeilingA_ORM.png": {
+    "sha256": "0f9b997b63fd97524ce85ca6f4b5093e65ba656bc246a417f61ac1dcf46ab406",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FloorStripes_D.png": {
+    "sha256": "2074dec0f4ed953680331008617a389a4bb9a8362484f0afa9926dbaa396f367",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FloorStripes_M.png": {
+    "sha256": "44f2109030a33caad502bd9f2feb1ce6eba1231d763555babf69e2b6a650b418",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FloorStripes_N.png": {
+    "sha256": "4d5913f366655707b37ed790542294b2ecf9a31638c798a4575ed5966f30185b",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FloorStripes_ORM.png": {
+    "sha256": "8bd385b2465b2a8b04afcdbca16f3e436dd9b54831a2f2fabdd446b971b85083",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_Floor_01_D.png": {
+    "sha256": "e1c2dce6aa3438248ad3c960cba22c4160d9a86c152a978f6f228b8a99770834",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_Floor_01_M.png": {
+    "sha256": "abb0e99482b0c3c3e8f5b08d743782a6e971826a1280fdee7aacd2dac19da1d3",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_Floor_01_N.png": {
+    "sha256": "4ab1797de4aad446a31ee70f7e5ebe29afabafe4bda17d203c2a01e286f71fc7",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_Floor_01_ORM.png": {
+    "sha256": "09d51273b9afc4c37208ed29c3ec53033fd7b036061538efa926d28b517b1082",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FrameA_D.png": {
+    "sha256": "8fe18340184317b3bec61b644b11094889978289bbea0d3c21f074ba7050b623",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FrameA_M.png": {
+    "sha256": "4507b9703e63c9aefc78717c7608acd7c2b72142b8d6b4deff545d6bc7810b22",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FrameA_N.png": {
+    "sha256": "20d382dda74c1e364c59a301362de980349945edcd515428d09240955ddaba80",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FrameA_ORM.png": {
+    "sha256": "d92facd89c3be88ecc28a8e893945bb8f56276783648848c403254626acff40b",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_LampCeilingA_D.png": {
+    "sha256": "537c6b009dd38b2059b0f1ee51c874fce344cccfe9177c8113f7dbc7b2950944",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_LampCeilingA_N.png": {
+    "sha256": "4c6253db4e8d15334cd72c0444bbade75450324795db7cf143c2a991fdbbddb6",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_LampCeilingA_ORM.png": {
+    "sha256": "18e324cad0b5ab07fb6ffb62a8082f795c7cd4cd49436c9ce6f92a9887dc0b21",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_SignsA_D.png": {
+    "sha256": "aac902a39d07545563524ab389a6525c872ea9c0250139f88581c16afab97f42",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_SignsB_D.png": {
+    "sha256": "e261426bb160a4b2e7e6be8aeaf60e8cdc536317a39f13029c0cc3491b131d77",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallA_01_D.png": {
+    "sha256": "7c102157a73b034966bbc5e96323cac2177147b72b70e06625423320f82d7297",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallA_01_N.png": {
+    "sha256": "5869967b526e62b5f8f8c93cedb55ad7628afbe5d157e8d8c9620498fbd86f69",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallA_01_ORM.png": {
+    "sha256": "541fe094f05d47f0c3723ca23752909442dd4b5910e2f5e454463c118efe685d",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallA_02_D.png": {
+    "sha256": "d60032e5b22e1b9663a8d089623a09cc78655a22f4f3be29fb571441e398cf72",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallA_02_N.png": {
+    "sha256": "6bc80a25f1e9626cabbaeb3ade13d8a42ab36bf34010f3322faca42f22f77d93",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallA_02_ORM.png": {
+    "sha256": "674cf1198d7dee829e8a5b644ec26bdea7d7f24ae5d554b61e026bc458ca5b81",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallBoard_01_D.png": {
+    "sha256": "fe30a29375ee700eb8e840e7a492e47e5d7a1406f51b3fcd040c9c1da26ae5a2",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallBoard_01_M.png": {
+    "sha256": "1c052a8b10a62236a61eb4b2a3eb1e9204914e9db0f2e1d5d87b17217587e542",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallBoard_01_N.png": {
+    "sha256": "01a4fd25ebead3d532658e1489411a8d9c137705045519ec1f56603505b0d3f9",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallBoard_01_ORM.png": {
+    "sha256": "12e6b2184e138f8b69d66331c07f0529845746a797f44770eb32b41de32ecd81",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallDetails_D.png": {
+    "sha256": "ab1ef0bc07324394ebff7f4b7f879fa0242261d36cca9c875ab1bb3bbc8910bb",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallDetails_N.png": {
+    "sha256": "761d7839e980e077cff4a146b724b7a4bbd59785bcca8e778297114c4c371622",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallDetails_ORM.png": {
+    "sha256": "0b7aa6be8f9999711df544cd16c4d8ec3dcfcd1a4e4ca32aef4d77a697c1d22e",
+    "tasks": [
+      "warehouse"
+    ]
+  },
+  "nvidia/Materials/Base/Glass/Red_Glass.mdl": {
+    "sha256": "40d382022313970fadbc1d055efab19cb55baf6698912c2723130ec1905af184",
+    "tasks": [
+      "robot",
+      "door",
+      "warehouse",
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "nvidia/Materials/Base/Templates/GlassUtils.mdl": {
+    "sha256": "18baaa8cd508d85075148b80097c56c4924212928bb196f2d9ee2352d5c618a4",
+    "source": "glass_templates/GlassUtils.mdl",
+    "tasks": [
+      "robot",
+      "door",
+      "warehouse",
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "nvidia/Materials/Base/Templates/GlassWithVolume.mdl": {
+    "sha256": "54f4f99e1bd8c6cde022dd246a954b9efe9b251a169854f49f582501a9bdf089",
+    "source": "glass_templates/GlassWithVolume.mdl",
+    "tasks": [
+      "robot",
+      "door",
+      "warehouse",
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "tacex/Case.usd": {
+    "map": {
+      "Assets/Isaac/4.0/Isaac/Environments/Grid/gridroom_curved.usd": "fasim/background/Grid/gridroom_curved.usd",
+      "Materials/Base/Glass/Red_Glass.mdl": "nvidia/Materials/Base/Glass/Red_Glass.mdl"
+    },
+    "sha256": "8bd3544aeb6c079818943a08fb0369a45c6446efeaab95fa50e0fcbe5da370b5",
+    "tasks": [
+      "robot",
+      "door",
+      "warehouse",
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "tacex/Gelpad_low_res.usd": {
+    "map": {
+      "Assets/Isaac/2023.1.1/Isaac/Environments/Grid/gridroom_curved.usd": "fasim/background/Grid/gridroom_curved.usd"
+    },
+    "sha256": "f7fc6edfa670b1d2cdfe42798de74e54b40af6861d45419e9f6cc1d28d5351d1",
+    "tasks": [
+      "robot",
+      "door",
+      "warehouse",
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "workshop/DEMO/Robotiq_2f_85_with_d405_mobile_fr3_duo_v0_2.usd": {
+    "map": {
+      "Assets/Isaac/5.1/Isaac/Environments/Grid/default_environment.usd": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Grid/default_environment.usd"
+    },
+    "sha256": "a95860ad483ceaf87fd58e138c57392061e437d2815ea2519c5750eac4b3f073",
+    "tasks": [
+      "robot",
+      "door",
+      "warehouse",
+      "kitchen",
+      "kitchen_vr",
+      "kitchen_plate_vr_ready"
+    ]
+  },
+  "workshop/assets/simple_warehouse.usd": {
+    "map": {
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_Barcode_0001.mdl": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_Barcode_0001.mdl",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_CeilingA_06b.mdl": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_CeilingA_06b.mdl",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_Floor_01.mdl": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_Floor_01.mdl",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_FrameA_01.mdl": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_FrameA_01.mdl",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_LampCeilingA.mdl": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_LampCeilingA.mdl",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_SignB.mdl": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_SignB.mdl",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_WallB_01.mdl": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/MI_WallB_01.mdl",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/M_Glow.mdl": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/M_Glow.mdl",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/M_WallBoard_01.mdl": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/M_WallBoard_01.mdl",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/0001.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/0001.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_BeamsA_D.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_BeamsA_D.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_BeamsA_M.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_BeamsA_M.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_BeamsA_N.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_BeamsA_N.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_BeamsA_ORM.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_BeamsA_ORM.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_BlankMask_M.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_BlankMask_M.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_CeilingA_D.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_CeilingA_D.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_CeilingA_M.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_CeilingA_M.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_CeilingA_N.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_CeilingA_N.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_CeilingA_ORM.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_CeilingA_ORM.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FloorStripes_D.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FloorStripes_D.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FloorStripes_M.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FloorStripes_M.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FloorStripes_N.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FloorStripes_N.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FloorStripes_ORM.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FloorStripes_ORM.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_Floor_01_D.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_Floor_01_D.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_Floor_01_M.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_Floor_01_M.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_Floor_01_N.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_Floor_01_N.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_Floor_01_ORM.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_Floor_01_ORM.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FrameA_D.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FrameA_D.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FrameA_M.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FrameA_M.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FrameA_N.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FrameA_N.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FrameA_ORM.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_FrameA_ORM.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_LampCeilingA_D.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_LampCeilingA_D.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_LampCeilingA_N.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_LampCeilingA_N.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_LampCeilingA_ORM.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_LampCeilingA_ORM.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_SignsB_D.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_SignsB_D.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallA_01_D.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallA_01_D.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallA_01_N.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallA_01_N.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallA_01_ORM.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallA_01_ORM.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallA_02_D.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallA_02_D.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallA_02_N.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallA_02_N.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallA_02_ORM.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallA_02_ORM.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallDetails_D.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallDetails_D.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallDetails_N.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallDetails_N.png",
+      "Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallDetails_ORM.png": "nvidia/Assets/Isaac/5.1/Isaac/Environments/Simple_Warehouse/Materials/Textures/T_WallDetails_ORM.png"
+    },
+    "sha256": "79bb0f56548fbc53f0c562b5261776c7343ec1bdc3b4154c279c1ba757798c6e",
+    "tasks": [
+      "warehouse"
+    ]
+  }
+}

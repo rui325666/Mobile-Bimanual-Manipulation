@@ -1,0 +1,46 @@
+#usda 1.0
+
+# Bake the cabinet depth scale into the five parts in their closed poses.
+# A nonuniformly scaled parent shears the rendered door as the rigid hinge rotates.
+
+over "World"
+{
+    over "Kitchen"
+    {
+        over "Dishwasher054_01"
+        {
+            float3 xformOp:scale = (1, 1, 1)
+
+            over "Dishwasher054_Body001"
+            {
+                float3 xformOp:scale = (1, 0.95, 1)
+                double3 xformOp:translate = (-1.4901200273698123e-8, -5.6624367950064975e-8, 0)
+            }
+
+            over "Dishwasher054_Container001"
+            {
+                float3 xformOp:scale = (1, 0.95, 1)
+                double3 xformOp:translate = (0.0008704509818926454, -0.018995915301195376, 0.018514899536967278)
+            }
+
+            over "Dishwasher054_Container002"
+            {
+                float3 xformOp:scale = (1, 0.95, 1)
+                double3 xformOp:translate = (0.0008704959764145315, -0.018995915301195376, -0.17358900606632233)
+            }
+
+            over "Dishwasher054_Button001"
+            {
+                float3 xformOp:scale = (1, 0.95, 1)
+                double3 xformOp:translate = (-0.1050809994339943, -0.28818439479646685, 0.26478898525238037)
+            }
+
+            over "Dishwasher054_Door001"
+            {
+                float3 xformOp:scale = (1, 0.95, 1)
+                double3 xformOp:translate = (-3.1292398716686876e-7, -0.2863387220929958, -0.35258299112319946)
+            }
+        }
+    }
+}
+

@@ -1,0 +1,371 @@
+#usda 1.0
+(
+    customLayerData = {
+        dictionary cameraSettings = {
+            dictionary Front = {
+                double3 position = (5, 0, 0)
+                double radius = 5
+            }
+            dictionary Perspective = {
+                double3 position = (-5.7097033322928565, -0.6756270281720881, 5.297274999580419)
+                double3 target = (4.102311667122696, -0.30053289633307134, -1.445001260231363)
+            }
+            dictionary Right = {
+                double3 position = (0, -5, 0)
+                double radius = 5
+            }
+            dictionary Top = {
+                double3 position = (0, 0, 5)
+                double radius = 5
+            }
+            string boundCamera = "/OmniverseKit_Persp"
+        }
+        dictionary omni_layer = {
+            string authoring_layer = "./small_warehouse_digital_twin_flatgrid_aligned.usda"
+        }
+        dictionary physicsSettings = {
+            int "/persistent/simulation/minFrameRate" = 60
+            bool "/physics/updateParticlesToUsd" = 0
+            bool "/physics/updateToUsd" = 0
+            bool "/physics/updateVelocitiesToUsd" = 0
+        }
+        dictionary renderSettings = {
+            bool "rtx:ambientOcclusion:enabled" = 0
+            bool "rtx:indirectDiffuse:enabled" = 0
+            int "rtx:pathtracing:maxSamplesPerLaunch" = 1000000
+            int "rtx:post:dlss:execMode" = 1
+            bool "rtx:reflections:enabled" = 0
+            double "rtx:sceneDb:ambientLightIntensity" = 1
+            bool "rtx:translucency:enabled" = 0
+            int "rtx:viewTile:limit" = 1000000
+        }
+    }
+    defaultPrim = "World"
+    metersPerUnit = 1
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "DigitalTwin" (
+        references = @./vendor/arena/small_warehouse_digital_twin.usd@</Lab>
+    )
+    {
+        double3 xformOp:rotateXYZ = (0, 0, -90)
+        double3 xformOp:scale = (100, 100, 100)
+        double3 xformOp:translate = (-0.4634083112536318, -2.6727315857696614, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+        over "Structure"
+        {
+            over "floor" (
+                active = false
+            )
+            {
+            }
+
+            over "walls"
+            {
+                over "POLYFACE_2299"
+                {
+                    float3[] extent = [(3831.723, 12014.992, 915), (4359.998, 12319.992, 1117.5)]
+                }
+
+                over "POLYFACE_3028"
+                {
+                    float3[] extent = [(3667.9688, 12315.623, 915), (3717.657, 12344.311, 1098.3477)]
+                }
+
+                over "POLYFACE_3034"
+                {
+                    float3[] extent = [(3675.4067, 12349.939, 915), (3714.4067, 12417.489, 1098.3477)]
+                }
+
+                over "POLYFACE_4018"
+                {
+                    float3[] extent = [(3827.5022, 12139.242, 915), (4046.93, 12519.302, 1117)]
+                }
+
+                over "POLYFACE_4005"
+                {
+                    float3[] extent = [(3669.3442, 12427.989, 915), (4140.5703, 12700.052, 1117)]
+                }
+
+                over "POLYFACE_4085"
+                {
+                    float3[] extent = [(3707.1394, 12319.402, 915), (3709.8457, 12320.965, 1098.3477)]
+                }
+
+                over "POLYFACE_4083"
+                {
+                    float3[] extent = [(3698.9832, 12319.402, 1098.3477), (3709.8457, 12335.092, 1098.3477)]
+                }
+
+                over "POLYFACE_2944"
+                {
+                    float3[] extent = [(3530.3943, 12019.242, 915), (3839.084, 12553.908, 1098.3477)]
+                }
+
+                over "POLYFACE_4087"
+                {
+                    float3[] extent = [(3676.125, 12301.496, 915), (3707.1394, 12319.402, 1098.3477)]
+                }
+
+                over "POLYFACE_2800"
+                {
+                    float3[] extent = [(3672.1567, 12417.489, 915), (3675.4067, 12423.119, 1098.3477)]
+                }
+
+                over "POLYFACE_4025"
+                {
+                    float3[] extent = [(3651.847, 12423.119, 915), (3672.1567, 12458.295, 1098.3477)]
+                }
+
+                over "POLYFACE_4081"
+                {
+                    float3[] extent = [(3701.6895, 12320.965, 915), (3709.8457, 12335.092, 1098.3477)]
+                }
+
+                over "POLYFACE_3032"
+                {
+                    float3[] extent = [(3714.4067, 12344.311, 915), (3717.657, 12349.939, 1098.3477)]
+                }
+
+                over "POLYFACE_4015"
+                {
+                    float3[] extent = [(3736.4343, 12468.24, 1023.5), (3804.0112, 12510.285, 1023.5)]
+                }
+
+                over "POLYFACE_4017"
+                {
+                    float3[] extent = [(3736.4343, 12468.24, 915), (3739.0593, 12472.785, 1023.5)]
+                }
+
+                over "POLYFACE_4006"
+                {
+                    float3[] extent = [(3666.7192, 12432.536, 915), (4137.9453, 12704.599, 1117)]
+                }
+
+                over "POLYFACE_3050"
+                {
+                    float3[] extent = [(3697.7776, 12351.02, 1023.5), (3711.9067, 12368.991, 1023.5)]
+                }
+
+                over "POLYFACE_3039"
+                {
+                    float3[] extent = [(3672.2776, 12366.607, 1023.5), (3702.9067, 12413.159, 1023.5)]
+                }
+
+                over "POLYFACE_3045"
+                {
+                    float3[] extent = [(3697.7776, 12365.742, 916), (3700.5923, 12367.367, 1023.5)]
+                }
+
+                over "POLYFACE_3040"
+                {
+                    float3[] extent = [(3672.2776, 12409.908, 916), (3675.0923, 12411.535, 1023.5)]
+                }
+
+                over "POLYFACE_3041"
+                {
+                    float3[] extent = [(3675.0923, 12411.535, 916), (3677.907, 12413.159, 1023.5)]
+                }
+
+                over "POLYFACE_2176"
+                {
+                    float3[] extent = [(3523.033, 12549.658, 915), (3726.3325, 12667.033, 1117.5)]
+                }
+
+                over "POLYFACE_2797"
+                {
+                    float3[] extent = [(3625.7185, 12388.802, 915), (3675.4067, 12417.489, 1098.3477)]
+                }
+
+                over "POLYFACE_3085"
+                {
+                    float3[] extent = [(3552.5474, 12315.706, 1023), (3709.5251, 12528.226, 1023)]
+                }
+
+                over "POLYFACE_3029"
+                {
+                    float3[] extent = [(3664.7185, 12321.252, 915), (3714.4067, 12349.939, 1098.3477)]
+                }
+
+                over "POLYFACE_3042"
+                {
+                    float3[] extent = [(3672.2776, 12366.607, 916), (3702.9067, 12413.159, 916)]
+                }
+
+                over "POLYFACE_2177"
+                {
+                    float3[] extent = [(3523.033, 12549.658, 915), (3726.3325, 12667.033, 1117.5)]
+                }
+            }
+        }
+
+        over "Assets"
+        {
+            over "office" (
+                active = false
+            )
+            {
+            }
+
+            over "apriltag_board" (
+                active = true
+            )
+            {
+            }
+
+            over "tapes" (
+                active = true
+            )
+            {
+            }
+
+            over "closet" (
+                active = true
+            )
+            {
+            }
+
+            over "gate" (
+                active = false
+            )
+            {
+            }
+        }
+    }
+}
+
+def "FlatGrid" (
+    references = @./vendor/nvidia/Assets/Isaac/5.1/Isaac/Environments/Grid/default_environment.usd@
+)
+{
+}
+
+def "Render" (
+    hide_in_stage_window = true
+    no_delete = true
+)
+{
+    def "OmniverseKit"
+    {
+        def "HydraTextures" (
+            hide_in_stage_window = true
+            no_delete = true
+        )
+        {
+            def RenderProduct "omni_kit_widget_viewport_ViewportTexture_0" (
+                prepend apiSchemas = ["OmniRtxSettingsCommonAdvancedAPI_1", "OmniRtxSettingsRtAdvancedAPI_1", "OmniRtxSettingsPtAdvancedAPI_1", "OmniRtxPostColorGradingAPI_1", "OmniRtxPostChromaticAberrationAPI_1", "OmniRtxPostBloomPhysicalAPI_1", "OmniRtxPostMatteObjectAPI_1", "OmniRtxPostCompositingAPI_1", "OmniRtxPostDofAPI_1", "OmniRtxPostMotionBlurAPI_1", "OmniRtxPostTvNoiseAPI_1", "OmniRtxPostTonemapIrayReinhardAPI_1", "OmniRtxPostDebugSettingsAPI_1", "OmniRtxDebugSettingsAPI_1"]
+                hide_in_stage_window = true
+                no_delete = true
+            )
+            {
+                rel camera = </OmniverseKit_Persp>
+                token omni:rtx:background:source:texture:textureMode = "repeatMirrored"
+                token omni:rtx:background:source:type = "domeLight"
+                bool omni:rtx:dlss:frameGeneration
+                bool omni:rtx:material:db:nonVisualMaterialCSV:enabled = 0
+                bool omni:rtx:material:db:syncLoads = 1
+                token omni:rtx:post:dlss:execMode = "balanced"
+                bool omni:rtx:post:registeredCompositing:invertColorCorrection = 1
+                bool omni:rtx:post:registeredCompositing:invertToneMap = 1
+                int omni:rtx:pt:clampSpp = 64
+                bool omni:rtx:pt:lightcache:cached:dontResolveConflicts = 1
+                int omni:rtx:pt:maxSamplesPerLaunch = 1000000
+                int omni:rtx:pt:maxVolumeBounces = 4
+                int omni:rtx:pt:mgpu:maxPixelsPerRegionExponent = 12
+                int omni:rtx:pt:samplesPerIteration = 64
+                int omni:rtx:pt:samplesPerPixel = 64
+                color3f omni:rtx:rt:ambientLight:color = (0.1, 0.1, 0.1)
+                float omni:rtx:rt:ambientLight:intensity = 1
+                bool omni:rtx:rt:ambientocclusion:enabled = 0
+                bool omni:rtx:rt:demoire = 0
+                bool omni:rtx:rt:ecoMode:enabled
+                bool omni:rtx:rt:indirectdiffuse:enabled = 0
+                bool omni:rtx:rt:lightcache:spatialCache:dontResolveConflicts = 1
+                bool omni:rtx:rt:reflections:enabled = 0
+                bool omni:rtx:rt:refractions:enabled = 0
+                bool omni:rtx:scene:hydra:materialSyncLoads = 1
+                bool omni:rtx:scene:hydra:mdlMaterialWarmup = 1
+                uint omni:rtx:viewTile:limit = 1000000
+                rel orderedVars = </Render/Vars/LdrColor>
+                custom bool overrideClipRange = 0
+                uniform int2 resolution = (1280, 720)
+            }
+        }
+    }
+
+    def RenderSettings "OmniverseGlobalRenderSettings" (
+        prepend apiSchemas = ["OmniRtxSettingsGlobalRtAdvancedAPI_1", "OmniRtxSettingsGlobalPtAdvancedAPI_1"]
+        no_delete = true
+    )
+    {
+        rel products = </Render/OmniverseKit/HydraTextures/omni_kit_widget_viewport_ViewportTexture_0>
+    }
+
+    def "Vars"
+    {
+        def RenderVar "LdrColor" (
+            hide_in_stage_window = true
+            no_delete = true
+        )
+        {
+            uniform string sourceName = "LdrColor"
+        }
+    }
+}
+
+def PhysicsScene "physicsScene" (
+    prepend apiSchemas = ["PhysxSceneAPI", "MaterialBindingAPI"]
+)
+{
+    rel material:binding:physics = </physicsScene/defaultMaterial> (
+        bindMaterialAs = "strongerThanDescendants"
+    )
+    vector3f physics:gravityDirection = (0, 0, -1)
+    float physics:gravityMagnitude = 9.81
+    float physxScene:bounceThreshold = 0.5
+    uniform token physxScene:broadphaseType = "MBP"
+    bool physxScene:enableCCD = 0
+    bool physxScene:enableEnhancedDeterminism = 0
+    bool physxScene:enableGPUDynamics = 0
+    bool physxScene:enableSceneQuerySupport = 1
+    bool physxScene:enableStabilization = 0
+    float physxScene:frictionCorrelationDistance = 0.025
+    float physxScene:frictionOffsetThreshold = 0.04
+    uint physxScene:gpuCollisionStackSize = 67108864
+    uint physxScene:gpuFoundLostAggregatePairsCapacity = 33554432
+    uint physxScene:gpuFoundLostPairsCapacity = 2097152
+    uint physxScene:gpuHeapCapacity = 67108864
+    uint physxScene:gpuMaxNumPartitions = 8
+    uint physxScene:gpuMaxParticleContacts = 1048576
+    uint physxScene:gpuMaxRigidContactCount = 8388608
+    uint physxScene:gpuMaxRigidPatchCount = 163840
+    uint physxScene:gpuMaxSoftBodyContacts = 1048576
+    uint64 physxScene:gpuTempBufferCapacity = 16777216
+    uint physxScene:gpuTotalAggregatePairsCapacity = 2097152
+    uniform uint physxScene:maxPositionIterationCount = 255
+    uniform uint physxScene:maxVelocityIterationCount = 255
+    uniform uint physxScene:minPositionIterationCount = 1
+    uniform uint physxScene:minVelocityIterationCount = 0
+    custom bool physxScene:solveArticulationContactLast = 0
+    uniform token physxScene:solverType = "TGS"
+    uint physxScene:timeStepsPerSecond = 60
+
+    def Material "defaultMaterial" (
+        prepend apiSchemas = ["PhysicsMaterialAPI", "PhysxMaterialAPI"]
+    )
+    {
+        float physics:dynamicFriction = 0.5
+        float physics:restitution = 0
+        float physics:staticFriction = 0.5
+        float physxMaterial:compliantContactDamping = 0
+        float physxMaterial:compliantContactStiffness = 0
+        uniform token physxMaterial:frictionCombineMode = "average"
+        uniform token physxMaterial:restitutionCombineMode = "average"
+    }
+}
+

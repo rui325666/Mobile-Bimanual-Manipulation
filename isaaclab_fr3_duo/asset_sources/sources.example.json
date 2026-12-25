@@ -1,0 +1,10 @@
+{
+  "workshop": "./IROS_Workshop",
+  "tacex": "./TacEx/source/tacex_assets/tacex_assets/data/Sensors/GelSight_Mini",
+  "arena": "./HumanoidArena/objects/small_warehouse",
+  "gate": "./gate",
+  "kitchen": "./Collected_KitchenRoom",
+  "fasim": "./FaSim-Isaac/environment/fiveages_env",
+  "nvidia": "./nvidia",
+  "glass_templates": "./Material/Templates"
+}
